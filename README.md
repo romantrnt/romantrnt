@@ -1,5 +1,7 @@
 # romantrnt
 
+<img src="assets/workbench.png" alt="Illustration of a night workbench with a CRT, a teal phone and VR goggles" width="1152">
+
 ## Projects
 
 **[MISHKA](https://github.com/romantrnt/mishka-s2s)** · Handset and keypad events, a local speech pipeline, and an operator console. [Architecture](https://github.com/romantrnt/mishka-s2s/blob/mishka/docs/architecture.md)
