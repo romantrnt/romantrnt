@@ -21,3 +21,10 @@ Completion: install the user-approved film with `node scripts/install-film.mjs <
 ## Rejected-media exclusion
 
 The profile GIF remains unchanged in repository history and `docs/readme/`, but those files must not be served by Pages. The source branch is not a deployment artifact. Publication staging now copies only the verified dist index and assets into a fresh empty directory for a separate `personal-site-live` branch. Its root allowlist excludes profile/source directories. The build validator rejects GIFs, unexpected movie files and known old-reel references. The real media manifest is still unapproved; no new or rejected film has been connected or published.
+
+
+## Approved tram film integration
+
+The new 960×640 H.264 film was supplied and approved separately on 2026-12-11. Its 16 frames (5 fps, 3.2 seconds, no audio) were inspected as a contact sheet: tram, key, umbrella, foil cloud and material landscape; no Woody character, romantrnt lettering or old profile-reel scene. The source SHA-256 was a81f3155f9307a0e9edc9dbd77887e962ca1d054178871158ec4d58897fc2d08. The normalized web copy is recorded in src/media.json with SHA-256 68cf398a7828904fc8c84ce31aee75124912d9b96ac58d4e81281b0ef99d04ad.
+
+The media guard, Pages build, public artifact guard, TypeScript and real Rust/WASM checks passed. The clean deployment tree contains only index.html, assets/ and .nojekyll. No profile documents, profile GIF, rejected previews or private source metadata are included. Live URL checks follow after deployment.
