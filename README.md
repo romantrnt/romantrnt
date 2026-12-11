@@ -1,8 +1,6 @@
-<img align="right" width="100" height="100" src="docs/readme/mascot.png" alt="">
+# romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-# romantrnt
-
-<a href="https://github.com/romantrnt/mishka-s2s"><img width="54" height="54" src="docs/readme/phone.png" alt="Mishka"></a> &nbsp; <a href="https://github.com/romantrnt/metuxa"><img width="54" height="54" src="docs/readme/tux.png" alt="metuxa"></a> &nbsp; <a href="https://github.com/romantrnt/wwatcher"><img width="54" height="54" src="docs/readme/pop.png" alt="wwatcher"></a> &nbsp; <a href="https://github.com/romantrnt/zipsearch"><img width="54" height="54" src="docs/readme/zip.png" alt="ZipSearch"></a> &nbsp; <a href="https://github.com/romantrnt/koala-clash-neutral"><img width="54" height="54" src="docs/readme/koala.png" alt="Koala Neutral"></a>
+<a href="https://github.com/romantrnt/mishka-s2s"><img width="44" height="44" src="docs/readme/phone.png" alt="Mishka"></a> <a href="https://github.com/romantrnt/metuxa"><img width="44" height="44" src="docs/readme/tux.png" alt="metuxa"></a> <a href="https://github.com/romantrnt/wwatcher"><img width="44" height="44" src="docs/readme/pop.png" alt="wwatcher"></a> <a href="https://github.com/romantrnt/zipsearch"><img width="44" height="44" src="docs/readme/zip.png" alt="ZipSearch"></a> <a href="https://github.com/romantrnt/koala-clash-neutral"><img width="44" height="44" src="docs/readme/koala.png" alt="Koala Neutral"></a>
 
 ## Pick up the phone
 
