@@ -8,7 +8,7 @@
 
 [Phone](https://romantrnt.github.io/mishka-s2s/docs/expo/) / [Operator](https://romantrnt.github.io/mishka-s2s/docs/expo/operator.html) / [Architecture](https://mishka-architecture.gdvrome.chatgpt.site/)
 
-<p align="center"><img src="docs/readme/profile-reel.gif" width="440" alt="Animated project reel: Woody, the voice phone, desktop in VR, synchronized screens, ZIP archives and Koala Neutral."></p>
+<p align="center"><img src="docs/readme/profile-reel-cut.gif" width="440" alt="Animated project reel: the voice phone, desktop in VR, synchronized screens, ZIP archives and Koala Neutral."></p>
 
 ## From a desktop
 
