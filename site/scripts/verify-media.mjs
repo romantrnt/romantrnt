@@ -1,0 +1,14 @@
+import {readFileSync,existsSync,statSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+const media=JSON.parse(readFileSync('src/media.json','utf8'));
+if(media.approved!==true)throw Error('Approved new film is still pending. No final publication is allowed.');
+const path=`public/assets/${media.video}`,poster=`public/assets/${media.poster}`;
+if(!existsSync(path)||!existsSync(poster))throw Error('Approved film or its poster is missing.');
+if(statSync(path).size>95*1024*1024)throw Error('Film exceeds the repository-safe size limit.');
+if(createHash('sha256').update(readFileSync(path)).digest('hex')!==media.sha256)throw Error('Film checksum does not match the approved media manifest.');
+const probe=spawnSync('ffprobe',['-v','error','-show_streams','-show_format','-of','json',path],{encoding:'utf8'});
+if(probe.status!==0)throw Error('ffprobe could not read the approved film.');
+const data=JSON.parse(probe.stdout),stream=data.streams.find(s=>s.codec_type==='video');
+if(!stream||stream.codec_name!=='h264'||stream.pix_fmt!=='yuv420p'||!(Number(data.format.duration)>0))throw Error('Film must be a valid H.264 / yuv420p MP4.');
+console.log(`Approved film verified: ${stream.width}×${stream.height}, ${Number(data.format.duration).toFixed(2)}s, SHA-256 ${media.sha256}`);

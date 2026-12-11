@@ -1,0 +1,41 @@
+/* Letter materials change along with the Rust-owned glyph variant. */
+@font-face{font-family:'Letter Forms';src:url('/assets/fonts/letter-forms.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
+.letter-0{font-family:Georgia,'Letter Forms',serif}
+.letter-1,.letter-4{font-family:'Barlow Condensed','Letter Forms',sans-serif}
+.letter-2{font-family:Impact,'Barlow Condensed','Letter Forms',sans-serif}
+.letter-3{font-family:Georgia,'Letter Forms',serif}
+.letter:not(.state-0)>span{
+ color:var(--ink);
+ background:linear-gradient(120deg,var(--ink-light),var(--ink) 45%,var(--ink-light) 68%,var(--ink));
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ text-shadow:none;
+ filter:drop-shadow(1px 1px 0 var(--ink-shadow)) drop-shadow(3px 4px 0 var(--ink-shadow)) drop-shadow(6px 9px 5px #10213055);
+}
+
+/* Classic Macintosh: striped title bar, monochrome chrome and rounded buttons. */
+.inspector{background:#eeeeea;color:#202322;border:1px solid #171a19;border-radius:2px;box-shadow:1px 1px 0 #eeeeea,3px 3px 0 #171a19,8px 12px 20px #101a3240}
+.window-title{position:relative;display:flex;justify-content:center;align-items:center;min-height:31px;padding:4px 28px;background:repeating-linear-gradient(180deg,#edede8 0px,#edede8 2px,#323632 2px,#323632 3px);border:3px solid #edede8;border-bottom:1px solid #171a19;color:#202322;font:600 14px/1.25 'Geneva',var(--mono)}
+.window-name{background:#edede8;padding:2px 10px;text-align:center}
+.mac-close,.mac-zoom{position:absolute;top:50%;transform:translateY(-50%);width:13px;height:13px;background:#edede8;border:1px solid #202322;box-shadow:0 0 0 3px #edede8}
+.mac-close{left:8px}.mac-zoom{right:8px}.mac-zoom::after{content:'';position:absolute;inset:2px;border:1px solid #202322}
+.project-links{flex-wrap:wrap;gap:10px}
+.project-links a,.project-links a:first-child{background:#fafaf6;color:#202322;border:1px solid #202322;border-radius:5px;padding:8px 10px;box-shadow:1px 1px 0 #202322;font-size:13px}
+.project-links a:first-child{outline:1px solid #202322;outline-offset:2px}
+.project-links a:active{background:#202322;color:#fafaf6;box-shadow:none}
+.window-footer{border-top:1px solid #81867f;background:#e2e3dc;color:#3d453e}
+
+/* Give the complete line box an ordinary shape, with room inside the border. */
+.speech{width:220px;max-width:calc(100vw - 40px);height:auto;padding:12px 16px;border-radius:21px 21px 21px 5px;line-height:1.5;text-align:left;white-space:normal;overflow:visible;overflow-wrap:break-word}
+.speech::after{content:'';position:absolute;left:24px;bottom:-10px;width:14px;height:14px;background:#e9e9dc;border-right:2px solid #293742;border-bottom:2px solid #293742;transform:skewY(28deg);clip-path:polygon(0 0,100% 0,100% 100%)}
+
+/* The selected label follows its text, independently of the object icon. */
+.object>span{display:block;position:relative;left:50%;transform:translateX(-50%);width:max-content;max-width:none;margin:0;padding:5px 8px;white-space:nowrap;text-align:center;line-height:1.35}
+
+@media(max-width:650px){
+ .speech{width:180px;max-width:180px;left:25px;padding:11px 14px;font-size:11px;line-height:1.5;border-radius:18px 18px 18px 4px}
+ .object-shelf{left:7%;right:9%}
+ .object>span{font-size:10px;padding:5px 6px}
+ .project-links a,.project-links a:first-child{font-size:12px}
+}
+/* Stacked Macintosh buttons need more room at the narrowest widths. */
+@media(max-width:380px){.stage{height:1360px}}
