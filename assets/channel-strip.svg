@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="272" viewBox="0 0 1080 272" role="img" aria-labelledby="title desc">
+<title id="title">romantrnt</title><desc id="desc">A three-channel title card with a telephone, VR windows and a video player.</desc>
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#15141b" opacity=".32"/></pattern></defs>
+<rect x="3" y="3" width="1074" height="266" fill="#fff4de" stroke="#18171c" stroke-width="6"/>
+<path d="M683 6h391v260H613l54-80-42-46 52-48-39-47z" fill="#ff663b"/>
+<path d="M690 6h384v260H657l37-67-35-43 48-50-35-47z" fill="url(#dots)"/>
+<g fill="#18171c">
+<text x="43" y="122" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="107" letter-spacing="-7">romantrnt</text>
+<path d="M45 148h541v6H45z"/>
+<text x="45" y="194" font-family="monospace" font-size="28" font-weight="700" letter-spacing="-1.2">MISHKA / METUXA / WWATCHER</text>
+<text x="45" y="231" font-family="monospace" font-size="19" letter-spacing="-.8">VOICE RUNTIME • QUEST WINDOWS • SHARED PLAYBACK</text>
+</g>
+<g stroke="#18171c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(702 95) rotate(-17)">
+<path d="M11 71c-27 12-28 45-61 30-15-7-15-33-33-31" fill="none"/>
+<path d="M21 39h70l24 66H-5z" fill="#63dfce"/>
+<path d="M-5 33C-4 9 21 3 54 3c32 0 64 9 65 30l-8 16-24-10-3-14c-19-4-39-4-59 1l-3 13-21 11z" fill="#fff4de"/>
+<g fill="#18171c" stroke="none"><circle cx="25" cy="66" r="4"/><circle cx="42" cy="62" r="4"/><circle cx="58" cy="62" r="4"/><circle cx="74" cy="66" r="4"/><circle cx="90" cy="73" r="4"/><path d="M40 78h12v12H40zm19 0h12v12H59z"/></g>
+</g>
+<g transform="translate(814 74) rotate(8)">
+<rect x="24" y="-5" width="99" height="73" fill="#fff4de"/>
+<rect x="12" y="8" width="104" height="75" fill="#b9a3ff"/>
+<rect y="19" width="102" height="76" fill="#fff4de"/>
+<path d="M0 35h102"/>
+<path d="M17 53h37m-37 14h57m-57 14h27" stroke-width="4"/>
+</g>
+<g transform="translate(920 150) rotate(-10)">
+<rect x="7" y="9" width="93" height="65" fill="#18171c"/>
+<rect width="93" height="65" fill="#fff4de"/>
+<path d="M36 15l29 17-29 17z" fill="#ff663b" stroke-width="5"/>
+<path d="M12 54h68" stroke-width="4"/>
+</g>
+</g>
+<g fill="#fff4de" stroke="#18171c" stroke-width="4"><path d="M807 213l6 13 14 3-12 8 1 14-11-9-13 5 4-14-8-10 15 0z"/><path d="M1000 45l8-13 4 14 14 3-13 7-1 14-8-11-14-1 11-8z"/></g>
+</svg>
