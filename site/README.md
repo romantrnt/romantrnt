@@ -28,11 +28,13 @@ The installer creates `public/assets/project-field.mp4` (H.264, yuv420p, faststa
 
 This site lives only on the `personal-site-pages` branch under `site/`. The profile README, icons and GIF at repository root and under `docs/readme/` remain untouched. There is no CNAME.
 
-The dedicated branch contains reusable source in `site/` and, after the film is approved, the verified build at its root. Pages will publish from `personal-site-pages` with source path `/`; `.nojekyll` disables unrelated processing. No custom domain is configured.
+The source branch contains the original profile files for history, so it must **never** be selected as the Pages publication source. The deploy branch `personal-site-live` must contain only `index.html`, `.nojekyll` and the verified build's `assets/` directory. Profile GIFs, source code, rejected previews and private hosting metadata must not be copied there.
 
-After receiving the approved film, run `npm run stage:pages` from `site/`. This runs the media, build and path checks, then stages `index.html`, `.nojekyll` and the build assets at the repository root. It refuses to run on another branch or if profile files have changed. Commit and push normally; never force-push.
+Wait for the owner's confirmed fresh MP4. Do not use frames from the profile GIF, the Woody/letters/wall trial, any rejected preview, or the old reel as either video or poster.
 
-Before the first publication, verify that Pages is still unused, then enable the branch source. If another site or custom domain appears while this work was being prepared, stop before replacing it. Preparation source commits do not publish while Pages is disabled.
+After receiving the approved film, run `npm run stage:pages` from `site/`. This runs media, build and path checks, then creates an isolated clean publication directory (by default `../roman-pages-public` beside the repository). It does not copy the source branch root or profile media. The destination must be empty, preventing old rejected files from surviving a merge-copy. `PAGES_STAGE_DIRECTORY` can select another fresh empty directory.
+
+Create the separate `personal-site-live` deployment branch from that clean directory, commit and push normally without force, and configure Pages to use that branch with path `/`. Do not merge the profile/source tree into the deployment branch. Before changing settings, verify that Pages and its custom domain remain unused; stop if another site appeared. Preparation commits do not publish while Pages is disabled.
 
 ## Credits
 

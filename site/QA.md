@@ -15,4 +15,9 @@ Prepared 2026-12-11. This is a source checkpoint pending the approved new abstra
 - Final build/media guard fails deliberately while the approved film is missing. No final Pages publication has happened, and video playback plus the eventual live Pages URL remain unverified.
 - Real touchscreen input was not independently verified; native button clicks and keyboard activation were exercised.
 
-Completion: install the user-approved film with `node scripts/install-film.mjs <absolute-input-path>` from `site/`, run `npm run stage:pages`, inspect and commit the staged build, recheck Pages/domain settings, enable the dedicated branch source, push normally, and verify the actual returned Pages URL and its media in a browser.
+Completion: install the user-approved film with `node scripts/install-film.mjs <absolute-input-path>` from `site/`, run `npm run stage:pages`, inspect and commit the staged build, recheck Pages/domain settings, enable the separate clean personal-site-live branch source, push normally, and verify the actual returned Pages URL and its media in a browser.
+
+
+## Rejected-media exclusion
+
+The profile GIF remains unchanged in repository history and `docs/readme/`, but those files must not be served by Pages. The source branch is not a deployment artifact. Publication staging now copies only the verified dist index and assets into a fresh empty directory for a separate `personal-site-live` branch. Its root allowlist excludes profile/source directories. The build validator rejects GIFs, unexpected movie files and known old-reel references. The real media manifest is still unapproved; no new or rejected film has been connected or published.
