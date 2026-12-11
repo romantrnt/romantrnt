@@ -1,24 +1,18 @@
-# Projects
+<img align="right" width="100" height="100" src="docs/readme/mascot.png" alt="">
 
-### [MISHKA](https://github.com/romantrnt/mishka-s2s)
+# romantrnt
 
-Seven-key voice phone shown at MedTravelExpo 2026. A local speech pipeline, physical input and lighting, plus a separate operator console. The scenario engine owns the session; the model supplies dialogue.
+<a href="https://github.com/romantrnt/mishka-s2s"><img width="54" height="54" src="docs/readme/phone.png" alt="Mishka"></a> &nbsp; <a href="https://github.com/romantrnt/metuxa"><img width="54" height="54" src="docs/readme/tux.png" alt="metuxa"></a> &nbsp; <a href="https://github.com/romantrnt/wwatcher"><img width="54" height="54" src="docs/readme/pop.png" alt="wwatcher"></a> &nbsp; <a href="https://github.com/romantrnt/zipsearch"><img width="54" height="54" src="docs/readme/zip.png" alt="ZipSearch"></a> &nbsp; <a href="https://github.com/romantrnt/koala-clash-neutral"><img width="54" height="54" src="docs/readme/koala.png" alt="Koala Neutral"></a>
 
-[Phone preview](https://romantrnt.github.io/mishka-s2s/docs/expo/) · [Operator preview](https://romantrnt.github.io/mishka-s2s/docs/expo/operator.html) · [System architecture](https://github.com/romantrnt/mishka-s2s/blob/mishka/docs/architecture.md)
+## Pick up the phone
 
-### [Metuxa](https://github.com/romantrnt/metuxa)
+**[MISHKA](https://github.com/romantrnt/mishka-s2s)** is a Russian-speaking handset for a children’s clinic: seven light-up keys, voice games and an operator console. I built the voice and software stack. Shown at MedTravelExpo 2026.
 
-PipeWire captures the Linux desktop. Quest opens it in resizable Horizon Home windows. Pair on your local network and choose which input to forward.
+[Phone](https://romantrnt.github.io/mishka-s2s/docs/expo/) / [Operator](https://romantrnt.github.io/mishka-s2s/docs/expo/operator.html) / [Architecture](https://mishka-architecture.gdvrome.chatgpt.site/)
 
-[Linux AppImage + Quest APK](https://github.com/romantrnt/metuxa/releases/tag/v0.4.2) · [Build and requirements](https://github.com/romantrnt/metuxa/blob/main/docs/BUILD.md)
+## From a desktop
 
-### [Wwatcher](https://github.com/romantrnt/wwatcher)
-
-The room shares playback state and chat. Clients load the video from its source; voice uses WebRTC. Browser, Qt desktop and native Android clients.
-
-[Open a room](https://170.168.16.240/) · [Native release candidate](https://github.com/romantrnt/wwatcher/releases/tag/v0.3.0-rc.1) · [Source tests](https://github.com/romantrnt/wwatcher/blob/main/tests/SOURCES-RESULTS.md)
-
-### Tools
-
-- **[ZipSearch](https://github.com/romantrnt/zipsearch)** · Search text, tables and SQLite directly inside ZIP archives. [Install from GitHub](https://github.com/romantrnt/zipsearch#quick-install)
-- **[Koala Neutral](https://github.com/romantrnt/koala-clash-neutral)** · Grayscale light and dark theme for Koala Clash. [Download CSS](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css)
+- **[metuxa](https://github.com/romantrnt/metuxa)** puts Linux windows inside a Quest. [AppImage + APK](https://github.com/romantrnt/metuxa/releases/tag/v0.4.2)
+- **[wwatcher](https://github.com/romantrnt/wwatcher)** keeps playback in sync across a room. [Open a room](https://170.168.16.240/) / [Native builds](https://github.com/romantrnt/wwatcher/releases/tag/v0.3.0-rc.1)
+- **[ZipSearch](https://github.com/romantrnt/zipsearch)** finds files and records inside ZIP archives. [Install](https://github.com/romantrnt/zipsearch#install)
+- **[Koala Neutral](https://github.com/romantrnt/koala-clash-neutral)** is a grayscale theme for Koala Clash. [Download CSS](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css)
