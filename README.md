@@ -1,4 +1,4 @@
-<img src="assets/channel-strip.svg" width="1080" alt="romantrnt: MISHKA, Metuxa, Wwatcher">
+# Projects
 
 ### [MISHKA](https://github.com/romantrnt/mishka-s2s)
 
