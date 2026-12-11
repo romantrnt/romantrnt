@@ -1,7 +1,5 @@
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-<img src="docs/readme/profile-reel.gif" width="720" alt="Animated project reel: Woody, the voice phone, desktop in VR, synchronized screens, ZIP archives and Koala Neutral.">
-
 <a href="https://github.com/romantrnt/mishka-s2s"><img width="44" height="44" src="docs/readme/phone.png" alt="Mishka"></a> <a href="https://github.com/romantrnt/metuxa"><img width="44" height="44" src="docs/readme/tux.png" alt="metuxa"></a> <a href="https://github.com/romantrnt/wwatcher"><img width="44" height="44" src="docs/readme/pop.png" alt="wwatcher"></a> <a href="https://github.com/romantrnt/zipsearch"><img width="44" height="44" src="docs/readme/zip.png" alt="ZipSearch"></a> <a href="https://github.com/romantrnt/koala-clash-neutral"><img width="44" height="44" src="docs/readme/koala.png" alt="Koala Neutral"></a>
 
 ## Pick up the phone
@@ -9,6 +7,8 @@
 **[MISHKA](https://github.com/romantrnt/mishka-s2s)** is a Russian-speaking handset for a children’s clinic: seven light-up keys, voice games and an operator console. I built the voice and software stack. Shown at MedTravelExpo 2026.
 
 [Phone](https://romantrnt.github.io/mishka-s2s/docs/expo/) / [Operator](https://romantrnt.github.io/mishka-s2s/docs/expo/operator.html) / [Architecture](https://mishka-architecture.gdvrome.chatgpt.site/)
+
+<p align="center"><img src="docs/readme/profile-reel.gif" width="440" alt="Animated project reel: Woody, the voice phone, desktop in VR, synchronized screens, ZIP archives and Koala Neutral."></p>
 
 ## From a desktop
 
