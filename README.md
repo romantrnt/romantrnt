@@ -2,8 +2,6 @@
 
 ## Projects
 
-<a href="https://github.com/romantrnt/mishka-s2s"><img src="https://raw.githubusercontent.com/romantrnt/mishka-s2s/1b36070f5f7c00b58be2d27ebed790a39209b12f/docs/images/showcase/fieldplate.png" width="1280" alt="MISHKA: a voice phone for a children's clinic. Наше Здоровье × ARCHIDIGITAL."></a>
-
 **[MISHKA](https://github.com/romantrnt/mishka-s2s)** · Handset and keypad events, a local speech pipeline, and an operator console. [Architecture](https://github.com/romantrnt/mishka-s2s/blob/mishka/docs/architecture.md)
 
 [![Expo: Phone](https://img.shields.io/badge/Expo-Phone-007D79?style=flat-square&logo=githubpages&logoColor=white)](https://romantrnt.github.io/mishka-s2s/docs/expo/) [![Expo: Operator](https://img.shields.io/badge/Expo-Operator-365B82?style=flat-square&logo=githubpages&logoColor=white)](https://romantrnt.github.io/mishka-s2s/docs/expo/operator.html) [![Source: MISHKA](https://img.shields.io/badge/Source-MISHKA-343842?style=flat-square&logo=github&logoColor=white)](https://github.com/romantrnt/mishka-s2s)
