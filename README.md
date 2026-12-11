@@ -1,7 +1,5 @@
 # romantrnt
 
-Я делаю голосовые интерфейсы, приложения для VR и инструменты, которыми сам пользуюсь.
-
 <a href="https://github.com/romantrnt/mishka-s2s"><img src="https://raw.githubusercontent.com/romantrnt/mishka-s2s/mishka/docs/images/showcase/cover.webp" width="1280" alt="Мишка: голосовой телефон для детской клиники"></a>
 
 [Телефон](https://romantrnt.github.io/mishka-s2s/docs/expo/) · [Оператор](https://romantrnt.github.io/mishka-s2s/docs/expo/operator.html) · [3D-модель](https://romantrnt.github.io/mishka-s2s/docs/phone/)
