@@ -30,7 +30,7 @@ This site lives only on the `personal-site-pages` branch under `site/`. The prof
 
 The source branch contains the original profile files for history, so it must **never** be selected as the Pages publication source. The deploy branch `personal-site-live` must contain only `index.html`, `.nojekyll` and the verified build's `assets/` directory. Profile GIFs, source code, rejected previews and private hosting metadata must not be copied there.
 
-Wait for the owner's confirmed fresh MP4. Do not use frames from the profile GIF, the Woody/letters/wall trial, any rejected preview, or the old reel as either video or poster.
+The owner confirmed the current mixed-media film on 2026-12-12 and authorized publication. Do not use frames from the profile GIF, the Woody/letters/wall trial, any rejected preview, or the old reel as either video or poster.
 
 After receiving the approved film, run `npm run stage:pages` from `site/`. This runs media, build and path checks, then creates an isolated clean publication directory (by default `../roman-pages-public` beside the repository). It does not copy the source branch root or profile media. The destination must be empty, preventing old rejected files from surviving a merge-copy. `PAGES_STAGE_DIRECTORY` can select another fresh empty directory.
 

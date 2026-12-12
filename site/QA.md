@@ -1,3 +1,11 @@
+# Approved film release — 2026-12-12
+
+The owner confirmed the new mixed-media loop and explicitly authorized Pages publication. The earlier pending/withdrawn entries below are historical. Current film: 960×640, 5.4 seconds, 5 fps, H.264, silent; web SHA-256 `e499abbf9d2ce01b3ab9efa2d29faba1e3d93608588890a127a87812727a4680`. All 27 input frames inspected: courtyard/puddle, umbrella, knitted cloud and paper plane; no Woody, lettering, tram or profile-reel frames.
+
+Production build, TypeScript, public asset-path guard and real WASM tests pass. The exact production build plays the approved loop after scrolling at a 333 CSS-pixel viewport; project dialog stays within the viewport. Pages source is still unconfigured at the prepublication check; public verification follows deployment.
+
+---
+
 # Pages preparation checks
 
 Prepared 2026-12-11. This is a source checkpoint pending the approved new abstract film, not a published final website.
