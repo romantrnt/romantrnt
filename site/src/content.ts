@@ -1,11 +1,16 @@
+import folderIcon from './icons/folder.svg';
+import postsIcon from './icons/posts.svg';
+import aboutIcon from './icons/about.svg';
+import contactsIcon from './icons/contacts.svg';
+import playgroundIcon from './icons/playground.svg';
 import {asset} from './assets';
 export const page=(path='')=>`${import.meta.env.BASE_URL}${path.replace(/^\//,'')}`;
 export const sections=[
- {key:'folder',name:'Folder',icon:'folder',line:'Images, films and loose files.'},
- {key:'posts',name:'Posts',icon:'posts',line:'Stories from things I make.'},
- {key:'about',name:'About',icon:'about',line:'Roman. A few things I make.'},
- {key:'contacts',name:'Contacts',icon:'contacts',line:'Find me elsewhere.'},
- {key:'playground',name:'Playground',icon:'playground',line:'Move things. Make a mess.'}
+ {key:'folder',name:'Folder',icon:folderIcon,line:'Images, films and loose files.'},
+ {key:'posts',name:'Posts',icon:postsIcon,line:'Stories from things I make.'},
+ {key:'about',name:'About',icon:aboutIcon,line:'Roman. A few things I make.'},
+ {key:'contacts',name:'Contacts',icon:contactsIcon,line:'Find me elsewhere.'},
+ {key:'playground',name:'Playground',icon:playgroundIcon,line:'Move things. Make a mess.'}
 ] as const;
 export const contacts=[{name:'GitHub',handle:'romantrnt',url:'https://github.com/romantrnt'},{name:'LinkedIn',handle:'romantrnt',url:'https://www.linkedin.com/in/romantrnt/'}];
 export {default as topics} from './topics.json';

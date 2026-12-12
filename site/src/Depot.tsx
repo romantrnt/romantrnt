@@ -33,7 +33,7 @@ export function Depot({night}:{night:boolean}){
  <div className="sr-only" role="status" aria-live="polite">{announcement}</div>
  <button className="sculpture" onClick={()=>choose(4)} aria-label="Preview Playground"><canvas ref={canvas} width="380" height="380"/><span>Playground</span></button>
  <Clerk look={look} quip={quip} onClick={()=>{setQuip(q=>q+1)}}/>
- <div className="object-shelf" role="group" aria-label="Choose a section">{sections.map((section,i)=><button key={section.key} className={`object object-${i} ${selected===i?'selected':''}`} onClick={()=>choose(i)} aria-pressed={selected===i}><img src={asset(`portal-${section.icon}.svg`)} alt=""/><span>{section.name}</span></button>)}</div>
+ <div className="object-shelf" role="group" aria-label="Choose a section">{sections.map((section,i)=><button key={section.key} className={`object object-${i} ${selected===i?'selected':''}`} onClick={()=>choose(i)} aria-pressed={selected===i}><img src={section.icon} alt=""/><span>{section.name}</span></button>)}</div>
  <section className="inspector depot-inspector" ref={inspector} aria-label="Section preview"><div className="window-title"><TrafficLights/><span className="window-name">{sections[selected].name}</span></div><div className="inspector-body"><SectionPreview selected={selected}/></div></section>
  <span className="sr-only" role="status">{error?'Interactive letters unavailable. Sections still open.':engine?'Interactive letters ready.':'Loading interactive letters…'}</span>
  </section>

@@ -48,7 +48,7 @@ Playground supports pointer dragging; arrow keys move the focused object, Q/E ro
 
 ## Current review candidate
 
-The five hand-drawn SVG characters are integrated into the actual scene and section pages. This candidate is not deployed. The existing live branch and owner-only Site remain on the approved pre-rework scene with the corrected clerk contour. Do not publish this redesign until the owner explicitly approves the final deployment.
+The final rework replaces the rejected uniform room template. Folder is a physical open binder; Posts is a dense forum; About is a working CRT channel selector; Contacts is a wall patch panel; Playground uses the actual five hero letters on the warehouse floor. Final publication to the existing Pages branch and owner-only Site was explicitly authorized on 2026-12-12. The approved main scene and corrected clerk contour remain.
 
 ### Add a real forum thread
 
