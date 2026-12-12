@@ -10,6 +10,6 @@ for(const args of [['scripts/verify-media.mjs'],['scripts/verify-public-build.mj
 const target=resolve(process.env.PAGES_STAGE_DIRECTORY||join(root,'..','roman-pages-public'));
 if(existsSync(target)&&readdirSync(target).length)throw Error('Publication staging directory must be empty. Select a fresh PAGES_STAGE_DIRECTORY.');
 function copy(dir,dst){mkdirSync(dst,{recursive:true});for(const name of readdirSync(dir)){const src=join(dir,name),out=join(dst,name);if(statSync(src).isDirectory())copy(src,out);else copyFileSync(src,out);}}
-mkdirSync(target,{recursive:true});copyFileSync(join(site,'dist/index.html'),join(target,'index.html'));copy(join(site,'dist/assets'),join(target,'assets'));writeFileSync(join(target,'.nojekyll'),'');
+mkdirSync(target,{recursive:true});copy(join(site,'dist'),target);writeFileSync(join(target,'.nojekyll'),'');
 const checked=spawnSync(process.execPath,['scripts/verify-public-build.mjs',target,'/romantrnt/'],{stdio:'inherit'});if(checked.status!==0)process.exit(checked.status||1);
 console.log('Staged only the verified build at '+target+'. Publish it from a separate personal-site-live branch; never publish the source/profile branch.');
