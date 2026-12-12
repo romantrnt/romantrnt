@@ -2,7 +2,16 @@
 
 The owner confirmed the new mixed-media loop and explicitly authorized Pages publication. The earlier pending/withdrawn entries below are historical. Current film: 960×640, 5.4 seconds, 5 fps, H.264, silent; web SHA-256 `e499abbf9d2ce01b3ab9efa2d29faba1e3d93608588890a127a87812727a4680`. All 27 input frames inspected: courtyard/puddle, umbrella, knitted cloud and paper plane; no Woody, lettering, tram or profile-reel frames.
 
-Production build, TypeScript, public asset-path guard and real WASM tests pass. The exact production build plays the approved loop after scrolling at a 333 CSS-pixel viewport; project dialog stays within the viewport. Pages source is still unconfigured at the prepublication check; public verification follows deployment.
+Production build, TypeScript, public asset-path guard and real WASM tests pass. The exact production build plays the approved loop after scrolling at a 333 CSS-pixel viewport; project dialog stays within the viewport. Pages source was unconfigured at the prepublication check. Deployment attempt and final state are recorded below.
+
+## Publication attempt and final verification
+
+- Source pushed normally to `personal-site-pages`, release commit `e919e3f85b35bcddf8e5d3e25fe78f2545e267d5`.
+- Clean deploy artifact pushed normally to `personal-site-live`, commit `564f7137a9da69b91f351226d51f72bfec0d3875`. The branch root contains only `.nojekyll`, `index.html`, and `assets/`; current assets contain only the confirmed film/poster, no rejected movies or profile GIF.
+- The browser-tested production dist is byte-identical to the canonical publication dist (30 files). Tests passed at 1180 and 333 CSS pixels: both themes, all five project dialogs, keyboard letter activation, WASM running, readable labels, no horizontal overflow, video duration 5.4 s / readyState 4 / muted / loop / no controls. The movie plays in its visible section and pauses offscreen. This is desktop browser testing at narrow width, not a real touchscreen/device test. Earlier reduced-motion implementation checks remain applicable; no new OS preference emulation was performed during this release.
+- POST `repos/romantrnt/romantrnt/pages` with legacy source branch `personal-site-live`, path `/`, was denied: HTTP 403 `Resource not accessible by integration`. No setting change occurred; readback confirms `has_pages=false`, GET Pages API 404, and unauthenticated `https://romantrnt.github.io/romantrnt/` returns 404. Public interaction/media verification could therefore not run. The failed creation was not retried without new rights.
+- `main` remains `3dce90dc10a2cd004db953e921bd4ceb6b873245`; no profile README/GIF or other site/access changes were made.
+- To complete: with Pages write and Administration write permissions, enable Pages from `personal-site-live` root `/` (Deploy from a branch), then wait for the GitHub Pages build and verify the returned public URL. Do not choose the source branch or main.
 
 ---
 
