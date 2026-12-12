@@ -3,6 +3,7 @@ import {projects} from './projects';
 import {asset} from './assets';
 import {LoadingDither} from './LoadingDither';
 import film from './media.json';
+import {TrafficLights} from './TrafficLights';
 
 export function ProjectField({reduced,selected,onSelect}:{reduced:boolean;selected:number;onSelect:(i:number)=>void}){
  const dialog=useRef<HTMLDialogElement|null>(null),video=useRef<HTMLVideoElement|null>(null);
@@ -17,7 +18,7 @@ export function ProjectField({reduced,selected,onSelect}:{reduced:boolean;select
    <a className="field-source" href={`https://github.com/romantrnt/${p.repo}`} target="_blank" rel="noreferrer">Source</a>
   </article>)}</div>
   <dialog className="inspector project-dialog" ref={dialog} aria-labelledby="project-dialog-title">
-   <div className="window-title"><button className="dialog-close" type="button" onClick={()=>dialog.current?.close()} aria-label="Close project details"/><span className="window-name">Object Info</span><span className="mac-zoom" aria-hidden="true"/></div>
+   <div className="window-title"><TrafficLights onClose={()=>dialog.current?.close()}/><span className="window-name">Object Info</span></div>
    <div className="inspector-body"><div className="project-meta">{p.tag}<span>PUBLIC SOURCE</span></div><h2 id="project-dialog-title">{p.name}</h2><p className="project-hook">{p.kind}</p><p className="project-description">{p.description}</p><div className="project-links"><a href={`https://github.com/romantrnt/${p.repo}`} target="_blank" rel="noreferrer">Open source</a><a href={p.demo} target="_blank" rel="noreferrer">{p.demoLabel}</a></div></div><div className="window-footer">{selected+1} of 5 objects recovered<span>by Roman</span></div>
   </dialog>
  </section>

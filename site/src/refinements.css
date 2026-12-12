@@ -24,18 +24,21 @@
 .project-links a:active{background:#202322;color:#fafaf6;box-shadow:none}
 .window-footer{border-top:1px solid #81867f;background:#e2e3dc;color:#3d453e}
 
-/* Give the complete line box an ordinary shape, with room inside the border. */
-.speech{width:220px;max-width:calc(100vw - 40px);height:auto;padding:12px 16px;border-radius:21px 21px 21px 5px;line-height:1.5;text-align:left;white-space:normal;overflow:visible;overflow-wrap:break-word}
-.speech::after{content:'';position:absolute;left:24px;bottom:-10px;width:14px;height:14px;background:#e9e9dc;border-right:2px solid #293742;border-bottom:2px solid #293742;transform:skewY(28deg);clip-path:polygon(0 0,100% 0,100% 100%)}
+/* Original dcf59b0 bubble silhouette; extra inset keeps text inside the curves. */
+.speech{width:220px;max-width:calc(100vw - 40px);height:auto;padding:22px 28px;border-radius:48% 46% 48% 18%;line-height:1.5;text-align:left;white-space:normal;overflow:visible;overflow-wrap:break-word}
 
 /* The selected label follows its text, independently of the object icon. */
 .object>span{display:block;position:relative;left:50%;transform:translateX(-50%);width:max-content;max-width:none;margin:0;padding:5px 8px;white-space:nowrap;text-align:center;line-height:1.35}
 
 @media(max-width:650px){
- .speech{width:180px;max-width:180px;left:25px;padding:11px 14px;font-size:11px;line-height:1.5;border-radius:18px 18px 18px 4px}
+ .speech{width:180px;max-width:180px;left:25px;padding:20px 26px;font-size:11px;line-height:1.5}
  .object-shelf{left:7%;right:9%}
  .object>span{font-size:10px;padding:5px 6px}
  .project-links a,.project-links a:first-child{font-size:12px}
 }
 /* Stacked Macintosh buttons need more room at the narrowest widths. */
 @media(max-width:380px){.stage{height:1360px}}
+/* Keep the restored oval clear of the existing instruction line. */
+@media(min-width:1051px){.speech{bottom:215px}}
+@media(min-width:1500px){.speech{bottom:230px}}
+@media(max-width:650px){.speech{bottom:175px}.letter-instruction{top:350px}}

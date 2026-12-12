@@ -5,6 +5,7 @@ import {projects} from './projects';
 import {asset} from './assets';
 import {LoadingDither} from './LoadingDither';
 import {ProjectField} from './ProjectField';
+import {TrafficLights} from './TrafficLights';
 import './style.css';
 import './refinements.css';
 import './site-theme.css';
@@ -37,16 +38,16 @@ function App(){
  <div className="scene-photo"/><div className="shade"/>
  {(!sceneReady||(!engine&&!error))&&<LoadingDither label="Loading the depot" reduced={reduced}/>}
  <div className="scene-heading"><span className="eyebrow">PERSONAL EFFECTS DEPARTMENT</span><h1><span className="sr-only">Roman. Objects out of place.</span><span aria-hidden="true">Objects out of place.</span></h1><p>I make software that leaves the screen.</p></div>
- <div className="letter-line" aria-label="Roman: interactive letters">{'ROMAN'.split('').map((l,i)=><button key={l} ref={el=>{letters.current[i]=el}} className={`letter letter-${i} state-${changed[i]}`} style={letterInk(i,changed[i]) as React.CSSProperties} aria-label={`Transform letter ${l}`} disabled={!engine} onPointerEnter={e=>{if(e.pointerType==='mouse')mutate(i)}} onFocus={()=>setLastWord(`${l} is ready. Press Enter to change it.`)} onClick={()=>mutate(i)}><span aria-hidden="true">{glyphs[i][changed[i]]}</span><small>{words[i]}</small></button>)}</div>
+ <div className="letter-line" aria-label="Roman: interactive letters">{'ROMAN'.split('').map((l,i)=><button key={l} ref={el=>{letters.current[i]=el}} className={`letter letter-${i} state-${changed[i]}`} style={letterInk(i,changed[i]) as React.CSSProperties} aria-label={`Transform letter ${l}`} disabled={!engine} onPointerEnter={e=>{if(e.pointerType==='mouse')mutate(i)}} onFocus={()=>setLastWord(`${l} is ready. Press Enter to change it.`)} onClick={()=>mutate(i)}><span aria-hidden="true">{glyphs[i][changed[i]]}</span></button>)}</div>
  <div className="letter-instruction" aria-live="polite">{lastWord}</div>
  <button className="sculpture" onClick={()=>choose(3)} aria-label="Inspect the wire sculpture: ZipSearch"><canvas ref={canvas} width="380" height="380"/><span>unidentified compressed object</span></button>
  <Clerk look={look} quip={quip} onClick={()=>{setQuip(q=>q+1)}}/>
  <div className="object-shelf" role="group" aria-label="Select a project">{projects.map((p,i)=><button key={p.repo} className={`object object-${i} ${selected===i?'selected':''}`} onClick={()=>choose(i)} aria-pressed={selected===i}><img src={asset(`${p.file}.png`)} alt=""/><span>{p.name}</span></button>)}</div>
- <section className="inspector" ref={inspector} aria-label="Project inspector"><div className="window-title"><span className="mac-close" aria-hidden="true"/><span className="window-name">Object Info</span><span className="mac-zoom" aria-hidden="true"/></div><div className="inspector-body"><div className="project-meta">{project.tag}<span>PUBLIC SOURCE</span></div><h2>{project.name}</h2><p className="project-hook">{project.kind}</p><p className="project-description">{project.description}</p><div className="project-links"><a href={`https://github.com/romantrnt/${project.repo}`} target="_blank" rel="noreferrer">Open source</a><a href={project.demo} target="_blank" rel="noreferrer">{project.demoLabel}</a></div></div><div className="window-footer">{selected+1} of 5 objects recovered<span>by Roman</span></div></section>
+ <section className="inspector" ref={inspector} aria-label="Project inspector"><div className="window-title"><TrafficLights/><span className="window-name">Object Info</span></div><div className="inspector-body"><div className="project-meta">{project.tag}<span>PUBLIC SOURCE</span></div><h2>{project.name}</h2><p className="project-hook">{project.kind}</p><p className="project-description">{project.description}</p><div className="project-links"><a href={`https://github.com/romantrnt/${project.repo}`} target="_blank" rel="noreferrer">Open source</a><a href={project.demo} target="_blank" rel="noreferrer">{project.demoLabel}</a></div></div><div className="window-footer">{selected+1} of 5 objects recovered<span>by Roman</span></div></section>
  <div className="scene-bottom"><span>NOT EVERYTHING BELONGS IN A BROWSER.</span><span className="engine-state" role="status">{error?'Motion engine unavailable. Projects still open.':engine?'Rust/WASM · running':'Starting the sorting machine…'}</span></div>
  </section>
  <ProjectField reduced={reduced} selected={selected} onSelect={choose}/>
- </main><footer className="dither-footer"><div className="footer-dither" aria-hidden="true"/><div className="footer-top"><span>ROMAN / SOFTWARE</span><a href="#top">Back to the depot</a></div><a className="footer-name" href="https://github.com/romantrnt" target="_blank" rel="noreferrer">romantrnt</a><div className="footer-bottom"><span>Objects out of place.</span><a href="https://github.com/romantrnt" target="_blank" rel="noreferrer">GitHub</a></div></footer>
+ </main><footer><a className="wordmark" href="#top">romantrnt<span>®</span></a><p>Built by curiosity. Held together by software.</p><a href="https://github.com/romantrnt" target="_blank" rel="noreferrer">Find me on GitHub</a></footer>
  </div>
 }
 createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);
