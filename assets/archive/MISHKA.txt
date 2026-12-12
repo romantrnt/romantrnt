@@ -1,0 +1,7 @@
+A voice phone for a children’s clinic. Pick up the handset to talk, play a game or hear a story in Russian. Seven illuminated buttons give visitors another way to navigate.
+
+Lift → listen → speak or press a key. The phone introduces itself in Russian. Voice and the seven illuminated keys offer two ways into the same activities.
+
+The browser demos show the console interface. The handset and physical lights run on the installation.
+
+Source: https://github.com/romantrnt/mishka-s2s
