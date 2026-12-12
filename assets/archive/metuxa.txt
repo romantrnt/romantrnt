@@ -1,7 +1,0 @@
-Put your Linux desktop inside a Quest. Start sharing from the GTK app, pair the headset, then open the stream as a resizable Horizon Home window.
-
-Start with one screen and both devices on the same local network.
-
-View-only by default. Movement, clicks, scroll and keyboard are separate controls shared across panels.
-
-Source: https://github.com/romantrnt/metuxa
