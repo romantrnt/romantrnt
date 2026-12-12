@@ -1,6 +1,6 @@
 # Roman / Objects out of place
 
-React + TypeScript with real Rust/WASM. Five public projects, mutable letters, a warehouse scene, Aqua/Leopard-era Macintosh windows, an abstract film background and a dithered footer. No backend, analytics or visitor database.
+React + TypeScript with real Rust/WASM. Five public projects, mutable letters, a warehouse scene, Aqua/Leopard-era Macintosh windows, an abstract film background and the original compact footer. No backend, analytics or visitor database.
 
 ## Development
 
@@ -38,4 +38,4 @@ Create the separate `personal-site-live` deployment branch from that clean direc
 
 ## Credits
 
-Project descriptions and object icons come from the public [romantrnt profile](https://github.com/romantrnt/romantrnt). The warehouse plate is generated, and the interactive clerk is an original SVG drawing. The footer uses a generated Bayer threshold pattern. Font and dependency license notices are included with the assets.
+Project descriptions and object icons come from the public [romantrnt profile](https://github.com/romantrnt/romantrnt). The warehouse plate is generated, and the interactive clerk is an original SVG drawing. Font and dependency license notices are included with the assets.

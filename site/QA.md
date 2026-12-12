@@ -1,3 +1,21 @@
+# Live Pages refinement — 2026-12-12
+
+Pages is now active at https://romantrnt.github.io/romantrnt/, served from the unchanged `personal-site-live` branch root. The owner enabled Pages after the earlier permission block below. Current deployed release: `558a09cee2801c060061b20c15bf8bdb57692df2`; source implementation: `cf56c94`.
+
+- Restored the original `dcf59b0` speech bubble silhouette (48% / 46% / 48% / 18% radii), retaining complete line boxes, safe inner padding, wrapping and responsive clearance. All five quips were checked on the live desktop and narrow site without clipping.
+- Restored the exact footer markup from Sites version 2, commit `c07fbbe`, with the existing original desktop/mobile footer CSS. No dither footer markup or generated dither asset is served.
+- Shared traffic-light row in both inspectors: three 12×12 px circles, x offsets 0/18/36, y offsets all 0; confirmed on all five live project dialogs at 1180 and 333 CSS px. Red dialog close and Escape work; the previously decorative lights remain decorative.
+- Dark surfaces, borders and gradients use neutral equal-RGB greys. Browser computed styles confirm neutral page/header, panels, title gradients, buttons, captions, bubble, footer and backdrop. Dark warehouse background is greyscale; the approved video, original character, object art, letters and system lights keep their authored colours.
+- Removed the letter hover labels from the DOM; no native title or tooltip remains. Real mouse hover changed M from variant 1 to 2 with zero tooltip nodes, click changed it to 3, and Enter activation worked. Accessible names and pointer cursor remain.
+- Live URL returned HTTP 200 with fresh hashed assets on normal reload (no cache-busting query): `index-C4kmK65S.js` and `index-BmTEwbHa.css`. All 29 production files returned 200 and matched the local dist byte for byte, including MP4, poster, WASM and fonts.
+- Both themes were inspected visually wide and narrow; five project dialogs stayed within the 333 px viewport. All images loaded, no horizontal overflow, footer links remained visible. The approved 5.4 s muted loop plays after scrolling, readyState 4; actual live MP4 URL uses `/romantrnt/assets/project-field.mp4`. Rust/WASM running state and letter mutations were verified live. Loader remains the same ascii-reveal implementation.
+- Build/path/media checks, TypeScript and meaningful WASM tests passed. No real touchscreen or separate physical mobile device was available; native mouse, click and keyboard plus a 333 CSS-pixel browser viewport were used.
+- `main`, profile README/GIF, Sites access and Pages source/domain settings were not changed. No rejected media is in the deployed tree.
+
+Earlier preparation/publication notes below are historical.
+
+---
+
 # Approved film release — 2026-12-12
 
 The owner confirmed the new mixed-media loop and explicitly authorized Pages publication. The earlier pending/withdrawn entries below are historical. Current film: 960×640, 5.4 seconds, 5 fps, H.264, silent; web SHA-256 `e499abbf9d2ce01b3ab9efa2d29faba1e3d93608588890a127a87812727a4680`. All 27 input frames inspected: courtyard/puddle, umbrella, knitted cloud and paper plane; no Woody, lettering, tram or profile-reel frames.
