@@ -45,3 +45,13 @@ Project descriptions and object icons come from the public [romantrnt profile](h
 The five section routes and three forum threads are prebuilt HTML entry points, so direct visits and refresh work without a server rewrite at either Vite base. Folder uses query parameters for its path and selected file. Its images, local approved film, corrected original clerk SVG and literal README excerpts are public artifacts. The forum and About text use the public READMEs of MISHKA (default `mishka` branch), metuxa and Wwatcher. Contacts contains only the public GitHub and LinkedIn profile. No email address, exhibition transcript, visitor data, profile reel or private hosting URL is included.
 
 Playground supports pointer dragging; arrow keys move the focused object, Q/E rotate it and Enter changes a letter through the local Rust/WASM engine. Colour, rotation and reset have explicit controls. The icon artwork and physical folder are original SVG/CSS.
+
+## Current review candidate
+
+The five hand-drawn SVG characters are integrated into the actual scene and section pages. This candidate is not deployed. The existing live branch and owner-only Site remain on the approved pre-rework scene with the corrected clerk contour. Do not publish this redesign until the owner explicitly approves the final deployment.
+
+### Add a real forum thread
+
+Add one complete record to `src/topics.json`: unique lowercase hyphenated `slug`, `title`, `category`, local `icon`, `lede`, factual `paragraphs`, and public `sources`. This is the only topic list. The forum, thread reader, Vite HTML entries and build validator all use it. Vite creates any missing thread shell during the build and removes that temporary source shell afterwards; the generated HTML remains in dist. Do not add a separate hardcoded route list.
+
+Build both bases with `npm run build:pages` and `npx vite build --outDir dist-root`; validate the second with `node scripts/verify-public-build.mjs dist-root /`. The fourth-thread QA fixture is not part of the product.

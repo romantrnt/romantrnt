@@ -11,12 +11,13 @@ function FileContents({file}:{file:ArchiveFile}){
  return failed?<p role="alert">This file could not be loaded. You can still open the original below.</p>:<pre className="file-text">{text||'Loading…'}</pre>;
 }
 function PaperStack({files,onOpen}:{files:ArchiveFile[];onOpen:(f:ArchiveFile)=>void}){
- const [index,setIndex]=useState(0);const start=useRef(0),moved=useRef(false);const f=files[index%Math.max(1,files.length)];
+ const [index,setIndex]=useState(0);const start=useRef(0),moved=useRef(false),pointer=useRef<number|null>(null),paper=useRef<HTMLButtonElement|null>(null);const f=files[index%Math.max(1,files.length)];
  useEffect(()=>{setIndex(0)},[files.map(f=>f.id).join('|')]);
+ useEffect(()=>{if(!f||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const a=paper.current?.animate([{transform:'rotateY(-48deg) rotate(-7deg) translateX(-22px)',opacity:.65},{transform:'rotateY(0) rotate(5deg)',opacity:1}],{duration:360,easing:'ease-out'});return()=>a?.cancel()},[f?.id]);
  const turn=(step:number)=>setIndex(i=>(i+step+files.length)%Math.max(1,files.length));
  return <div className="folder-object-wrap"><div className="folder-object">
   <div className="folder-back" aria-hidden="true"/><div className="paper-shadow" aria-hidden="true"/>
-  {f&&<button key={f.id} className="loose-paper" aria-label={'Open '+f.name} onPointerDown={e=>{start.current=e.clientX;moved.current=false;e.currentTarget.setPointerCapture(e.pointerId)}} onPointerUp={e=>{const dx=e.clientX-start.current;if(Math.abs(dx)>35){moved.current=true;turn(dx>0?-1:1)}}} onClick={()=>{if(moved.current){moved.current=false;return}onOpen(f)}} onKeyDown={e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();turn(e.key==='ArrowLeft'?-1:1)}}}>
+  {f&&<button ref={paper} className="loose-paper" aria-label={'Open '+f.name} onPointerDown={e=>{start.current=e.clientX;moved.current=false;pointer.current=e.pointerId;e.currentTarget.setPointerCapture(e.pointerId)}} onPointerCancel={()=>{pointer.current=null;moved.current=true}} onPointerUp={e=>{if(pointer.current!==e.pointerId)return;pointer.current=null;const dx=e.clientX-start.current;if(Math.abs(dx)>35){moved.current=true;turn(dx>0?-1:1)}}} onClick={()=>{if(moved.current){moved.current=false;return}onOpen(f)}} onKeyDown={e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();turn(e.key==='ArrowLeft'?-1:1)}}}>
    <span className="paper-file-name">{f.name}</span>
    {f.kind==='image'?<img src={fileURL(f)} alt="" draggable="false"/>:f.kind==='video'?<img src={asset('project-field-poster.webp')} alt="" draggable="false"/>:<span className="paper-excerpt">{f.caption}<br/><br/>Open to read.</span>}
   </button>}

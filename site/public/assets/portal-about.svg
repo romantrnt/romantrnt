@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220"><defs><linearGradient id="a" x2=".8" y2="1"><stop stop-color="#f7da83"/><stop offset=".6" stop-color="#bf8b3b"/><stop offset="1" stop-color="#997035"/></linearGradient><linearGradient id="b" x2=".7" y2="1"><stop stop-color="#aec7d1"/><stop offset=".55" stop-color="#658896"/><stop offset="1" stop-color="#3e596b"/></linearGradient><linearGradient id="c" x2=".4" y2="1"><stop stop-color="#d88671"/><stop offset=".65" stop-color="#934e46"/><stop offset="1" stop-color="#633b3a"/></linearGradient><linearGradient id="p" x2=".3" y2="1"><stop stop-color="#fffdf0"/><stop offset="1" stop-color="#c2c5bd"/></linearGradient><filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.8"><feDropShadow dx="5" dy="8" stdDeviation="3" flood-color="#111b27" flood-opacity=".5"/></filter></defs><g stroke="#202935" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)"><path d="M48 30L169 24 187 39 189 187 66 201 42 181Z" fill="#663c3a"/><path d="M61 41L177 34 181 184 65 194Z" fill="url(#p)"/><path d="M39 38L155 29 165 180 49 191Z" fill="url(#c)"/><path d="M49 39L61 187" stroke="#e6a087" stroke-width="3"/><path d="M131 29L132 66 144 56 153 63 152 28" fill="#c8b56b"/><text x="78" y="142" stroke="#562f2e" fill="#e3d8b1" font-family="Georgia,serif" font-size="93" font-weight="bold" transform="rotate(-5 100 100)">R</text><path d="M75 167L144 161" stroke="#cd9882" stroke-width="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 168"><g stroke="#232329" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M23 143L33 117 63 111 62 90 42 80 50 60 45 34 63 20 83 27 105 16 119 39 114 61 140 75 117 89 109 110 142 119 148 147 104 142 79 151Z" fill="#b69ae4"/>
+<path d="M42 128L32 138M121 126L135 136" fill="none" stroke-width="3.5"/>
+<ellipse cx="75" cy="57" rx="13" ry="18" transform="rotate(10 75 57)" fill="#f6f2e2"/>
+<path d="M96 44C115 39 123 67 105 72 91 75 85 49 96 44Z" fill="#f6f2e2"/>
+<ellipse cx="81" cy="61" rx="5" ry="8" fill="#232329" stroke="none"/>
+<ellipse cx="107" cy="58" rx="4" ry="6" fill="#232329" stroke="none"/>
+<path d="M72 91L103 84 98 102 80 106Z" fill="#26242b"/>
+<path d="M81 91L94 88 95 107 83 108Z" fill="#f6f2e2" stroke-width="2.8"/>
+<path d="M71 25L78 8 86 21M46 98L35 94" fill="none" stroke-width="3.5"/>
+</g></svg>

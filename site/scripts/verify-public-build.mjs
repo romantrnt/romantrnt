@@ -1,3 +1,4 @@
+import {routes} from './routes.mjs';
 import {readFileSync,readdirSync,statSync,existsSync} from 'node:fs';
 import {join} from 'node:path';
 const dir=process.argv[2]||'dist',base=process.argv[3]||'/romantrnt/';
@@ -18,4 +19,4 @@ if(existsSync(join(dir,'.openai')))throw Error('Private Site manifest must not b
 for(const n of ['engine.wasm','depot.webp','phone.png','tux.png','pop.png','zip.png','koala.png'])if(!existsSync(join(dir,'assets',n)))throw Error(`Missing ${n}`);
 console.log(`Public build verified at base ${base}; CSS, font, image and WASM paths exist; no private hosting data.`);
 
-for(const r of ['folder','posts','about','contacts','playground','posts/seven-keys','posts/windows-in-a-headset','posts/same-moment'])if(!existsSync(join(dir,r,'index.html')))throw Error('Missing direct-entry page: '+r);
+for(const r of routes)if(!existsSync(join(dir,r,'index.html')))throw Error('Missing direct-entry page: '+r);

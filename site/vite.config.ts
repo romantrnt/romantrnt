@@ -1,4 +1,8 @@
 import {defineConfig} from 'vite';
-import {resolve} from 'node:path';
-const routes=['','folder','posts','about','contacts','playground','posts/seven-keys','posts/windows-in-a-headset','posts/same-moment'];
-export default defineConfig({build:{rollupOptions:{input:Object.fromEntries(routes.map(r=>[r||'home',resolve(process.cwd(),r,'index.html')]))}}});
+import {readFileSync,existsSync,mkdirSync,writeFileSync,unlinkSync,rmdirSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {routes} from './scripts/routes.mjs';
+// Missing thread entry points use the real app shell and are temporary source files.
+const temporary:string[]=[];
+for(const route of routes){const file=resolve(process.cwd(),route,'index.html');if(!existsSync(file)){mkdirSync(dirname(file),{recursive:true});writeFileSync(file,readFileSync('index.html'));temporary.push(file)}}
+export default defineConfig({plugins:[{name:'thread-entry-points',closeBundle(){for(const file of temporary){unlinkSync(file);try{rmdirSync(dirname(file))}catch{}}}}],build:{rollupOptions:{input:Object.fromEntries(routes.map((r:string)=>[r||'home',resolve(process.cwd(),r,'index.html')]))}}});

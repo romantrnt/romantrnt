@@ -18,7 +18,7 @@ for(let letter=0;letter<5;letter++){
  assert.equal(e.body((letter+1)%5,3),0,'letter counters remain independent');
 }
 e.reset();assert.equal(e.impulse(0),1,'reset restarts mutation cycle');
-const source=readFileSync('src/main.tsx','utf8')+readFileSync('src/content.ts','utf8');const links=[...source.matchAll(/https:\/\/[^\s'"`]+/g)].map(m=>m[0]);
+const source=readFileSync('src/main.tsx','utf8')+readFileSync('src/content.ts','utf8')+readFileSync('src/topics.json','utf8');const links=[...source.matchAll(/https:\/\/[^\s'"`]+/g)].map(m=>m[0]);
 assert.ok(links.every(l=>l.startsWith('https://github.com/romantrnt')||l.startsWith('https://romantrnt.github.io/')||l.startsWith('https://www.linkedin.com/in/romantrnt/')));
 for(const file of ['phone.png','tux.png','pop.png','zip.png','koala.png','mascot.png','depot.webp','engine.wasm'])assert.ok(existsSync(`public/assets/${file}`),file);
 assert.ok(existsSync('dist/index.html'));assert.ok(readdirSync('dist/assets').some(f=>f.endsWith('.wasm')));
