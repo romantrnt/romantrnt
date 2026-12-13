@@ -16,7 +16,7 @@
 
 ## За рабочим столом
 
-- **[kriv](https://github.com/romantrnt/kriv)** — нативный редактор на C++/Qt для комнат по обмерам, эскизов с ограничениями и редактируемых твёрдых тел. Мебель и CAD-тела находятся в общем плане и 3D-сцене. [Исходники CAD RC](https://github.com/romantrnt/kriv/tree/release/0.6-cad-layout-candidate.4) / [Linux 0.6 RC](https://github.com/romantrnt/kriv/releases/tag/v0.6-cad-layout-candidate.4)
+- **[kriv](https://github.com/romantrnt/kriv)** — нативное пространство C++/Qt для комнат по обмерам, CAD с ограничениями и локального Cycles CPU. План, редактируемые детали, мебель и узлы материалов находятся в одном проекте. [Исходники 0.7.0](https://github.com/romantrnt/kriv/tree/v0.7.0) / [Пакеты Arch и экспериментальный Windows x64](https://github.com/romantrnt/kriv/releases/tag/v0.7.0). Комплектность Windows проверяется аудитом; запуск на обычном рабочем столе Windows ещё не проверен.
 - **[metuxa](https://github.com/romantrnt/metuxa)** переносит окна Linux в Quest. [AppImage + APK](https://github.com/romantrnt/metuxa/releases/tag/v0.4.2)
 - **[wwatcher](https://github.com/romantrnt/wwatcher)** синхронизирует воспроизведение в комнате. [Открыть комнату](https://170.168.16.240/) / [Нативные сборки](https://github.com/romantrnt/wwatcher/releases/tag/v0.3.0-rc.1)
 - **[ZipSearch](https://github.com/romantrnt/zipsearch)** находит файлы и записи внутри ZIP-архивов. [Установка](https://github.com/romantrnt/zipsearch#install)

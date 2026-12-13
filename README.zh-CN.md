@@ -16,7 +16,7 @@
 
 ## 从桌面出发
 
-- **[kriv](https://github.com/romantrnt/kriv)** 是原生 C++/Qt 编辑器，用于按测量尺寸绘制房间、创建带约束的草图及可编辑实体。家具和 CAD 实体共用平面图与 3D 场景。[CAD RC 源码](https://github.com/romantrnt/kriv/tree/release/0.6-cad-layout-candidate.4) / [Linux 0.6 RC](https://github.com/romantrnt/kriv/releases/tag/v0.6-cad-layout-candidate.4)
+- **[kriv](https://github.com/romantrnt/kriv)** 是用于按尺寸绘制房间、约束 CAD 和本地 Cycles CPU 渲染的原生 C++/Qt 工作空间。平面图、可编辑零件、家具和材质节点共用一个项目。[0.7.0 源码](https://github.com/romantrnt/kriv/tree/v0.7.0) / [Arch 包与实验性 Windows x64](https://github.com/romantrnt/kriv/releases/tag/v0.7.0)。Windows 包完整性通过审计检查，普通 Windows 桌面运行仍未验证。
 - **[metuxa](https://github.com/romantrnt/metuxa)** 将 Linux 窗口放进 Quest。[AppImage + APK](https://github.com/romantrnt/metuxa/releases/tag/v0.4.2)
 - **[wwatcher](https://github.com/romantrnt/wwatcher)** 让同一房间的播放保持同步。[打开房间](https://170.168.16.240/) / [原生应用](https://github.com/romantrnt/wwatcher/releases/tag/v0.3.0-rc.1)
 - **[ZipSearch](https://github.com/romantrnt/zipsearch)** 查找 ZIP 归档内的文件和记录。[安装](https://github.com/romantrnt/zipsearch#install)
