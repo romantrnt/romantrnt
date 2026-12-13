@@ -16,7 +16,7 @@
 
 ## From a desktop
 
-- **[kriv](https://github.com/romantrnt/kriv)** is a native C++/Qt editor for measured rooms, constrained sketches and editable solids. Furniture and CAD bodies share the same plan and 3D scene. [CAD RC source](https://github.com/romantrnt/kriv/tree/release/0.6-cad-layout-candidate.4) / [Linux 0.6 RC](https://github.com/romantrnt/kriv/releases/tag/v0.6-cad-layout-candidate.4)
+- **[kriv](https://github.com/romantrnt/kriv)** is a native C++/Qt workspace for measured rooms, constrained CAD and local Cycles CPU rendering. Plan, editable parts, furniture and material nodes share one project. [0.7.0 source](https://github.com/romantrnt/kriv/tree/v0.7.0) / [Arch packages and experimental Windows x64](https://github.com/romantrnt/kriv/releases/tag/v0.7.0). Windows package completeness is audited; ordinary Windows desktop runtime remains unverified.
 - **[metuxa](https://github.com/romantrnt/metuxa)** puts Linux windows inside a Quest. [AppImage + APK](https://github.com/romantrnt/metuxa/releases/tag/v0.4.2)
 - **[wwatcher](https://github.com/romantrnt/wwatcher)** keeps playback in sync across a room. [Open a room](https://170.168.16.240/) / [Native builds](https://github.com/romantrnt/wwatcher/releases/tag/v0.3.0-rc.1)
 - **[ZipSearch](https://github.com/romantrnt/zipsearch)** finds files and records inside ZIP archives. [Install](https://github.com/romantrnt/zipsearch#install)
