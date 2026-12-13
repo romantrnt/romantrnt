@@ -4,6 +4,8 @@
 
 <a href="https://github.com/romantrnt/kriv"><img width="44" height="44" src="docs/readme/kriv.svg" alt="kriv"></a> <a href="https://github.com/romantrnt/mishka-s2s"><img width="44" height="44" src="docs/readme/phone.png" alt="Mishka"></a> <a href="https://github.com/romantrnt/metuxa"><img width="44" height="44" src="docs/readme/tux.png" alt="metuxa"></a> <a href="https://github.com/romantrnt/wwatcher"><img width="44" height="44" src="docs/readme/pop.png" alt="wwatcher"></a> <a href="https://github.com/romantrnt/zipsearch"><img width="44" height="44" src="docs/readme/zip.png" alt="ZipSearch"></a> <a href="https://github.com/romantrnt/koala-clash-neutral"><img width="44" height="44" src="docs/readme/koala.png" alt="Koala Neutral"></a>
 
+[About me · personal site](https://romantrnt.github.io/romantrnt/about/)
+
 ## Pick up the phone
 
 **[MISHKA](https://github.com/romantrnt/mishka-s2s)** is a Russian-speaking handset for a children’s clinic: seven light-up keys, voice games and an operator console. I built the voice and software stack. Shown at MedTravelExpo 2026.

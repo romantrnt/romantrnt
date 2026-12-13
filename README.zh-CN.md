@@ -4,6 +4,8 @@
 
 <a href="https://github.com/romantrnt/kriv"><img width="44" height="44" src="docs/readme/kriv.svg" alt="kriv"></a> <a href="https://github.com/romantrnt/mishka-s2s"><img width="44" height="44" src="docs/readme/phone.png" alt="Mishka"></a> <a href="https://github.com/romantrnt/metuxa"><img width="44" height="44" src="docs/readme/tux.png" alt="metuxa"></a> <a href="https://github.com/romantrnt/wwatcher"><img width="44" height="44" src="docs/readme/pop.png" alt="wwatcher"></a> <a href="https://github.com/romantrnt/zipsearch"><img width="44" height="44" src="docs/readme/zip.png" alt="ZipSearch"></a> <a href="https://github.com/romantrnt/koala-clash-neutral"><img width="44" height="44" src="docs/readme/koala.png" alt="Koala Neutral"></a>
 
+[关于我 · 个人网站](https://romantrnt.github.io/romantrnt/about/)
+
 ## 拿起听筒
 
 **[MISHKA](https://github.com/romantrnt/mishka-s2s)** 是为儿童诊所制作的俄语电话：七个发光按键、语音游戏和操作员控制台。我开发了语音与软件栈。项目在 MedTravelExpo 2026 展出。
