@@ -16,7 +16,7 @@
 
 ## 从桌面出发
 
-- **[kriv](https://github.com/romantrnt/kriv)** 是用于按尺寸绘制房间、约束 CAD 和本地 Cycles CPU 渲染的原生 C++/Qt 工作空间。平面图、可编辑零件、家具和材质节点共用一个项目。[0.7.0 源码](https://github.com/romantrnt/kriv/tree/v0.7.0) / [Arch 包与实验性 Windows x64](https://github.com/romantrnt/kriv/releases/tag/v0.7.0)。Windows 包完整性通过审计检查，普通 Windows 桌面运行仍未验证。
+- **[kriv](https://github.com/romantrnt/kriv)** 是用于按尺寸绘制房间、约束 CAD 和本地 Cycles CPU 渲染的原生 C++/Qt 工作空间。平面图、可编辑零件、家具和材质节点共用一个项目。[0.8.0 源码](https://github.com/romantrnt/kriv/tree/v0.8.0) / [Arch Linux 便携包、AppImage 和软件包](https://github.com/romantrnt/kriv/releases/tag/v0.8.0) / [Windows x64 安装程序](https://github.com/romantrnt/kriv/releases/download/v0.8.0/kriv-0.8.0-windows-x64-setup.exe)。Arch 便携包已在实体机的 Wayland 桌面上验证。Windows 安装程序未签名；安装和升级已通过 CI。尚未验证实体 Windows 设备的 GPU 和交互式 F12 渲染。
 - **[metuxa](https://github.com/romantrnt/metuxa)** 将 Linux 窗口放进 Quest。[AppImage + APK](https://github.com/romantrnt/metuxa/releases/tag/v0.4.2)
 - **[wwatcher](https://github.com/romantrnt/wwatcher)** 让同一房间的播放保持同步。[打开房间](https://170.168.16.240/) / [原生应用](https://github.com/romantrnt/wwatcher/releases/tag/v0.3.0-rc.1)
 - **[ZipSearch](https://github.com/romantrnt/zipsearch)** 查找 ZIP 归档内的文件和记录。[安装](https://github.com/romantrnt/zipsearch#install)
