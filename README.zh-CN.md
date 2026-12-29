@@ -2,7 +2,7 @@
 
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-桌面工具与交互式研究。
+语音系统、桌面工具与交互式研究。
 
 [关于我 · 个人网站](https://romantrnt.github.io/romantrnt/about/)
 
@@ -31,3 +31,11 @@
 无需批量解压即可搜索 ZIP 内的文本、电子表格和 SQLite。通过终端界面浏览结果，或使用命令行导出。
 
 <p><a href="https://github.com/romantrnt/zipsearch#install">安装</a> · <a href="https://github.com/romantrnt/zipsearch#tui">终端界面</a></p>
+
+<h3><a href="https://github.com/romantrnt/s2s"><img src="docs/readme/s2s.png" width="36" height="36" alt=""> S2S</a></h3>
+
+<p><a href="https://github.com/romantrnt/s2s"><img src="https://img.shields.io/badge/Python%20%C2%B7%20Speech-58636f?style=flat-square" alt="Python · Speech"></a></p>
+
+可配置的 Python 语音到语音流水线：语音识别、可选的对话与回复验证、语音合成及声音转换适配器。Whisper 和 Piper 已在 CPU 上测试。
+
+<p><a href="https://romantrnt.github.io/s2s/">文档</a> · <a href="https://romantrnt.github.io/s2s/#configure">配置生成器</a></p>

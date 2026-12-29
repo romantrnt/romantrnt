@@ -2,7 +2,7 @@
 
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-Desktop tools and interactive research.
+Speech runtimes, desktop tools and interactive research.
 
 [About me · personal site](https://romantrnt.github.io/romantrnt/about/)
 
@@ -31,3 +31,11 @@ Share a Linux desktop into resizable Quest windows. Native GTK and Horizon clien
 Search text, spreadsheets and SQLite inside ZIP archives without bulk extraction. A terminal UI for browsing results and a CLI for exports.
 
 <p><a href="https://github.com/romantrnt/zipsearch#install">Install</a> · <a href="https://github.com/romantrnt/zipsearch#tui">Terminal UI</a></p>
+
+<h3><a href="https://github.com/romantrnt/s2s"><img src="docs/readme/s2s.png" width="36" height="36" alt=""> S2S</a></h3>
+
+<p><a href="https://github.com/romantrnt/s2s"><img src="https://img.shields.io/badge/Python%20%C2%B7%20Speech-58636f?style=flat-square" alt="Python · Speech"></a></p>
+
+Configurable speech-to-speech pipelines in Python: ASR, optional chat and validation, TTS and voice-conversion adapters. Whisper and Piper tested on CPU.
+
+<p><a href="https://romantrnt.github.io/s2s/">Documentation</a> · <a href="https://romantrnt.github.io/s2s/#configure">Build a config</a></p>

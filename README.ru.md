@@ -2,7 +2,7 @@
 
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-Инструменты для рабочего стола и интерактивные исследования.
+Речевые системы, инструменты для рабочего стола и интерактивные исследования.
 
 [Обо мне · личный сайт](https://romantrnt.github.io/romantrnt/about/)
 
@@ -31,3 +31,11 @@
 Поиск по тексту, таблицам и SQLite внутри ZIP без массовой распаковки. Терминальный интерфейс для просмотра результатов и CLI для экспорта.
 
 <p><a href="https://github.com/romantrnt/zipsearch#install">Установка</a> · <a href="https://github.com/romantrnt/zipsearch#tui">Терминальный интерфейс</a></p>
+
+<h3><a href="https://github.com/romantrnt/s2s"><img src="docs/readme/s2s.png" width="36" height="36" alt=""> S2S</a></h3>
+
+<p><a href="https://github.com/romantrnt/s2s"><img src="https://img.shields.io/badge/Python%20%C2%B7%20Speech-58636f?style=flat-square" alt="Python · Speech"></a></p>
+
+Настраиваемые речевые конвейеры на Python: распознавание, необязательные диалог и проверка ответа, синтез и адаптеры преобразования голоса. Whisper и Piper проверены на CPU.
+
+<p><a href="https://romantrnt.github.io/s2s/">Документация</a> · <a href="https://romantrnt.github.io/s2s/#configure">Собрать конфигурацию</a></p>
