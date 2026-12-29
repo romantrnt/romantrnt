@@ -2,7 +2,7 @@
 
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-Речевые системы, инструменты для рабочего стола и интерактивные исследования.
+Инженерия, разработка ПО, прикладные исследования.
 
 [Обо мне · личный сайт](https://romantrnt.github.io/romantrnt/about/)
 

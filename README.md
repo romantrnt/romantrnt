@@ -2,7 +2,7 @@
 
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-Speech runtimes, desktop tools and interactive research.
+Engineering, software development, applied research.
 
 [About me · personal site](https://romantrnt.github.io/romantrnt/about/)
 

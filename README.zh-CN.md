@@ -2,7 +2,7 @@
 
 # romantrnt <img width="56" height="56" align="middle" src="docs/readme/mascot.png" alt="">
 
-语音系统、桌面工具与交互式研究。
+工程、软件开发、应用研究。
 
 [关于我 · 个人网站](https://romantrnt.github.io/romantrnt/about/)
 
