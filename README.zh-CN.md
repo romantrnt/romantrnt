@@ -4,7 +4,7 @@
 
 我开发桌面工具、Web 应用和语音界面。
 
-[↗ 关于我 · 个人网站](https://romantrnt.github.io/romantrnt/about/)
+[关于我 · 个人网站](https://romantrnt.github.io/romantrnt/about/)
 
 <p align="center"><img src="docs/readme/profile-reel-cut.gif" width="440" alt="公开项目插画动画：MISHKA、Metuxa、Wwatcher、ZipSearch 与 Koala。"></p>
 

@@ -4,7 +4,7 @@
 
 Делаю инструменты для рабочего стола, веб-приложения и голосовые интерфейсы.
 
-[↗ Обо мне · личный сайт](https://romantrnt.github.io/romantrnt/about/)
+[Обо мне · личный сайт](https://romantrnt.github.io/romantrnt/about/)
 
 <p align="center"><img src="docs/readme/profile-reel-cut.gif" width="440" alt="Анимация открытых проектов: MISHKA, Metuxa, Wwatcher, ZipSearch и Koala."></p>
 

@@ -4,7 +4,7 @@
 
 I build desktop tools, web apps and voice interfaces.
 
-[↗ About me · personal site](https://romantrnt.github.io/romantrnt/about/)
+[About me · personal site](https://romantrnt.github.io/romantrnt/about/)
 
 <p align="center"><img src="docs/readme/profile-reel-cut.gif" width="440" alt="Animated public-project illustrations: MISHKA, Metuxa, Wwatcher, ZipSearch and Koala."></p>
 
