@@ -8,11 +8,15 @@ Engineering, software development, applied research.
 
 ## Public projects
 
+Choose a working example, then follow its implementation.
+
 <h3><a href="https://github.com/romantrnt/object-tracking"><img src="docs/readme/tracking.png" width="36" height="36" alt=""> Object Tracking</a></h3>
 
 <p><a href="https://github.com/romantrnt/object-tracking"><img src="https://img.shields.io/badge/Rust%20%C2%B7%20WebAssembly-58636f?style=flat-square" alt="Rust · WebAssembly"></a></p>
 
-An interactive 6DoF tracking study: IMU, optical and UWB sensor fusion under occlusion, with Rust/WebAssembly simulations and research in three languages.
+Two instruments share a room without sharing a stroke. In the replay, step from 3.99 to 4.00 seconds and inspect why one tool has no usable point while the other keeps drawing. The study separates synthetic results, public measurements and the physical validation still needed.
+
+<p><a href="https://romantrnt.github.io/object-tracking/?lang=en#pair">Start with the two messages</a> · <a href="https://github.com/romantrnt/object-tracking">Read the question and evidence</a></p>
 
 <p><a href="https://romantrnt.github.io/object-tracking/">Interactive lab</a> · <a href="https://romantrnt.github.io/object-tracking/research/">Research</a></p>
 
@@ -20,22 +24,24 @@ An interactive 6DoF tracking study: IMU, optical and UWB sensor fusion under occ
 
 <p><a href="https://github.com/romantrnt/metuxa"><img src="https://img.shields.io/badge/C%2B%2B%20%C2%B7%20GTK-58636f?style=flat-square" alt="C++ · GTK"></a></p>
 
-Share a Linux desktop into resizable Quest windows. Native GTK and Horizon clients, with local-network, USB and private-VPN connection options.
+Move a Linux desktop into resizable Quest windows. Start with the matching AppImage and APK, choose LAN, USB or an existing private VPN, then compare the pairing code. View-only is the default; input permissions remain separate.
 
-<p><a href="https://github.com/romantrnt/metuxa/releases/latest">AppImage + APK</a> · <a href="https://github.com/romantrnt/metuxa#whats-new">Connect</a></p>
+<p><a href="https://github.com/romantrnt/metuxa/releases/latest">Download the paired clients</a> · <a href="https://github.com/romantrnt/metuxa#whats-new">Follow the connection</a></p>
 
 <h3><a href="https://github.com/romantrnt/zipsearch"><img src="docs/readme/zip.png" width="36" height="36" alt=""> ZipSearch</a></h3>
 
 <p><a href="https://github.com/romantrnt/zipsearch"><img src="https://img.shields.io/badge/Python%20%C2%B7%20CLI%20%2F%20TUI-58636f?style=flat-square" alt="Python · CLI / TUI"></a></p>
 
-Search text, spreadsheets and SQLite inside ZIP archives without bulk extraction. A terminal UI for browsing results and a CLI for exports.
+Search a record inside a ZIP, then trace it back through archive → file → record. Create the tiny example archive, try a literal query, then change word order with SMART. The optional index finds candidates; source records still decide the result.
 
-<p><a href="https://github.com/romantrnt/zipsearch#install">Install</a> · <a href="https://github.com/romantrnt/zipsearch#tui">Terminal UI</a></p>
+<p><a href="https://github.com/romantrnt/zipsearch#try-it">Try the small archive</a> · <a href="https://github.com/romantrnt/zipsearch#tui">Explore the terminal UI</a></p>
 
 <h3><a href="https://github.com/romantrnt/s2s"><img src="docs/readme/s2s.png" width="36" height="36" alt=""> S2S</a></h3>
 
 <p><a href="https://github.com/romantrnt/s2s"><img src="https://img.shields.io/badge/Python%20%C2%B7%20Speech-58636f?style=flat-square" alt="Python · Speech"></a></p>
 
-Configurable speech-to-speech pipelines in Python: ASR, optional chat and validation, TTS and voice-conversion adapters. Whisper and Piper tested on CPU.
+Build a speech turn from replaceable parts. The first example says “two three”, transcribes it and writes the reply to a WAV without a microphone or API key. From there, choose engines deliberately: Whisper/Piper have CPU evidence; other adapter and hardware paths have different validation limits.
 
-<p><a href="https://romantrnt.github.io/s2s/">Documentation</a> · <a href="https://romantrnt.github.io/s2s/#configure">Build a config</a></p>
+<p><a href="https://github.com/romantrnt/s2s#your-first-speech-turn">Run the first turn</a> · <a href="https://romantrnt.github.io/s2s/#configure">Configure a pipeline</a></p>
+
+<p><a href="https://romantrnt.github.io/s2s/">Documentation</a></p>

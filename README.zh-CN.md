@@ -8,11 +8,15 @@
 
 ## 公开项目
 
+先试一个可运行的例子，再追踪它的实现。
+
 <h3><a href="https://github.com/romantrnt/object-tracking"><img src="docs/readme/tracking.png" width="36" height="36" alt=""> Object Tracking</a></h3>
 
 <p><a href="https://github.com/romantrnt/object-tracking"><img src="https://img.shields.io/badge/Rust%20%C2%B7%20WebAssembly-58636f?style=flat-square" alt="Rust · WebAssembly"></a></p>
 
-交互式 6DoF 跟踪研究：在遮挡条件下融合 IMU、光学与 UWB 传感器，提供 Rust/WebAssembly 仿真和三种语言的研究文档。
+两台工具共用房间，却保持各自的笔画。将回放从 3.99 秒前进一步到 4.00 秒，检查为什么一台设备没有可用点，而另一台仍在绘制。研究区分合成结果、公开测量与尚需完成的物理验证。
+
+<p><a href="https://romantrnt.github.io/object-tracking/?lang=zh#pair">从两条消息开始</a> · <a href="https://github.com/romantrnt/object-tracking/blob/main/README.zh-CN.md">问题与证据</a></p>
 
 <p><a href="https://romantrnt.github.io/object-tracking/">交互实验室</a> · <a href="https://romantrnt.github.io/object-tracking/research/">研究文档</a></p>
 
@@ -20,22 +24,24 @@
 
 <p><a href="https://github.com/romantrnt/metuxa"><img src="https://img.shields.io/badge/C%2B%2B%20%C2%B7%20GTK-58636f?style=flat-square" alt="C++ · GTK"></a></p>
 
-将 Linux 桌面共享到 Quest 的可调整大小窗口中。原生 GTK 与 Horizon 客户端，支持局域网、USB 和私人 VPN 连接。
+将 Linux 桌面放进 Quest 中可调整大小的窗口。先下载同一版本的 AppImage 与 APK，选择 LAN、USB 或已有私人 VPN，再比较配对码。默认为仅查看，输入权限分别控制。
 
-<p><a href="https://github.com/romantrnt/metuxa/releases/latest">AppImage + APK</a> · <a href="https://github.com/romantrnt/metuxa#whats-new">连接说明</a></p>
+<p><a href="https://github.com/romantrnt/metuxa/releases/latest">下载两个客户端</a> · <a href="https://github.com/romantrnt/metuxa#whats-new">按步骤连接</a></p>
 
 <h3><a href="https://github.com/romantrnt/zipsearch"><img src="docs/readme/zip.png" width="36" height="36" alt=""> ZipSearch</a></h3>
 
 <p><a href="https://github.com/romantrnt/zipsearch"><img src="https://img.shields.io/badge/Python%20%C2%B7%20CLI%20%2F%20TUI-58636f?style=flat-square" alt="Python · CLI / TUI"></a></p>
 
-无需批量解压即可搜索 ZIP 内的文本、电子表格和 SQLite。通过终端界面浏览结果，或使用命令行导出。
+在 ZIP 中找到记录，再沿归档 → 文件 → 记录追溯来源。创建小型示例、运行字面查询，再用 SMART 调换词序。可选索引寻找候选，源记录决定结果。
 
-<p><a href="https://github.com/romantrnt/zipsearch#install">安装</a> · <a href="https://github.com/romantrnt/zipsearch#tui">终端界面</a></p>
+<p><a href="https://github.com/romantrnt/zipsearch/blob/main/README.zh-CN.md#try-it">尝试小型归档</a> · <a href="https://github.com/romantrnt/zipsearch#tui">了解终端界面</a></p>
 
 <h3><a href="https://github.com/romantrnt/s2s"><img src="docs/readme/s2s.png" width="36" height="36" alt=""> S2S</a></h3>
 
 <p><a href="https://github.com/romantrnt/s2s"><img src="https://img.shields.io/badge/Python%20%C2%B7%20Speech-58636f?style=flat-square" alt="Python · Speech"></a></p>
 
-可配置的 Python 语音到语音流水线：语音识别、可选的对话与回复验证、语音合成及声音转换适配器。Whisper 和 Piper 已在 CPU 上测试。
+用可替换的部分组成一轮语音处理。第一个示例说出“two three”、转录并把回复写成 WAV，无需麦克风或 API 密钥。之后再选择引擎：Whisper/Piper 有 CPU 证据，其他适配器与硬件路径的验证范围各不相同。
 
-<p><a href="https://romantrnt.github.io/s2s/">文档</a> · <a href="https://romantrnt.github.io/s2s/#configure">配置生成器</a></p>
+<p><a href="https://github.com/romantrnt/s2s/blob/main/README.zh-CN.md#your-first-speech-turn">运行第一次语音处理</a> · <a href="https://romantrnt.github.io/s2s/#configure">配置流水线</a></p>
+
+<p><a href="https://romantrnt.github.io/s2s/">文档</a></p>
