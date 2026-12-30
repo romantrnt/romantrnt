@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Before the first word plays — Roman</title>
+    <meta name="description" content="A voice pipeline has to decide how much of a reply to wait for.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/before-it-speaks/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/before-it-speaks/">
+    <meta property="og:title" content="Before the first word plays — Roman">
+    <meta property="og:description" content="A voice pipeline has to decide how much of a reply to wait for.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>Before the first word plays</h1><p>A voice pipeline has to decide how much of a reply to wait for.</p>
+    <p id="streamed-replies">A chat model can send a reply a few words at a time. On screen, you can revise a sentence after the next few words arrive. Through a speaker, the listener has already heard the first version.</p>
+    <p id="validation">S2S puts a choice between text and playback. A validator can wait for the full reply to see how it ends. It can also check one chunk at a time so speech starts sooner. That second choice leaves less context for each decision.</p>
+    <p id="offline-demo">Try a smaller loop first. After installation, the offline demo makes a short sample of synthetic speech. PocketSphinx transcribes it and a synthesizer reads the recognized words back into a WAV file. You can listen for mistakes before adding a microphone or chat model.</p>
+    <p id="recognition-errors">The neural example runs Piper and Faster Whisper on a CPU. Even with clean synthetic Russian speech, the small recognizer made word errors. Keeping the transcript alongside the audio helps tell a recognition error from a pronunciation problem.</p>
+    <nav id="project-files"><a href="https://romantrnt.github.io/s2s/#configure">Build a config</a> <a href="https://romantrnt.github.io/s2s/#neural">CPU example</a></nav>
+    </main></noscript>
+  </body>
+</html>

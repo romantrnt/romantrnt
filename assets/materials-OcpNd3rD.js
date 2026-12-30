@@ -1,0 +1,1 @@
+const t={blue:[367,249,811,397,0,0],pier:[9,265,34,431,982,0],topcoat:[423,7,883,68,0,405],concrete:[376,118,982,89,0,481],cement:[493,865,860,153,0,579]},s={width:1024,height:740,padding:4,cuts:t},a="/romantrnt/assets/materials-CyZQxRs3.webp";export{s as a,a as m};

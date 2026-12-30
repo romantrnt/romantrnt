@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Wall error — Roman</title>
+    <meta name="description" content="Find how far a spot moves on a wall when a pointer turns or its position update arrives late.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/tools/wall-error/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/tools/wall-error/">
+    <meta property="og:title" content="Wall error — Roman">
+    <meta property="og:description" content="Find how far a spot moves on a wall when a pointer turns or its position update arrives late.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-1.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>Wall error — Roman</h1><p>Find how far a spot moves on a wall when a pointer turns or its position update arrives late.</p>
+    <p>At normal incidence, multiply the distance to the wall in millimetres by the tangent of the pointing error. At 5 m, an error of 1° moves the spot 87.28 mm.</p>
+    <p>At 2 m/s, a 5 ms delay adds 10 mm of lateral offset. If both errors point the same way, the spot lands 97.28 mm from the target. For a 20 mm radius, a setting of 0.114° leaves room for that delay.</p>
+    <p>This example assumes a flat wall and steady sideways motion. Enable JavaScript to change settings or hold a reading.</p>
+    <nav>
+    <a href="https://github.com/romantrnt/object-tracking#three-points-and-one-direction">Projection geometry</a>
+    <a href="/romantrnt/posts/the-reversing-wheel/">Sampling experiment</a>
+    <a href="/romantrnt/posts/behind-the-screen/">Object Tracking</a>
+    </nav>
+    </main></noscript>
+  </body>
+</html>

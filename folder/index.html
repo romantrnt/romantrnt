@@ -1,3 +1,114 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#343434"/><meta name="description" content="Roman / romantrnt. A folder, a few stories, and some objects that move."/><link rel="icon" href="/romantrnt/assets/mascot.png"/><title>Roman — Objects out of place</title><script>try{const t=localStorage.getItem('roman-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch{}</script>  <script type="module" crossorigin src="/romantrnt/assets/main-CpRGI_l-.js"></script>
-  <link rel="stylesheet" crossorigin href="/romantrnt/assets/main-CenV7QGt.css">
-</head><body><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Folder — Roman</title>
+    <meta name="description" content="Browse the pictures, project notes and icons in Roman’s archive.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/folder/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/folder/">
+    <meta property="og:title" content="Folder — Roman">
+    <meta property="og:description" content="Browse the pictures, project notes and icons in Roman’s archive.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <link rel="preload" as="image" href="/romantrnt/assets/stock-ji9eY6WE.webp">
+    <link rel="preload" as="image" href="/romantrnt/assets/archive/prints/arrival.webp">
+    <link rel="preload" as="image" href="/romantrnt/assets/archive/prints/ranges.webp">
+    <link rel="preload" as="image" href="/romantrnt/assets/archive/prints/biased.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>Folder — Roman</h1><p>Browse the pictures, project notes and icons in Roman’s archive.</p>
+    <nav>
+    <a href="/romantrnt/folder/materials/">Warehouse materials</a>
+    <a href="/romantrnt/folder/letter-case/">Letter case</a>
+    <a href="/romantrnt/folder/blue-sampler/">Blue sampler</a>
+    </nav>
+    <h2>Pictures/Places</h2><dl>
+    <dt><a href="/romantrnt/assets/depot.webp">warehouse.webp</a></dt><dd>The original warehouse backdrop, before the move to 3D.</dd>
+    </dl>
+    <h2>Pictures/Interfaces</h2><dl>
+    <dt><a href="/romantrnt/assets/archive/control-panel.png">metuxa-control-panel.png</a></dt><dd>Metuxa 0.4.2 on Linux. An earlier control panel with sharing stopped.</dd>
+    <dt><a href="/romantrnt/assets/archive/metuxa-quest-launcher.png">metuxa-quest-launcher.png</a></dt><dd>Metuxa on Quest. Connection and remote input settings.</dd>
+    <dt><a href="/romantrnt/assets/archive/metuxa-pc-vr-companions.png">metuxa-pc-vr-companions.png</a></dt><dd>Metuxa on Linux. PC VR companions and setup links.</dd>
+    </dl>
+    <h2>Objects</h2><dl>
+    <dt><a href="/romantrnt/assets/tracking.png">tracking.png</a></dt><dd>Object Tracking project icon.</dd>
+    <dt><a href="/romantrnt/assets/tux.png">tux.png</a></dt><dd>Metuxa project icon.</dd>
+    <dt><a href="/romantrnt/assets/zip.png">zip.png</a></dt><dd>ZipSearch project icon.</dd>
+    <dt><a href="/romantrnt/assets/s2s.png">s2s.png</a></dt><dd>S2S project icon.</dd>
+    <dt><a href="/romantrnt/assets/archive/clerk.svg">clerk.svg</a></dt><dd>The blue clerk from the warehouse, drawn in SVG.</dd>
+    </dl>
+    <h2>Proofs</h2><dl>
+    <dt><a href="/romantrnt/assets/archive/blue-type.webp">blue-type.webp</a></dt><dd>Blue sampler. All five letters printed in one ink in Letter Workshop.</dd>
+    <dt><a href="/romantrnt/assets/archive/blue-chart.png">blue-chart.png</a></dt><dd>Blue sampler. Two-colour cross-stitch chart with 15 cream stitches in the R.</dd>
+    </dl>
+    <h2>Notes</h2><dl>
+    <dt><a href="/romantrnt/assets/archive/object-tracking.txt">object-tracking.txt</a></dt><dd>Object Tracking · Rust · WebAssembly</dd>
+    <dt><a href="/romantrnt/assets/archive/metuxa.txt">metuxa.txt</a></dt><dd>Metuxa · C++ · GTK</dd>
+    <dt><a href="/romantrnt/assets/archive/zipsearch.txt">zipsearch.txt</a></dt><dd>ZipSearch · Python · CLI / TUI</dd>
+    <dt><a href="/romantrnt/assets/archive/s2s.txt">s2s.txt</a></dt><dd>S2S · Python · Speech</dd>
+    </dl>
+    <h2>Pictures/Studies</h2><dl>
+    <dt><a href="/romantrnt/assets/archive/prints/arrival.webp">object-tracking-arrival.webp</a></dt><dd>Using arrival time, the simulated tip misses by up to 183 mm.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/ranges.webp">object-tracking-ranges.webp</a></dt><dd>Replay from capture time cuts the peak to 26 mm.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/biased.webp">object-tracking-biased.webp</a></dt><dd>A bias in two radio ranges pushes the peak to 335 mm.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/matched.webp">zipsearch-matched.webp</a></dt><dd>An exact match in the part column of inventory.csv.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/detail.webp">zipsearch-detail.webp</a></dt><dd>The same part appears on line 42 inside a nested ZIP.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/list.webp">zipsearch-list.webp</a></dt><dd>Collapse the inner archive to check its match count.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/bands.webp">s2s-bands.webp</a></dt><dd>A local eSpeak test of “Welcome.” Brighter bands show stronger frequencies.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/samples.webp">s2s-samples.webp</a></dt><dd>The same input as 20,852 mono samples.</dd>
+    <dt><a href="/romantrnt/assets/archive/prints/spectrum.webp">s2s-spectrum.webp</a></dt><dd>Frequencies below 10 kHz, in decibels relative to the strongest peak.</dd>
+    </dl>
+    </main></noscript>
+  </body>
+</html>

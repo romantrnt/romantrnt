@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>How the conveyor turns — Roman</title>
+    <meta name="description" content="Follow one slat around the two bends in the home page conveyor.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/the-conveyor-bend/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/the-conveyor-bend/">
+    <meta property="og:title" content="How the conveyor turns — Roman">
+    <meta property="og:description" content="Follow one slat around the two bends in the home page conveyor.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>How the conveyor turns</h1><p>Follow one slat around the two bends in the home page conveyor.</p>
+    <p id="tape-edge">Watch the edge next to the yellow tape. At the first bend it almost disappears. By the second, it’s the long edge.</p>
+    <p id="centre-line">A row of identical rectangles would leave gaps on one side and pile up on the other. The 3D model starts with a line down the middle of the belt. It measures distance along that line, then divides the run into 54 equal steps.</p>
+    <p id="corners">At each end of a step, a line across the track sets two corners at equal distances from the centre. Joining those four corners makes a slat. A small allowance at each end leaves a dark joint.</p>
+    <p id="measuring-the-spans">The drawing measures the straight spans between each pair of corners, in model units before the scene is scaled to the screen. On the straight, both spans are 0.458. Read the far edge first, then the tape edge. At the first bend they’re 0.813 and 0.100. At the second they’re 0.119 and 0.789.</p>
+    <p id="limitations">This is a way to animate a surface. A real steel plate wouldn’t stretch each time it went around the corner.</p>
+    <p><a href="/romantrnt/">See the conveyor</a></p>
+    <p><a href="/romantrnt/folder/materials/">Inspect the warehouse materials</a></p>
+    </main></noscript>
+  </body>
+</html>

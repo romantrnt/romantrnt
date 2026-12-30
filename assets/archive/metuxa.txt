@@ -1,7 +1,15 @@
-Put your Linux desktop inside a Quest. Start sharing from the GTK app, pair the headset, then open the stream as a resizable Horizon Home window.
+Metuxa
+A desktop in Horizon Home
 
-Start with one screen and both devices on the same local network.
+Choose the Linux AppImage and Quest APK from the
+same release. Pick the same route on both devices.
 
-View-only by default. Movement, clicks, scroll and keyboard are separate controls shared across panels.
+Local network    Start on the Linux computer.
+USB cable        Start on Quest with USB networking.
+Private VPN      Join the same private VPN first.
 
-Source: https://github.com/romantrnt/metuxa
+Choose the screen on Linux. For a new pairing,
+compare the ten digits on both displays before
+confirming. Input permissions are separate.
+
+https://github.com/romantrnt/metuxa#whats-new

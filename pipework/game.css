@@ -1,0 +1,299 @@
+/* Compact gameplay controls fit alongside the native workflow tabs. */
+#pw,#pw-lessons,#pw-pipeline-log{font:13px/1.45 Inter,Arial,sans-serif;color:var(--fg-color,#eee)}
+#pw-life{position:fixed;inset:0;pointer-events:none;z-index:5}
+html[data-pipework] .dom-widget textarea.comfy-multiline-input{clip-path:var(--pw-cut,none)}
+#pw-top,#pw-guide{display:flex;align-items:center;position:fixed;gap:3px}
+#pw-top{top:3px;right:6px;z-index:11001}
+#pw .visually-hidden{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:is(#pw,#pw-lessons,#pw-pipeline-log) button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:30px;padding:4px 9px;border-radius:6px;cursor:pointer;background:#28282a;color:#ededed;font:inherit;border:0;box-shadow:none}
+:is(#pw,#pw-lessons,#pw-pipeline-log) button:hover{background:#404042}
+:is(#pw,#pw-lessons,#pw-pipeline-log) button:focus:not(:focus-visible){outline:none}
+:is(#pw,#pw-lessons,#pw-pipeline-log) :is(button,input,select,textarea,summary,a):focus-visible{outline:2px solid #61beff;outline-offset:1px}
+#pw button:disabled{opacity:.42;cursor:default}
+#pw #pw-hit:disabled{opacity:1;background:transparent}
+#pw button i{font-size:15px}
+#pw-top button{white-space:nowrap;font-variant-numeric:tabular-nums}
+#pw #pw-hit{color:#ffbf88;min-width:57px}
+#pw #pw-pause{width:32px}
+html[data-pipework] .workflow-tabs-container{margin-right:229px}
+#pw-guide{bottom:calc(10px + var(--pw-base,0px));left:var(--pw-center,50%);transform:translateX(-50%);background:#18181a;border:1px solid #3a3a3c;border-radius:8px;box-shadow:0 2px 6px #0005;padding:4px;width:max-content;max-width:min(610px,calc(var(--pw-width,100vw) - 548px));z-index:10100}
+#pw #pw-hint{background:transparent;overflow-wrap:anywhere;min-width:0;color:inherit}
+#pw #pw-hint:hover{background:#2b2b2c}
+#pw-hint:empty::after{content:"";width:16px;height:16px;background:currentColor;mask:var(--pw-goal) center/contain no-repeat}
+#pw-hint{--pw-goal:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M5 22V3h8l2 3h6v10h-8l-2-3H5'/%3E%3C/svg%3E")}
+#pw .pw-bad{color:#ffa38d!important;border-color:#833d34}
+#pw-dialog{margin:auto;box-sizing:border-box;width:min(458px,94vw);max-height:92dvh;background:#202021;border:1px solid #444;color:#eee;border-radius:10px;padding:16px;box-shadow:0 10px 24px #0006;overflow:auto;overscroll-behavior:contain}
+#pw-dialog::backdrop{background:#0009}
+#pw-dialog header{display:flex;align-items:center;justify-content:space-between;font-size:16px;margin-bottom:12px}
+#pw-dialog img{width:100%;image-rendering:pixelated;max-height:48dvh;object-fit:contain}
+#pw-dialog p{color:#d0d0d2;margin:12px 0;overflow-wrap:anywhere}
+#pw-dialog p:empty{display:none}
+#pw-dialog #pw-issue,#pw-diagnostic,#pw-about>span{color:#ffbf8e}
+#pw-dialog button,#pw-lessons .pw-row button{background:#343435}
+#pw-dialog button:hover,#pw-lessons .pw-row button:hover{background:#474749}
+#pw-dialog .pw-close{background:transparent}
+#pw-dialog .pw-close:hover{background:#39393a}
+#pw-dialog .pw-primary{background:#0878ba;color:white}
+#pw-dialog .pw-primary:hover{background:#09679e}
+#pw-dialog footer,.pw-actions,#pw-lessons .pw-row{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end;margin-top:16px}
+#pw-dialog [id="pw-report"]{margin-right:auto}
+#pw-dialog[data-panel=pause]{width:min(360px,94vw)}
+#pw-dialog[data-panel=pause] strong{font-weight:500}
+#pw-dialog .pw-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#pw-dialog .pw-options button{justify-content:flex-start}
+#pw-dialog[data-panel=help]{width:min(528px,94vw);padding:18px 22px}
+#pw-dialog[data-panel=help] header{margin-bottom:3px}
+#pw-dialog .pw-guidebook h3{font-size:14px;font-weight:600;margin:18px 0 10px}
+#pw-dialog .pw-guidebook dl{display:grid;grid-template-columns:96px 1fr;gap:9px 10px;line-height:1.48}
+.pw-guidebook dt{font-weight:500}
+.pw-guidebook dd{margin:0;color:#c6c6ca}
+.pw-guidebook kbd{font:500 12px/1.3 Inter,Arial,sans-serif;display:inline-block;min-width:16px;text-align:center;padding:1px 4px;color:inherit;background:#8882;border-radius:4px;box-shadow:0 1px 0 #8886}
+#pw-dialog .pw-guidebook summary{list-style:none;display:inline-flex;align-items:center;gap:7px;min-height:32px}
+#pw-dialog .pw-guidebook summary::before{content:"";width:6px;height:6px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin-right:2px}
+#pw-dialog .pw-guidebook details[open] summary::before{transform:rotate(135deg)}
+.pw-guidebook .pw-notices{display:flex;flex-wrap:wrap;gap:8px 16px}
+body:not(.dark-theme) .pw-guidebook dd{color:#39393c}
+#pw #pw-menu .mdi-school-outline{font-size:18px;line-height:1;display:grid;place-items:center}
+html[data-pipework] .pipework-tab-button .mdi-school-outline.side-bar-button-icon{
+  font-size:22px!important;width:22px;height:22px;display:grid;place-items:center;line-height:1
+}
+html[data-pipework] .pipework-tab-button .mdi-school-outline::before{line-height:1}
+@media(max-width:520px){
+  #pw-dialog[data-panel=help]{padding:14px 15px}
+  #pw-dialog .pw-guidebook dl{grid-template-columns:78px 1fr;gap:8px;font-size:13px}
+  #pw #pw-menu .mdi-school-outline{font-size:16px}
+}
+#pw-dialog details,#pw-lessons details{font-size:13px;color:inherit;margin:10px 0}
+#pw-dialog summary,#pw-lessons summary{cursor:pointer;color:inherit;list-style:revert;display:list-item}
+#pw-dialog details[open] summary{margin-bottom:6px}
+#pw-dialog #pw-file{font-size:12px;font-variant-numeric:tabular-nums}
+.pw-notices{font-size:12px;line-height:1.6}
+.pw-notices a{text-decoration:underline;color:#8bc9ff}
+#pw-editor label{display:flex;align-items:center;justify-content:space-between;margin:9px 0;gap:8px;overflow-wrap:anywhere}
+#pw-editor select,#pw-editor input,#pw-editor textarea{min-width:0;width:58%;padding:7px;background:#151515;border-radius:4px;color:#eee;border:1px solid #494949}
+#pw-editor label:has(textarea){display:block}
+#pw-editor textarea{width:100%;height:76px}
+#pw-editor #pw-node{width:84%}
+#pw-editor .pw-actions{margin:12px 0;padding-bottom:12px;border-bottom:1px solid #414144;justify-content:flex-start}
+#pw-editor label:last-of-type select{width:69%}
+#pw-lessons{padding:10px 12px;max-height:calc(100dvh - 60px);height:100%;overflow:auto;overscroll-behavior:contain}
+#pw-lessons h2{font-size:14px;font-weight:600;margin:6px 6px 14px}
+#pw-lessons .pw-course button{display:flex;width:100%;justify-content:flex-start;text-align:left;background:transparent;padding:7px;color:inherit;border-radius:5px;gap:10px}
+#pw-lessons .pw-course button:hover{background:#8882}
+#pw-lessons button[aria-current=step]{background:#8883}
+#pw-lessons .pw-course span{opacity:.74;font-variant-numeric:tabular-nums}
+#pw-lessons .pw-course i{font-size:12px;margin-left:auto}
+#pw-lessons section{border-top:1px solid #8885;margin:12px 6px;padding:14px 0}
+#pw-lessons .pw-row{justify-content:flex-start}
+#pw-lessons p{margin:8px 0 12px;opacity:.88}
+#pw-pipeline-log{height:100%;overflow:auto;overscroll-behavior:contain;font-size:12px;font-variant-numeric:tabular-nums}
+#pw-pipeline-log .pw-trace-head{position:sticky;top:0;background:var(--comfy-menu-bg,#1d1d1d);display:flex;gap:12px;align-items:center;min-height:34px;padding:3px 14px;z-index:1}
+#pw-pipeline-log button{font-size:12px;justify-content:flex-start;min-height:26px;padding:2px 6px;text-align:left}
+#pw-pipeline-log .pw-trace-error{color:#ffbf8e}
+.pw-trace-row{display:grid;grid-template-columns:minmax(125px,193px) 118px 48px minmax(0,1fr);align-items:center;gap:10px;padding:3px 12px;border-bottom:1px solid #8882;min-height:34px}
+.pw-trace-row.pw-active{background:#408bba26}
+.pw-trace-text{overflow-wrap:anywhere;color:inherit}
+.pw-trace-kind{font-size:11px;font-weight:500}
+.pw-trace-sample canvas{width:48px;height:32px;image-rendering:pixelated}
+@media(min-width:800px) and (max-width:1079px){
+ #pw-guide{max-width:calc(var(--pw-width,100vw) - 304px);left:74px;transform:none}
+ #pw.pw-sidebar #pw-guide{visibility:hidden}
+}
+@media(max-width:799px){
+ html[data-pipework] .workflow-tabs-container{margin-right:186px}
+ #pw #pw-top{gap:2px;right:3px;top:2px}
+ #pw-top button{font-size:12px;padding:4px 6px;min-height:33px;gap:4px}
+ #pw #pw-hit{min-width:46px}
+ #pw-hit i,#pw-menu i{font-size:14px}
+ #pw #pw-menu .pi{display:none}
+ #pw-guide{left:64px;bottom:calc(55px + var(--pw-base,0px));transform:none;width:max-content;max-width:calc(100vw - 69px);font-size:12px}
+ #pw-guide button{min-height:36px;padding:5px 8px}
+ #pw-hint{max-height:66px;overflow:auto}
+ #pw.pw-sidebar #pw-guide{visibility:hidden}
+ #pw-dialog{font-size:14px;padding:13px}
+ #pw-dialog button,#pw-lessons button{min-height:37px;padding:5px 8px}
+ #pw-editor select,#pw-editor input,#pw-editor textarea{min-height:37px;font-size:14px}
+ #pw-dialog .pw-options{grid-template-columns:1fr}
+ #pw-dialog footer button,#pw-editor .pw-actions button{font-size:13px}
+ body:has(#pw) [data-testid="queue-overlay-toggle"]{padding:0 6px}
+ body:has(#pw) .drag-handle{display:none}
+ .pw-trace-row{grid-template-columns:minmax(105px,1fr) 98px 48px;gap:4px;padding:6px 10px}
+ .pw-trace-text{grid-column:1/-1}
+ #pw-pipeline-log .pw-trace-head{padding:4px 8px}
+}
+@media(max-width:455px){
+ body:has(#pw) [data-testid="queue-overlay-toggle"]{display:none}
+ body:has(#pw) [aria-label="Workflow actions"]>span{display:none}
+ body:has(#pw) [aria-label="Workflow actions"]{padding:0 5px}
+}
+@media(max-width:365px){
+  html[data-pipework] .workflow-tabs-container{margin-right:160px}
+  #pw #pw-menu{font-size:11px;gap:3px}
+  #pw #pw-menu i{display:none}
+  #pw-dialog footer{gap:4px}
+  #pw-dialog footer button{font-size:12px}
+}
+@media(max-height:520px) and (min-width:465px){
+  #pw-guide{bottom:calc(4px + var(--pw-base,0px));left:62px;transform:none;max-width:calc(100vw - 338px)}
+  #pw-hint{max-height:48px;overflow:auto}
+  #pw.pw-sidebar #pw-guide{visibility:hidden}
+}
+@media(max-height:350px) and (min-width:465px){
+  #pw-guide{max-width:calc(100vw - 370px)}
+  #pw-guide button{padding-inline:4px;line-height:1.3}
+  #pw #pw-hint{padding-inline:0}
+}
+/* Leave both IMAGE sockets reachable in very short frames. Retain the
+   native controls, lesson button and live message for assistive technology. */
+@media(max-height:349px){
+  html[data-pipework] .actionbar-container{height:36px;padding-block:1px}
+  html[data-pipework] [aria-label="Workflow actions"]{height:32px}
+  html[data-pipework] [aria-label="Canvas Toolbar"]{padding-block:2px!important}
+}
+@media(max-height:270px){
+  html[data-pipework] .workflow-tabs-container{--workflow-tabs-height:30px}
+  html[data-pipework] .workflow-tabs-container .workflow-tab{padding-block:2px}
+  #pw #pw-top{top:1px}
+  #pw #pw-top button{padding-block:1px;min-height:28px}
+}
+@media(max-height:349px) and (max-width:464px),
+      (max-height:520px) and (min-width:465px) and (max-width:529px){
+  #pw-guide{padding:2px;gap:0;max-width:110px}
+  #pw-guide button{width:34px;min-height:34px;padding:2px}
+  #pw #pw-hint{font-size:0;gap:0}
+  #pw #pw-hint::after{content:"";width:16px;height:16px;background:currentColor;mask:var(--pw-goal) center/contain no-repeat}
+}
+@media(max-height:349px) and (max-width:464px){
+  #pw-guide{left:auto;right:4px;bottom:calc(47px + var(--pw-base,0px))}
+}
+
+/* Only unsupported commands are omitted. See src/workbench.js. */
+html[data-pipework] :is(.templates-tab-button,.model-library-tab-button,.apps-tab-button,.assets-tab-button,[aria-label="Enter app mode"],[data-testid="queue-mode-menu-trigger"]){display:none!important}
+html[data-pipework] .queue-button-group [data-testid="queue-button"]{border-radius:0 7px 7px 0}
+
+body:has(.p-dialog-mask) :is(#pw-top,#pw-guide){visibility:hidden}
+/* The search result follows the pointer immediately after Enter. Its fading
+   PrimeVue backdrop must not consume the placement click over the canvas. */
+html[data-pipework] .p-dialog-mask.p-overlay-mask-leave:is(.items-start,.node-search-box-dialog-mask),
+html[data-pipework] .p-dialog-mask.p-overlay-mask-leave:is(.items-start,.node-search-box-dialog-mask) *{pointer-events:none!important}
+/* PrimeVue's overflow buttons use 3 x 38px. At phone widths the
+   workflow picker stays available for multiple tabs, touch scroll stays native. */
+@media(max-width:799px){
+ html[data-pipework] .workflow-tabs-container.flex{margin-right:177px}
+ html[data-pipework] .workflow-tabs-container>.overflow-arrow,
+ html[data-pipework] .workflow-tabs-container:has(.workflow-tabs>button:only-child)>div:has(>button .pi-ellipsis-h){display:none}
+ html[data-pipework] .workflow-tabs .workflow-label{max-width:min(146px,calc(100vw - 266px))}
+ html[data-pipework] .workflow-tab{padding:6px;gap:4px}
+ html[data-pipework] [data-testid="queue-progress-overlay"]{width:min(350px,calc(100vw - 75px));min-width:0}
+ html[data-pipework] [data-testid="queue-progress-overlay"] .gap-4{gap:7px}
+ html[data-pipework] [data-testid="queue-progress-overlay"] .max-w-40{max-width:27vw}
+}
+@media(max-width:455px){
+ body:has(#pw) [data-testid="queue-overlay-toggle"]{display:flex;width:29px;font-size:0;padding:0}
+ body:has(#pw) [data-testid="queue-overlay-toggle"] .text-sm{display:none}
+ body:has(#pw) [data-testid="queue-overlay-toggle"]::before{content:"\e967";font:15px primeicons}
+ html[data-pipework] .actionbar-container{gap:4px;padding-inline:5px}
+ html[data-pipework] .actionbar .gap-2{gap:4px}
+}
+@media(max-width:365px){
+ html[data-pipework] .workflow-tabs-container.flex{margin-right:155px}
+ html[data-pipework] .workflow-tabs .workflow-label{max-width:calc(100vw - 234px)}
+ html[data-pipework] [data-testid="queue-progress-overlay"] .text-text-secondary>span:first-child{display:none}
+ html[data-pipework] [data-testid="queue-progress-overlay"] .gap-4{flex-wrap:wrap}
+ html[data-pipework] .actionbar .queue-button-group [data-testid="queue-button"]{padding-inline:6px}
+}
+@media(min-width:385px) and (max-width:455px){
+ body:has(#pw) [aria-label="Workflow actions"]>span:first-child{display:inline}
+ body:has(#pw) [aria-label="Workflow actions"]{font-size:12px;gap:1px}
+}
+
+#pw.pw-panel #pw-guide,body:has(#pw-pipeline-log) #pw-guide{visibility:hidden}
+
+/* The result dialog and the native notification would announce the same event. */
+body:has(#pw:not([data-state="running"])) [data-testid="queue-notification-banner"]{display:none}
+
+html[data-pipework] [aria-label="Show assets panel"]{display:none!important}
+@media(max-width:350px){
+ html[data-pipework] .actionbar .batch-count>div{width:46px}
+ html[data-pipework] .actionbar .batch-count input{min-width:0}
+}
+
+html[data-pipework] [data-testid="convert-to-subgraph-button"]{display:none!important}
+html[data-pipework] [data-testid="selection-toolbox"] button:has(>i[class*="comfy--mask"]){display:none!important}
+
+/* Follow ComfyUI's native theme switch. Keep the dark palette unchanged. */
+body:not(.dark-theme) #pw-guide,body:not(.dark-theme) #pw-dialog{
+  color:var(--fg-color,#222);background:var(--comfy-menu-bg,#fff);border-color:#b4b4b7}
+body:not(.dark-theme) :is(#pw,#pw-lessons .pw-row,#pw-pipeline-log) button:not(.pw-primary):not(#pw-hint){
+  color:var(--fg-color,#222);background:var(--comfy-menu-secondary-bg,#eee)}
+body:not(.dark-theme) :is(#pw,#pw-lessons .pw-row,#pw-pipeline-log) button:not(.pw-primary):hover,
+body:not(.dark-theme) #pw #pw-hint:hover{background:#0002}
+body:not(.dark-theme) #pw-dialog :is(p,dd){color:#36363b}
+body:not(.dark-theme) #pw-editor :is(input,textarea,select){background:white;color:#222;border-color:#aaa}
+body:not(.dark-theme) #pw-editor .pw-actions{border-color:#ccc}
+body:not(.dark-theme) #pw #pw-hit,body:not(.dark-theme) #pw-dialog #pw-issue,
+body:not(.dark-theme) #pw-diagnostic,body:not(.dark-theme) #pw-about>span,
+body:not(.dark-theme) #pw-pipeline-log .pw-trace-error{color:#8e4007!important}
+body:not(.dark-theme) #pw .pw-bad,body:not(.dark-theme) #pw #pw-hit.pw-bad{color:#9e2613!important;border-color:#d06550}
+body:not(.dark-theme) #pw-dialog .pw-notices a{color:#005a91}
+body:not(.dark-theme) :is(#pw,#pw-lessons,#pw-pipeline-log) :focus-visible{outline-color:#0768a4}
+@media(prefers-reduced-motion:reduce){html[data-pipework] #splash-loader *{animation:none!important}}
+html[data-pw-embedded],html[data-pw-embedded] body{overscroll-behavior:contain}
+html[data-pw-parked] :is(#app,#pw),html[data-pw-parked] :is(#app,#pw) *{animation-play-state:paused!important}
+html:is([data-pw-parked],[data-pw-tip-muted]) .node-tooltip{visibility:hidden}
+html[data-pw-parked] .actionbar-container [data-testid="queue-button"]{opacity:.55}
+/* On small screens the Play invitation uses the queue's spot until the
+   editor can accept input. Keep the native control in its original layout. */
+@media(max-width:875px){
+  html[data-pw-parked] .actionbar-container{visibility:hidden}
+}
+#pw-dialog #pw-fullscreen{grid-column:1/-1}
+
+/* The shadow header occupies the right end of the existing tab strip. */
+html[data-pw-embedded] #pw #pw-top{right:calc(var(--pw-dock,0px) + 2px)}
+html[data-pw-embedded] .workflow-tabs-container.flex{margin-right:calc(224px + var(--pw-dock,0px))}
+@media(max-width:799px){
+  html[data-pw-embedded] .workflow-tabs-container.flex{margin-right:calc(174px + var(--pw-dock,0px))}
+  html[data-pw-embedded] .workflow-tabs .workflow-label{max-width:max(30px,min(145px,calc(100vw - 264px - var(--pw-dock,0px))))}
+}
+@media(max-width:480px){
+  html[data-pw-embedded] #pw #pw-menu span{font-size:0}
+  html[data-pw-embedded] #pw #pw-menu span::before{content:attr(data-short);font-size:12px}
+  html[data-pw-embedded] .workflow-tabs-container.flex{margin-right:calc(145px + var(--pw-dock,0px))}
+  /* The empty native action slot otherwise takes 16px. Fit a single
+     workflow and its close button alongside the new workflow control. */
+  html[data-pw-embedded] .workflow-tabs-container.flex>.ml-auto:empty{padding:0}
+  html[data-pw-embedded] .workflow-tabs-container.flex>button:last-of-type{width:32px}
+  html[data-pw-embedded] .workflow-tabs>button:only-child{min-width:0}
+  html[data-pw-embedded] .workflow-tab{padding:6px 3px;gap:2px}
+  html[data-pw-embedded] .workflow-tabs .workflow-label{font-size:13px;max-width:max(24px,calc(100vw - 204px - var(--pw-dock,0px)))}
+}
+@media(max-width:365px){
+  html[data-pw-embedded] .workflow-tabs-container.flex{margin-right:calc(128px + var(--pw-dock,0px))}
+  html[data-pw-embedded] .workflow-tabs .workflow-label{max-width:max(24px,calc(100vw - 186px - var(--pw-dock,0px)))}
+  html[data-pw-embedded] #pw #pw-top button{padding-inline:4px}
+  html[data-pw-embedded] #pw #pw-menu i{display:none}
+}
+html[data-pw-scheme=light]{color-scheme:light}
+html[data-pw-scheme=dark]{color-scheme:dark}
+.pw-theme{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+#pw-theme{background:var(--comfy-menu-secondary-bg);color:var(--fg-color);border:1px solid var(--border-color);border-radius:5px;min-height:34px;padding:4px 8px;min-width:48%}
+#pw-theme option{background:var(--comfy-menu-bg);color:var(--fg-color)}
+.pw-progress{transform-origin:left center}
+@media(prefers-reduced-motion:no-preference){
+  .pw-progress{transition:transform 130ms linear}
+  :is(#pw,#pw-lessons,#pw-pipeline-log) button{transition:background-color 130ms ease,color 130ms ease,transform 125ms cubic-bezier(.23,1,.32,1)}
+  :is(#pw,#pw-lessons,#pw-pipeline-log) button:enabled:active{transform:scale(.96)}
+  #pw-dialog[open]{animation:pw-open 155ms cubic-bezier(.23,1,.32,1)}
+  #pw-dialog[open]::backdrop{animation:pw-shade 130ms ease-out}
+  #pw-guide{transition:border-color 150ms ease,color 150ms ease}
+  .pw-trace-row{transition:background-color 160ms ease}
+  .pw-guidebook summary::before{transition:transform 140ms ease-out}
+}
+@keyframes pw-open{from{opacity:0;transform:translateY(5px) scale(.986)}}
+@keyframes pw-shade{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  html[data-pipework] *,html[data-pipework] *::before,html[data-pipework] *::after{
+    transition-duration:0s!important;transition-delay:0s!important;animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important
+  }
+}

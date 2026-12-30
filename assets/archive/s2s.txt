@@ -1,0 +1,19 @@
+S2S
+One offline speech turn
+
+After installing the demo dependencies, run
+
+    s2s demo -o reply.wav
+
+Listen to the result. PocketSphinx transcribed a
+synthetic sample and the voice read the transcript
+back into a 24 kHz mono file.
+
+To inspect what the recognizer hears in that reply,
+transcribe the new file on its own.
+
+    s2s asr reply.wav
+
+The two steps run without a microphone or API key.
+
+https://romantrnt.github.io/s2s/

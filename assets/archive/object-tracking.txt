@@ -1,0 +1,14 @@
+Object Tracking
+A packet that arrives late
+
+1. Open the packet timeline and stop at 1.50 s.
+   Both optical views disappear.
+2. Advance to 1.55 s. Nine radio ranges arrive.
+3. Compare their capture time with the arrival time.
+   The filter corrects its earlier estimate and replays
+   five inertial updates to bring the tip up to date.
+
+This trace uses simulated motion. The 20 mm limit
+is a target for validation in a physical room.
+
+https://romantrnt.github.io/object-tracking/?lang=en#chain

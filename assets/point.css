@@ -1,0 +1,15 @@
+/* The same native pointer in the page, the player controls and its document. */
+:root, :host { --point: pointer }
+@media (any-pointer: fine) and (forced-colors: none) {
+  :root, :host { --point: url("./glove.svg") 10 1, pointer }
+}
+:where(a[href], button:enabled, select:enabled, summary, [role=button],
+       input:enabled:is([type=button],[type=submit],[type=reset],[type=checkbox],[type=radio],[type=color]),
+       label:has(input:enabled:is([type=checkbox],[type=radio],[type=color]))) {
+  cursor: var(--point);
+}
+:host :is(a[href], button:enabled, label[for]),
+html :is(.cursor-pointer, [role=menuitem], [role=option]):not([aria-disabled=true],:disabled) {
+  cursor: var(--point);
+}
+:is(button, input, select):disabled, [aria-disabled=true] { cursor: default }

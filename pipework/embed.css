@@ -1,0 +1,132 @@
+/* Pipework · GPL-3.0-only. Styles scoped to the player's shadow root. */
+:host{
+  display:block;
+  inline-size:100%;
+  max-inline-size:100%;
+  min-inline-size:0;
+  block-size:var(--pipework-height,calc(100vh - var(--pipework-offset,0px)));
+  block-size:var(--pipework-height,calc(100dvh - var(--pipework-offset,0px)));
+  scroll-margin-block-start:var(--pipework-offset,0px);
+  font:500 13px/1.3 Inter,system-ui,sans-serif;
+  letter-spacing:normal;
+  text-align:left;
+  isolation:isolate;
+}
+:host([hidden]){display:none}
+section{
+  display:grid;grid-template:100% / 100%;height:100%;isolation:isolate;
+  container-type:inline-size;color-scheme:light dark;
+  --surface:light-dark(#fff,#171718);--ink:light-dark(#222,#eee);
+  --muted:light-dark(#484850,#c2c2c7);--control:light-dark(#eee,#29292b);
+  --hover:light-dark(#ddd,#404042);--focus:light-dark(#075d93,#93d1ff);
+  background:var(--surface);color:var(--ink)
+}
+section:has(iframe[data-pw-scheme=light]){color-scheme:light}
+section:has(iframe[data-pw-scheme=dark]){color-scheme:dark}
+header,iframe{grid-area:1 / 1}
+header{
+  display:grid;grid-auto-flow:column;align-items:center;justify-self:end;align-self:start;
+  gap:12px;box-sizing:border-box;padding:3px 6px 3px 8px;min-height:37px;
+  position:sticky;inset-block-start:var(--pipework-offset,0px);
+  background:var(--surface);z-index:1
+}
+strong,#keys{grid-area:1 / 1;text-align:center}
+strong{font-weight:600}
+:host([active]) strong{visibility:hidden}
+a,button{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  min-height:30px;border-radius:6px;cursor:pointer;font:inherit;
+  white-space:nowrap;color:inherit;box-sizing:border-box;touch-action:manipulation
+}
+a{color:var(--muted);text-decoration:none;padding-inline:4px}
+svg{fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+button{color:white;min-width:72px;background:#096fbe;border:0;font-weight:600}
+#entry{display:flex;align-items:center}
+#hint{display:none}
+/* One input target in the graph's command row. The instruction is its
+   native label, so it accepts the same click or tap as the triangle. */
+header:has([data-play]){margin-bottom:70px}
+#entry:has([data-play]){
+  position:absolute;top:calc(100% + 7px);right:calc(50cqw + 72px);translate:50%;
+  padding:4px;box-sizing:border-box;border-radius:10px;width:max-content;
+  background:var(--surface);border:1px solid light-dark(#bbb,#424246);
+  box-shadow:0 2px 6px #0004
+}
+button[data-play]+#hint{
+  display:block;margin:0;padding:4px 12px;cursor:pointer;white-space:nowrap;
+  font-size:14px;line-height:1.35;touch-action:manipulation;word-break:normal;overflow-wrap:normal
+}
+button[data-play]{
+  display:grid;grid-template-columns:24px max-content;align-content:center;
+  justify-items:center;gap:7px;min-width:108px;min-height:44px;
+  font-size:18px;font-weight:650
+}
+button[data-play]::before,button[data-play]::after{
+  content:"";grid-area:1 / 1;pointer-events:none;box-sizing:border-box
+}
+button[data-play]::before{
+  width:19px;height:19px;background:currentColor;
+  clip-path:polygon(24% 7%,95% 50%,24% 93%)
+}
+button[data-play]::after{
+  width:24px;height:24px;border:1px solid currentColor;border-radius:50%;opacity:.82
+}
+@keyframes invite{
+  0%{transform:scale(.74);opacity:0}
+  12%{opacity:.9}
+  72%,100%{transform:scale(1.47);opacity:0}
+}
+button:disabled{background:var(--control);color:var(--muted);cursor:default}
+:host([active]) button{background:var(--control);color:var(--ink)}
+:is(a,button):focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+#keys{visibility:hidden;color:var(--muted);font-size:12px}
+:host([active]) #keys{visibility:visible}
+@media(hover:hover) and (pointer:fine){
+  a:hover,:host([active]) button:hover{background:var(--hover);color:var(--ink)}
+  button:enabled:hover,#entry:hover button[data-play]{background:#005eac}
+}
+@media(prefers-reduced-motion:no-preference){
+  button[data-play][data-visible]:enabled::after{animation:invite 1.95s cubic-bezier(.22,.6,.36,1) infinite}
+  a,button{transition:background-color 130ms ease,color 130ms ease,transform 120ms cubic-bezier(.23,1,.32,1)}
+  :is(a,button:enabled):active,#entry:active button[data-play]{transform:scale(.958)}
+  a svg{transition:transform 150ms ease-out}
+  a:active svg{transform:translate(1px,-1px)}
+  #keys,strong{transition:opacity 110ms ease-out,visibility 110ms}
+  #keys,:host([active]) strong{opacity:0}
+  :host([active]) #keys{opacity:1}
+}
+@container(max-width:1020px){
+  strong,#keys{display:none}
+  header{gap:6px}
+}
+@container(max-width:875px){
+  #entry:has([data-play]){right:6px;translate:none;width:min(320px,100cqw - 145px)}
+  button[data-play]+#hint{white-space:normal;text-wrap:balance;font-size:13px;padding:2px 8px}
+}
+@container(max-width:700px){
+  header{gap:2px;padding:2px 3px 2px 1px}
+  button{font-size:12px;min-height:33px;min-width:56px;padding-inline:5px}
+  a{font-size:0;width:34px;min-height:33px;gap:0}
+  header:has([data-play]) a{width:auto;gap:2px}
+  header:has([data-play]) a::before{content:"Open";font-size:12px}
+  svg{width:18px;height:18px}
+}
+@container(max-width:460px){
+  button[data-play]{font-size:16px;min-width:88px;gap:4px}
+  button[data-play]+#hint{font-size:12px;padding-inline:8px 3px}
+}
+@container(max-width:365px){
+  a{width:30px}
+  button{min-width:48px}
+  button[data-play]{padding-inline:2px;gap:2px;min-width:73px}
+  #entry:has([data-play]){width:calc(100cqw - 111px)}
+  button[data-play]+#hint{padding-inline:5px 0}
+}
+@media(forced-colors:active){
+  button[data-play]::before{forced-color-adjust:none;background:ButtonText}
+}
+iframe{display:block;width:100%;height:100%;min-height:0;border:0;pointer-events:none}
+:host([active]) iframe{pointer-events:auto}
+/* A cached guest from before the integrated tab strip still gets its own row. */
+section.legacy{grid-template-rows:auto minmax(0,1fr)}
+.legacy iframe{grid-row:2}

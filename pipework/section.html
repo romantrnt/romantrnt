@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipework · Embedded player</title>
+  <link rel="icon" href="./pipework.svg">
+  <script type="module" src="./embed.js"></script>
+  <style>
+    :root{color-scheme:light dark;background:light-dark(#fff,#171718);color:light-dark(#222,#e3e3e5);font:16px/1.55 system-ui,sans-serif}
+    body{margin:0;overflow-wrap:anywhere}
+    h1,h2{font-size:1.32rem;line-height:1.2;font-weight:600}
+    p{max-width:60ch;color:light-dark(#444,#c2c2c7)}
+    article{max-width:62ch;margin:auto;padding:10vh 6%}
+    dl{display:grid;grid-template-columns:max-content 1fr;gap:.45em 1.25em}
+    dt{font-weight:550}
+    dd{margin:0;color:light-dark(#444,#c2c2c7)}
+    a{color:light-dark(#065b9d,#97cfff);text-underline-offset:3px}
+    a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+    pipework-player{display:block;block-size:var(--pipework-height,100dvh)}
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Pipework</h1>
+      <p>Repair the workflow while insects feed on the graph. Tap an insect to squash it. Press P to pause or switch off attacks.</p>
+      <p>Scroll over the preview to continue down the page. Select Play to control the graph. Exit or Esc returns to the page.</p>
+      <a href="#player">Skip to player</a>
+    </article>
+    <section id="player" aria-label="Game">
+      <pipework-player level="1"><a href="./?level=1">Open Pipework</a></pipework-player>
+    </section>
+    <article>
+      <h2>After the first run</h2>
+      <p>Open Trace to follow the data from the checkpoint through the sampler to the decoded image. Use Next for the second lesson, or open Lessons and try rebuilding the graph from memory.</p>
+      <h2>Repair shortcuts</h2>
+      <dl>
+        <dt>X</dt><dd>Squash the bug attacking the weakest part.</dd>
+        <dt>I</dt><dd>Replace a broken node or reconnect a missing input.</dd>
+        <dt>Period</dt><dd>Fit the workflow in view.</dd>
+        <dt>Ctrl + Enter</dt><dd>Check the repaired graph and run it again.</dd>
+      </dl>
+      <p>The standalone editor opens the chosen lesson from the start. In the pause menu, select Fullscreen if your browser supports it.</p>
+      <p><a href="#player">Return to the player</a></p>
+    </article>
+    <article>
+      <h2>Local files</h2>
+      <p>Pipework runs in the browser. The editor emulates the queue and shows a prepared image for each completed lesson.</p>
+      <p>Save As keeps the workflow in this browser. Use Export to keep a JSON copy you can open on another device.</p>
+      <p><a href="./credits.txt">Credits and licenses</a> &nbsp; <a href="./pipework-source.zip" download>Source code</a></p>
+    </article>
+  </main>
+  <script>
+    const level=new URLSearchParams(location.search).getAll('level')
+    if(level.length===1&&/^[1-9]$/.test(level[0])){
+      const player=document.querySelector('pipework-player')
+      player.setAttribute('level',level[0])
+      player.querySelector('a').href='./?level='+level[0]
+    }
+  </script>
+</body>
+</html>

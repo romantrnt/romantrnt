@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Is the wheel turning backwards? — Roman</title>
+    <meta name="description" content="Watch one mark on a spinning wheel. Change how often you look, and it can reverse or stand still.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/the-reversing-wheel/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/the-reversing-wheel/">
+    <meta property="og:title" content="Is the wheel turning backwards? — Roman">
+    <meta property="og:description" content="Watch one mark on a spinning wheel. Change how often you look, and it can reverse or stand still.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-1.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>Is the wheel turning backwards?</h1><p>Watch one mark on a spinning wheel. Change how often you look, and it can reverse or stand still.</p>
+    <p id="two-clocks">One wheel spins clockwise. The left view updates 60 times a second. The right holds its last sample.</p>
+    <p id="four-samples">At 180 revolutions per minute the wheel makes three turns a second. Take four samples a second and the mark travels three quarters of a turn between them. Starting at the top, you catch it on the left, at the bottom, on the right, and back at the top.</p>
+    <p id="apparent-motion">Those five positions also fit a wheel moving backwards a quarter turn at a time. Choosing the shorter path gives one backwards turn per second. The missing motion between samples is what makes both explanations possible.</p>
+    <p id="sample-rates">Try three samples per second at the same motor speed. Each exposure catches the mark after a full turn. At six, it lands exactly opposite its last position. Either direction would explain that half turn. At twelve the shorter path goes clockwise again.</p>
+    <p id="clock-limits">This model takes instantaneous samples on a 60-tick clock, then holds the last reading. The rates describe the model. The gap between browser callbacks can vary. Your screen can skip or repeat a view. Step through individual ticks to inspect the positions independently of playback.</p>
+    <p><a href="/romantrnt/tools/wall-error/">Wall error tool</a></p>
+    <p><a href="/romantrnt/posts/the-pause-in-the-scroll/">Callback intervals on the home page</a></p>
+    </main></noscript>
+  </body>
+</html>

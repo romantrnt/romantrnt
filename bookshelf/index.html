@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Bookshelf — Roman</title>
+    <meta name="description" content="Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/bookshelf/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/bookshelf/">
+    <meta property="og:title" content="Bookshelf — Roman">
+    <meta property="og:description" content="Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>Bookshelf — Roman</h1><p>Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.</p>
+    <h2 id="object-tracking">Object Tracking</h2>
+    <nav><a href="https://romantrnt.github.io/object-tracking/?lang=en">Live lab</a> <a href="https://romantrnt.github.io/object-tracking/research/?lang=en#map">Research map</a> <a href="https://romantrnt.github.io/object-tracking/research/?lang=en#books">Notebook index</a></nav>
+    <details id="report-en"><summary>Position, orientation and the intersection of a pointing ray with a surface</summary>
+    <p>Follow a pointing ray from the sensor to the wall. In the two-instrument simulation, OT-42 returns after a gap. At 3.99 s the receiver gets no coordinates. At 4.00 s a new stroke begins.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf">Read PDF · 92 pages</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en">Open the lab</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#visits">Crossing and recovery</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=77">Report · pp. 77–81</a> <a href="https://github.com/romantrnt/object-tracking/blob/main/docs/replay.csv">replay.csv</a></nav></details>
+    <details id="report-ru"><summary>Положение объекта, ориентация и координаты точки пересечения луча с поверхностью</summary>
+    <p>Follow an instrument from acceleration at the sensor to the mark it leaves on a wall. The report brings together the measurement model, synthetic trials and a protocol for checking the design in a physical room.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-RU.pdf">Read PDF · 92 pages</a> <a href="https://romantrnt.github.io/object-tracking/?lang=ru">Open the lab</a></nav></details>
+    <details id="report-zh"><summary>物体的位置、姿态以及指向射线与表面的交点</summary>
+    <p>Follow an instrument from acceleration at the sensor to the mark it leaves on a wall. The report brings together the measurement model, synthetic trials and a protocol for checking the design in a physical room.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-ZH.pdf">Read PDF · 92 pages</a> <a href="https://romantrnt.github.io/object-tracking/?lang=zh">Open the lab</a></nav></details>
+    <details id="01-blackout"><summary>The first 100 milliseconds</summary>
+    <p>A tool reappears after an optical blackout. Watch the first six fixes. The tip can already be within 20 mm while the spot on the wall is still far from its target.</p>
+    <p>Time after optical return</p><dl>
+    <dt>+20 ms · 13.18 mm</dt><dd>At the third update the simulated tip is inside its 20 mm limit. A release rule based on this one sample would let the stroke resume.</dd>
+    <dt>+48 ms · 27.80 mm</dt><dd>Only 28 ms after that apparent recovery the tip is well outside its limit. This is the peak of the next 100 ms.</dd>
+    </dl>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/01-Blackout">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#restart">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=39">Report · p. 39</a></nav></details>
+    <details id="02-geometry"><summary>Where is the missing coordinate?</summary>
+    <p>Four sight lines locate the tip. Move the survey frame by 30 mm and solve again. All four bearings still agree, but their shared origin moved.</p>
+    <p><strong>30 mm</strong> Shift all four camera origins together. The reconstructed point moves the same distance. The bearings cannot reveal a survey error shared by every camera.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/02-Geometry">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#rays">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=40">Report · p. 40</a></nav></details>
+    <details id="03-square-root"><summary>A correction without a covariance inverse</summary>
+    <p>An antenna sits away from the centre of rotation. Check how a small turn changes the range reading, then compare two ways to update the uncertainty of the pose.</p>
+    <p><strong>42.31</strong> In the mismatch run the mean normalised estimation error squared is well above the reference band of 13.16 to 16.96. A filter can be precise about the wrong answer.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/03-Square-root">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#eskf">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=31">Report · p. 31</a></nav></details>
+    <details id="04-late-packets"><summary>Rewind to capture time</summary>
+    <p>Replay the same sensor packets twice. One estimate uses the time each packet arrived. The other rewinds to the instant the sensor took its reading. Follow both estimates to the wall.</p>
+    <p>Publication time</p><dl>
+    <dt>1.50 s · 2.263 mm</dt><dd>Published tip error. A packet was captured at 1.50 s. It is still in transit, so the estimate cannot use it yet.</dd>
+    <dt>1.51 s · 2.351 mm</dt><dd>Published tip error. A packet was captured at 1.50 s. It is still in transit, so the estimate cannot use it yet.</dd>
+    <dt>1.52 s · 2.453 mm</dt><dd>Published tip error. A packet was captured at 1.50 s. It is still in transit, so the estimate cannot use it yet.</dd>
+    <dt>1.53 s · 2.550 mm</dt><dd>Published tip error. A packet was captured at 1.50 s. It is still in transit, so the estimate cannot use it yet.</dd>
+    <dt>1.54 s · 2.642 mm</dt><dd>Published tip error. A packet was captured at 1.50 s. It is still in transit, so the estimate cannot use it yet.</dd>
+    <dt>1.55 s · 2.737 mm</dt><dd>Published tip error. The packet from 1.50 s arrives. Five steps are replayed. The five positions already sent to the display stay where they were.</dd>
+    <dt>1.56 s · 2.840 mm</dt><dd>Published tip error at the next tick. The corrected history now contributes to a new estimate. No new packet arrived in this slot.</dd>
+    </dl>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/04-Late-packets">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#replay">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=53">Report · p. 53</a></nav></details>
+    <details id="05-bias"><summary>When a large fault is easier</summary>
+    <p>A large range error can be easier to catch than a small one. Compare the same 64 draws as the fault shrinks and see which readings pass the rejection gate.</p>
+    <p>Injected offset</p><dl>
+    <dt>90 mm · 39 / 64</dt><dd>Trials where rejecting suspect readings lowers the peak tip error. This small fault often slips through the gate.</dd>
+    <dt>180 mm · 60 / 64</dt><dd>Trials with a lower peak after rejection. This offset still produces the largest median peak among the gated runs, at 117.47 mm.</dd>
+    <dt>450 mm · 64 / 64</dt><dd>Every paired trial improves. At this scale the fault is conspicuous enough for the gate to catch it.</dd>
+    </dl>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/05-Bias">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#nlos">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=44">Report · p. 44</a></nav></details>
+    <details id="06-mechanics"><summary>A stationary tip and a moving ray</summary>
+    <p>The tip rests on a pivot while the body turns. Compare acceleration at the sensor with the motion of the tip. One hinge leaves part of the offset unknown.</p>
+    <p><strong>2.37 m</strong> The tip stays on its pivot. The ray sweeps this far across the wall as the body turns. Moving the sensor away from the hinge also changes the acceleration it measures.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/06-Mechanics">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#body">Related experiment</a></nav></details>
+    <details id="07-centroids"><summary>Pixels, labels and a rigid body</summary>
+    <p>Fit a camera from known points and check it on points left out of the fit. Follow a swapped label through the estimate to see what it does to a stroke.</p>
+    <p><strong>4,808</strong> In this simulation the matcher can fix one swapped pair of labels. Give it two swaps and every requested slot goes missing. There are no surviving errors to average.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/07-Centroids">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#centroids">Related experiment</a></nav></details>
+    <details id="08-calibration"><summary>A deceptively small residual</summary>
+    <p>A calibration looks good on the samples used to build it. Hold back the next minute of clock readings and see how a small error grows.</p>
+    <p><strong>90 ppm</strong> The clock changes rate two minutes into the simulation. The early fit still looks excellent. Only the held-out minute sees the new rate.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/08-Calibration">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#calibration">Related experiment</a></nav></details>
+    <details id="09-transfer"><summary>From the moving carriage to a decision</summary>
+    <p>Use the same 32 simulated sensor streams to make two decisions about releasing the tip. Compare the uncertainty each method reports with the errors it actually makes.</p>
+    <p><strong>−0.728</strong> The last 180 calibration poses reveal a strong correlation between the X position and local roll errors. Keeping that correlation in the model does not improve every part of the route.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/09-Transfer">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#outcome">Related experiment</a></nav></details>
+    <details id="10-mcap"><summary>Replay without the trajectory</summary>
+    <p>In a recording of a sensor run, capture and delivery have different timestamps. Replay the packets in delivery order with the reference trajectory kept out of the estimator.</p>
+    <p><strong>420 poses</strong> In one recording the packet captured at 480 ms arrives before the one captured at 460 ms. Replaying in delivery order reproduces all 420 positions to floating-point precision.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/10-MCAP">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#timing">Related experiment</a></nav></details>
+    <details id="11-field-check"><summary>What counts as a failed run?</summary>
+    <p>Delete a single row from the test record and score the run again. A missing sample still belongs in the time requested by the person drawing.</p>
+    <p><strong>26 / 32</strong> Scoring from 10 ms gives 26 passes. Start at 30 ms and all 32 pass. Merely moving the start of the test removes six failures.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/11-Field-check">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#availability">Related experiment</a></nav></details>
+    <details id="12-surface"><summary>A plane, a panel and a foreground obstruction</summary>
+    <p>Follow a ray across the joints of a panelled wall. A foreground object may intercept it first, leaving no usable point on the drawing surface.</p>
+    <p><strong>905 rays</strong> Of 6,001 simulated rays, 905 strike an obstruction first. A calculation that extends every ray to the wall would put 905 marks behind it.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/12-Surface">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#incidence">Related experiment</a></nav></details>
+    <details id="13-grip"><summary>When the hand covers the optical array</summary>
+    <p>Cover part of the marker array with a hand. Count the visible lights, then check whether the remaining arrangement determines a stable direction.</p>
+    <p><strong>167 hits</strong> Only 167 of 2,084 records in the first reconstruction produce valid wall hits. In the grip test, which emitters remain visible matters as much as how many.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/13-Grip">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#grip">Related experiment</a></nav></details>
+    <details id="14-sweeps"><summary>A receiver crosses a moving plane</summary>
+    <p>A moving plane of light meets each receiver at a different instant. Add a constant timing offset and check the result against points held out of the fit.</p>
+    <p><strong>28,800</strong> Every candidate crossing lies on its modelled plane to within a trillionth of a metre. Even that check can miss a constant timing offset at one of the stations.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/14-Sweeps">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#layouts">Related experiment</a></nav></details>
+    <details id="15-display"><summary>The frame that actually reaches the wall</summary>
+    <p>Read a stroke as a series of packets. Test a short prediction, inspect the frame sent to the wall and see how smoothing across a gap changes the result.</p>
+    <p><strong>17 hits</strong> A quadratic fit to the last 17 hits predicts a point 30 ms ahead. In the biased radio test, smoothing the path made its 95th percentile error worse in every pair.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/15-Display">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#display">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=55">Report · p. 55</a></nav></details>
+    <details id="16-diversity"><summary>When two streams add information</summary>
+    <p>Give two trackers the same number of observations. Vary where the readings come from and check what a new viewing angle adds.</p>
+    <p><strong>0.95</strong> Average two unit-variance readings with a correlation of 0.9 and the variance barely drops. Assuming independence would give a much more optimistic 0.5.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/16-Diversity">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#compare">Related experiment</a></nav></details>
+    <details id="17-ambiguity"><summary>One history, two wall hits</summary>
+    <p>Two possible motions share a sensor history. An unknown gyroscope bias lets their beams land in different places. The notebook builds both motions from the same record.</p>
+    <p><strong>11 / 15</strong> At rest the local test resolves eleven independent directions. A turning motion raises the rank to fifteen. Some of those directions are still hard to see above the noise.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/17-Ambiguity">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#twins">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=57">Report · p. 57</a></nav></details>
+    <details id="18-returns"><summary>Ten positions of a stationary object</summary>
+    <p>Fit a single fixed point to ten published readings of a stationary object. Compare the smallest enclosing radius with the changes between consecutive readings.</p>
+    <p><strong>97.611 mm</strong> The two furthest returns set a lower bound on the radius of a sphere containing all ten. Their midpoint works for this set. The position before tracking was covered remains unknown.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/18-Returns">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#returns">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=60">Report · p. 60</a></nav></details>
+    <details id="19-dependence"><summary>How much evidence is in a pose stream?</summary>
+    <p>Each of sixty reports has 8 mm of noise per axis. Change how much of that noise they share and watch the effect of averaging.</p>
+    <p><strong>1.98%</strong> With shared noise, the apparent 95% region from naive averaging contains the truth in only 1.98% of the simulated draws. The centre alone tells you very little.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/19-Dependence">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#dependence">Related experiment</a></nav></details>
+    <details id="20-radio"><summary>What a radio quality score leaves out</summary>
+    <p>Recheck a stationary radio tag against a published survey. Compare quality scores with horizontal error, then include the height of the tripod in the calculation.</p>
+    <p><strong>3 fixes</strong> The recording contains three valid positions with no quality score. Group the repeated anchor rows by event before asking which positions survive a threshold.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/20-Radio">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#phases">Related experiment</a></nav></details>
+    <details id="21-reentry"><summary>Where the room returns</summary>
+    <p>Look at two reports made just after tracking returns. They measure repeatability. They cannot establish the true location of a different tool’s tip.</p>
+    <p><strong>2 returns</strong> If two reports of the same stationary point disagree, at least one must be off by half their separation or more. This bound needs no choice of room origin.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/21-Reentry">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#returns">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=60">Report · p. 60</a></nav></details>
+    <details id="22-selection"><summary>The prior chooses the outlier</summary>
+    <p>Change the starting estimate before the range update. The gate can accept a biased group and discard the good measurements. Both sets remain visible in the results.</p>
+    <p><strong>256 gaps</strong> A rejection gate changes the sample you see. Keep the discarded ranges alongside the accepted ones to expose a test that looks accurate only after the difficult observations disappear.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/22-Selection">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#masking">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=63">Report · p. 63</a></nav></details>
+    <details id="23-flight"><summary>How a range difference changes sign</summary>
+    <p>Follow the antenna through a recorded flight. Reverse the sign convention for one range difference and check the cycle, including times when the reference is unavailable.</p>
+    <p><strong>49,554</strong> Of the requested intervals, 126 are withheld and 359 have an estimate but no reference. That leaves 49,069 where the tag position can be checked.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/23-Flight">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#closure">Related experiment</a></nav></details>
+    <details id="24-depth"><summary>When the camera is satisfied</summary>
+    <p>Hold eight pixel locations fixed and vary the camera geometry. A small image residual can coexist with a large miss at the tip. An independent point in the room exposes it.</p>
+    <p><strong>0.28 px</strong> Moving the whole camera frame leaves the pixel residual unchanged in this trial. The tip error rises from 2.24 to 32.06 mm. An independent point in the room would reveal the shift.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/24-Depth">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#centroids">Related experiment</a></nav></details>
+    <details id="25-block"><summary>One more reference</summary>
+    <p>During two seconds without optical updates, add a reference that moves with the operator. Compare the paired trials to find when the extra measurement helps.</p>
+    <p><strong>49 / 64</strong> In the paired test the extra reference improves 49 draws. The 200 instants in a blackout share one evolving estimate, so counting them as independent trials would overstate the evidence.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/25-Block">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#relative">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=67">Report · p. 67</a></nav></details>
+    <details id="26-axis"><summary>Does a ray need axial roll?</summary>
+    <p>Rotate a centred beam around its own axis. Repeat with a displaced tip and then with a tilted emitter. The output you need determines which rotations matter.</p>
+    <p><strong>0.2972°</strong> With no transverse offset, this is the tilt limit for a 50 mm sweep in the simulated setup. A centred, perfectly aligned ray stays put as the tool spins.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/26-Axis">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#body">Related experiment</a></nav></details>
+    <details id="27-order"><summary>Can the right path be late?</summary>
+    <p>Reverse a recorded radio path and recompute all 1,664 errors. A spatially plausible path can reach the right points in the wrong order.</p>
+    <p>Playback</p><dl>
+    <dt>Forward · 16.35 mm</dt><dd>At matching times, 90% of the errors are at or below this distance. The corresponding distance to the nearest point anywhere on the path is 14.63 mm.</dd>
+    <dt>Reverse · 340.15 mm</dt><dd>Reverse the recording. The error at matching times jumps, but comparing against the nearest point on the path still gives 14.63 mm at the 90th percentile.</dd>
+    </dl>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/27-Order">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#order">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=70">Report · p. 70</a></nav></details>
+    <details id="28-phase"><summary>What survives a missing phase sample?</summary>
+    <p>Erase samples from a recorded radio signal. Follow the first phase measurement after the gap and compare the candidate cycles with the original history.</p>
+    <p><strong>80 returns</strong> The first check reconstructs the projected increment at 80 observed returns. Artificial gaps then expose cases where several different motions fit the same phase reading.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/28-Phase">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#winding">Related experiment</a></nav></details>
+    <details id="29-channel"><summary>Can one quiet interval transfer?</summary>
+    <p>Keep the recorded scores fixed and move a decision threshold to another radio link. Try both directions before concluding that a quiet interval transfers.</p>
+    <p><strong>120 slots</strong> The local threshold uses just the first 120 empty slots. With the tree model, the false positive rate falls from 28.96% to 1.76% in this transfer test.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/29-Channel">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#channel">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=73">Report · p. 73</a></nav></details>
+    <details id="30-transfer"><summary>Hold out the room and the person</summary>
+    <p>Separate repeated trials from tests in a new room or with a new person. Compare those splits before interpreting how well a motion threshold travels.</p>
+    <p><strong>32 cells</strong> Each site appears with several people, and each person appears at several sites. Resampling whole rows and columns preserves that relationship when comparing the models.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/30-Transfer">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#channel">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=73">Report · p. 73</a></nav></details>
+    <details id="31-cue"><summary>An exact loss signal and a late mistake</summary>
+    <p>Give a synthetic tracker an exact signal for the loss of optical coverage. Inspect the wrong outputs that arrive after the signal has already cleared.</p>
+    <p><strong>88 misses</strong> In this replay an exact loss signal blocks 224 good outputs. All 88 failures get through. The mistakes come too late for a rule that acts only while the signal is missing.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/31-Cue">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#reentry">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=72">Report · p. 72</a></nav></details>
+    <details id="32-presence"><summary>Can a clock classify the room?</summary>
+    <p>Use the recording schedule alone to predict presence. This control exposes how a recogniser can score well without learning much about motion.</p>
+    <p><strong>414 / 414</strong> The clock gets every scored second right in the second session. It has learnt the recording schedule. In an unscheduled room the same shortcut would tell us nothing about occupancy.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/32-Presence">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#schedule">Related experiment</a></nav></details>
+    <details id="33-prism"><summary>Scoring a passive point twice</summary>
+    <p>Four synchronised arrays follow a moving reflector. Score the same locations against the mean and the final position in each group of observations.</p>
+    <p><strong>33,011</strong> A group of packets spans time. Keep the same estimate but score it against the last reference point in each group and the mean distance increases compared with using the group centre.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/33-Prism">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#prism">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=75">Report · p. 75</a></nav></details>
+    <details id="34-empty"><summary>A coordinate without a target</summary>
+    <p>A receiver can still return a location when the room is empty. Compare a quiet interval with a slow moving reflector and look at the age of each reading.</p>
+    <p><strong>60 seconds</strong> In the comparison each model uses the same 500 end times. Changing which quiet minute supplies the reference changes the apparent position before the tracker has seen a target.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/34-Empty">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#quiet">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=75">Report · p. 75</a></nav></details>
+    <details id="35-landmarks"><summary>Turning a tool without moving the joints</summary>
+    <p>Keep all 17 body landmarks fixed and turn the instrument by two degrees. In this synthetic example the endpoint shifts about 6 mm and the wall hit moves about 175 mm.</p>
+    <p>Yaw</p><dl>
+    <dt>0.2° · 17.45 mm</dt><dd>Movement of the hit at five metres. The endpoint of the tool moves 0.63 mm. All 17 body landmarks stay in place.</dd>
+    <dt>0.5° · 43.63 mm</dt><dd>Movement of the hit at five metres. The endpoint moves 1.57 mm. A small angular change is already visible at the wall.</dd>
+    <dt>1.0° · 87.28 mm</dt><dd>Movement of the hit at five metres. The endpoint moves just 3.14 mm. The wrist stays fixed.</dd>
+    <dt>2.0° · 174.60 mm</dt><dd>Movement of the hit at five metres. The endpoint moves 6.28 mm. A score based only on joint positions misses this change entirely.</dd>
+    </dl>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/35-Landmarks">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#bearings">Related experiment</a></nav></details>
+    <details id="36-confirmed"><summary>Five good poses, then another miss</summary>
+    <p>A brush passes five consecutive checks during recovery. Follow the next ten-millisecond requests to see whether that streak was enough to resume drawing.</p>
+    <p>Required streak</p><dl>
+    <dt>1 · 56 misses</dt><dd>All 32 simulated draws pass. Across the 1,589 later poses, 56 miss the target. Median confirmation time is 90 ms.</dd>
+    <dt>3 · 43 misses</dt><dd>All 32 draws pass. There are 1,501 later poses to check. Median confirmation time is 110 ms.</dd>
+    <dt>5 · 43 misses</dt><dd>All 32 draws reach five good outputs in a row. There are still 43 bad poses among the 1,437 later ones. Median confirmation takes 130 ms.</dd>
+    <dt>10 · 34 misses</dt><dd>All 32 draws pass. There are 1,244 later poses to check. Median confirmation time is 180 ms.</dd>
+    <dt>20 · 6 misses</dt><dd>Only 31 draws pass. There are 711 later poses to check. Median confirmation time is 280 ms.</dd>
+    <dt>40 · 0 misses</dt><dd>Only 17 draws pass, at a median of 480 ms. There are just 161 later poses left to test.</dd>
+    <dt>60 · No release</dt><dd>None of the 32 draws reaches this streak. There is no confirmation time and no opportunity to observe a later miss.</dd>
+    </dl>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/36-Confirmed">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#veto">Related experiment</a></nav></details>
+    <details id="37-winding"><summary>One feasible phase can still be wrong</summary>
+    <p>After a gap, a tight speed bound leaves just one candidate for the missing cycle. Compare it with the unbroken phase record to see why a unique answer can still be wrong.</p>
+    <p><strong>1 cycle</strong> On the first board the selected change is +37.222 mm. The uninterrupted series gives −37.857 mm. Erasing twelve readings is enough to put the two paths a whole cycle apart.</p>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/37-Winding">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#winding">Related experiment</a></nav></details>
+    <h2 id="s2s">Speech-to-Speech Core</h2>
+    <nav><a href="https://romantrnt.github.io/s2s/">Documentation</a> <a href="https://romantrnt.github.io/s2s/#configure">Configure a pipeline</a></nav>
+    <details id="s2s-start"><summary>From a WAV file to a reply</summary>
+    <p>Trace a turn through recognition, optional text processing and synthesis. Use the same input to test one change at a time.</p>
+    <p><strong>WAV</strong> The file route can run on a laptop without a microphone. Keep one short recording and play it through two recognisers before comparing the replies.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#start">Read section</a></nav></details>
+    <details id="s2s-install"><summary>The first local speech turn</summary>
+    <p>Set up the Python environment and make a short reply with eSpeak. The first run checks the audio path before you add a recogniser.</p>
+    <p><strong>reply.wav</strong> The offline demo synthesises two words, transcribes that sound and reads the transcript back. The final file may contain a different pair of words.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#install">Read section</a></nav></details>
+    <details id="s2s-configure"><summary>Building a pipeline</summary>
+    <p>Choose the stages in the interactive editor. The generated TOML, command and package list change together. Save the settings to run them locally.</p>
+    <p><strong>local.toml</strong> The editor builds a local configuration. Save it alongside the checkout and run the matching command there. Changing a provider can change which packages you need.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#configure">Open configurator</a></nav></details>
+    <details id="s2s-neural"><summary>A neural round trip on the CPU</summary>
+    <p>Two Russian sentences pass through synthesis and recognition. Compare the transcript with the text that started the turn.</p>
+    <p><strong>CPU</strong> Piper reads the two sentences. Whisper tiny hears the resulting file, and Piper reads the transcript again. Check the text between those two voices to locate a changed word.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#neural">Read section</a></nav></details>
+    <details id="s2s-engines"><summary>Selecting a voice and a recogniser</summary>
+    <p>Find the files each adapter expects, which configuration points to them and how to identify the correct model companion file.</p>
+    <p><strong>ONNX</strong> A model and its companion configuration belong together. The example resolves local paths from the working directory. Running it from another folder can change which files it sees.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#engines">Read section</a></nav></details>
+    <details id="s2s-stress-guide"><summary>Russian pronunciation</summary>
+    <p>Choose a method for placing stress before synthesis. A word can have more than one reading, so the surrounding phrase matters.</p>
+    <p><strong>за́мок</strong> The word for a castle shares its spelling with the word for a lock, замо́к. An explicit accent takes precedence. Without one, two models can disagree and leave the word unmarked.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#stress-guide">Read section</a></nav></details>
+    <details id="s2s-workers"><summary>Keeping the second turn warm</summary>
+    <p>Follow two requests through the same synthesis worker. Check which resources are reused and what is paid for again when the model changes.</p>
+    <p><strong>6 calls</strong> One child handled a warmup and five more requests. The normal synthesis thread can already reuse a model. A separate process also lets the application retire an interrupted worker.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#workers">Read section</a></nav></details>
+    <details id="s2s-conversion"><summary>Voice conversion by chunk</summary>
+    <p>This experimental adapter groups PCM by text chunk. Inspect the cost of starting a process for each group before selecting a conversion profile.</p>
+    <p><strong>RVC v2</strong> By default, every group of audio from a text chunk starts a process. A resident converter can reuse its interpreter. The published protocol checks used synthetic inputs.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#conversion">Read section</a></nav></details>
+    <details id="s2s-live"><summary>From microphone to output device</summary>
+    <p>Select the input and the output independently. With irregular synthesis, change the amount of audio held in the queue before playback begins.</p>
+    <p><strong>Prefill</strong> The output can wait for a small reserve of sound before it starts. A larger reserve gives a slow producer time to catch up and makes the listener wait longer for the first sound.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#live">Read section</a></nav></details>
+    <details id="s2s-api"><summary>Building a turn in Python</summary>
+    <p>Start with the loopback example. Follow partial recognition as it arrives, then trace how the runtime emits audio for the next phrase.</p>
+    <p><strong>PCM</strong> The text iterator yields checked replies. The audio iterator delivers blocks through a bounded queue. If the consumer slows down, the producer eventually has to wait.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#api">Read section</a></nav></details>
+    <details id="s2s-policy"><summary>When is a reply ready to speak?</summary>
+    <p>Choose between checking a complete answer and releasing one chunk at a time. Look at what the listener can already have heard when a later check fails.</p>
+    <p><strong>Chunk</strong> A later rejection can stop the rest of a reply. It cannot take back an earlier phrase that has already reached the speaker. A full check waits for the entire answer.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#policy">Read section</a></nav></details>
+    <details id="s2s-timing"><summary>Time to the first audio block</summary>
+    <p>The cold run produced its first PCM samples after 406 ms. The median of five warm runs was 166 ms. These software timings exclude microphone capture, endpoint delay and hardware buffers.</p>
+    <p><strong>40 ms</strong> This block limit controls how much synthesised audio enters the queue at once. The recogniser and the text provider may already have spent much longer deciding what to say.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#timing">Read section</a></nav></details>
+    <details id="s2s-problems"><summary>Diagnosing a silent turn</summary>
+    <p>Check why a WAV output was refused, whether the right input device was selected and which optional provider is missing.</p>
+    <p><strong>-o</strong> An existing output file stops a new render. Check the destination first. The demo creates a fresh file for each run, so a new path can resolve a failure before any model changes.</p>
+    <nav><a href="https://romantrnt.github.io/s2s/#problems">Read section</a></nav></details>
+    <details id="s2s-choose-a-boundary"><summary>Choosing a speech boundary</summary>
+    <p>Compare transcription, text and synthesis entry points. Run just the stage you need before joining it to the rest of the system.</p>
+    <p><strong>ASR</strong> To test transcription alone, pass the recorded file to the recogniser. For pronunciation alone, inspect the normalised text before spending time synthesising it.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/voice.md#choose-a-boundary">Read guide</a></nav></details>
+    <details id="s2s-measurements"><summary>Stress marks and abstentions</summary>
+    <p>Read the results for 96 marked cases. Compare how often a provider commits to a reading with how often the reading is correct. The two rankings differ.</p>
+    <p>Pronunciation policy</p><dl>
+    <dt>Conservative · 45 / 96</dt><dd>Correct readings in this test. The policy leaves 51 words unmarked and makes no wrong guesses.</dd>
+    <dt>Balanced · 86 / 96</dt><dd>Correct readings in this test. Ten skipped, none wrong. The spread between policies comes partly from how often each is prepared to guess.</dd>
+    <dt>Coverage · 92 / 96</dt><dd>Correct readings in this test. Three skipped, one wrong. The extra readings come at the cost of one wrong guess.</dd>
+    </dl>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/voice.md#measurements">Read guide</a></nav></details>
+    <details id="s2s-phrase-boundaries-and-onset"><summary>Where two phrases meet</summary>
+    <p>A short overlap can soften the boundary between two pieces of speech. At the microphone, quiet frames also determine when to discard an unconfirmed onset.</p>
+    <p><strong>5 ms</strong> The example blends the end of one phrase with the next. At the other end of the pipeline, a 64 ms gap setting discards an unconfirmed start after more than two quiet 32 ms windows.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/voice.md#phrase-boundaries-and-onset">Read guide</a></nav></details>
+    <details id="s2s-profiles-and-extensions"><summary>Pronunciation profiles</summary>
+    <p>Inspect a configuration for expanding literal strings and using nearby words to resolve an ambiguous reading before it reaches the voice.</p>
+    <p><strong>TOML</strong> Literal expansions respect case. When two entries fit the same stretch of text, the longest match wins. Abbreviations expand before the optional number and date rules.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/voice.md#profiles-and-extensions">Read guide</a></nav></details>
+    <details id="s2s-lifetime-and-failure-behavior"><summary>Recovery after a worker stops</summary>
+    <p>Trace a model process from its first request through cancellation. Inspect what a replacement can reuse and what it needs to load again.</p>
+    <p><strong>1 job</strong> Each built-in child takes one request at a time. Cancelling an active job retires that child. A replacement can take the next request without replaying half a phrase the listener already heard.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/workers.md#lifetime-and-failure-behavior">Read guide</a></nav></details>
+    <details id="s2s-cpu-evidence"><summary>Cold and warm synthesis</summary>
+    <p>Follow one warmup and five repeated utterances in the same child process. The phrase cache was disabled so that each request still needed synthesis.</p>
+    <p><strong>63.32 ms</strong> Median time to the first in-memory samples across five CPU requests after a 709 ms warmup. The microphone, speakers and device queue are outside this measurement.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/workers.md#cpu-evidence">Read guide</a></nav></details>
+    <details id="s2s-callback-playback"><summary>Playback under an uneven load</summary>
+    <p>Five blocks reach a simulated output at irregular intervals. Change prefill and refill policies to see how startup delay trades against silence later in the turn.</p>
+    <p>Buffer target</p><dl>
+    <dt>10 ms · 60 ms</dt><dd>Silence inserted between blocks. The first callback starts immediately, but the next sound is not always ready in time.</dd>
+    <dt>80 ms · 40 ms</dt><dd>Silence inserted between blocks. Playback starts 40 ms after the first block arrives.</dd>
+    <dt>120 ms · 0 ms</dt><dd>No silence is needed between blocks. The first callback waits 140 ms. The same five blocks arrive on the same schedule in all three trials.</dd>
+    </dl>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/workers.md#callback-playback">Read guide</a></nav></details>
+    <details id="s2s-russian-counted-nouns"><summary>Russian numbers in context</summary>
+    <p>Inspect how a number and a neighbouring noun change form after a preposition. The guide includes an optional normalisation rule and an example profile.</p>
+    <p><strong>к двум столам</strong> The Russian preposition к changes the case of both the number and the noun. The optional rule handles a limited set of contexts and leaves ambiguous readings alone.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/workers.md#russian-counted-nouns">Read guide</a></nav></details>
+    <details id="s2s-tuning-the-next-phrase"><summary>How long should the next phrase be?</summary>
+    <p>Give the first spoken phrase its own word limit, then set a different limit for later phrases. A pause can release words before either limit is reached.</p>
+    <p><strong>0 words</strong> A zero cap disables that word limit. With a pause threshold, a complete sentence can leave early if the splitter has seen enough of the next word.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/acceptance.md#tuning-the-next-phrase">Read guide</a></nav></details>
+    <details id="s2s-reproducible-synthetic-results"><summary>A controlled pause in the input</summary>
+    <p>The text provider stalls for 200 ms mid-reply. Compare five turns per pause setting and inspect when the runtime begins speaking again.</p>
+    <p><strong>50.76 ms</strong> During a 200 ms artificial stall, the 50 ms idle rule brought the median wait for the first text block down from 200.88 ms. This test ends before synthesis.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/acceptance.md#reproducible-synthetic-results">Read guide</a></nav></details>
+    <details id="s2s-capture-language-and-diagnostics"><summary>Interrupting a reply</summary>
+    <p>Compare the threshold for detecting a new voice with the one for sustaining it. The capture diagnostics help distinguish a false start from a real interruption.</p>
+    <p><strong>0.55</strong> This is the default onset threshold for an interruption. The lower sustain threshold is 0.32. The normal capture thresholds still apply when they are stricter.</p>
+    <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/acceptance.md#capture-language-and-diagnostics">Read guide</a></nav></details>
+    <h2 id="metuxa">Metuxa</h2>
+    <nav><a href="https://github.com/romantrnt/metuxa">Repository</a></nav>
+    <details id="metuxa-connect-in-053"><summary>The first connection</summary>
+    <p>Pair a Quest with the Linux host and choose a transport. The guide shows what to expect on each side of the connection.</p>
+    <p><strong>USB</strong> A headset can charge and still be invisible to the desktop app. The wired route needs a network interface at each end. Start discovery on the headset before connecting from the PC.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#connect-in-053">Read section</a></nav></details>
+    <details id="metuxa-install-053"><summary>Installing both clients</summary>
+    <p>Match the Linux and Quest releases. The installation guide covers the desktop package and the headset launcher.</p>
+    <p><strong>0.5.3</strong> The two packages target different processors. The Linux AppImage runs on x86-64. The headset uses an ARM64 Android package from the corresponding release.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#install-053">Read section</a></nav></details>
+    <details id="metuxa-features"><summary>How a desktop becomes a panel</summary>
+    <p>Compare a physical screen with a virtual one, then check how many panels the current setup can share at once.</p>
+    <p><strong>3 panels</strong> The Linux desktop can share a physical screen and supported virtual displays. Some capture portals can also share a single window for viewing.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#features">Read section</a></nav></details>
+    <details id="metuxa-settings-and-updates"><summary>Versions and updates</summary>
+    <p>Find settings on both devices and check the version that each end is running before changing the connection.</p>
+    <p><strong>Controls</strong> The top and bottom bars on the headset can stay visible, appear on hover or hide after a delay. Use Controls to keep them in reach while working with hands.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#settings-and-updates">Read section</a></nav></details>
+    <details id="metuxa-input-without-surprises"><summary>Where did the click go?</summary>
+    <p>A cursor can move without sending a button press. Compare the keyboard, pointer and viewing presets before handing control to another device.</p>
+    <p><strong>Click</strong> Disable movement while keeping clicks enabled. A click now lands at the existing PC cursor position, wherever the headset pointer happens to be. The policy applies across panels.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#input-without-surprises">Read section</a></nav></details>
+    <details id="metuxa-build-from-source"><summary>Building the desktop client</summary>
+    <p>Follow the native build from dependencies through Meson and Ninja. The desktop and the headset have separate build paths.</p>
+    <p><strong>C++20</strong> The desktop build uses Meson and Ninja with a GTK interface. PipeWire supplies captured frames. The Android launcher lives in a separate build.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#build-from-source">Read section</a></nav></details>
+    <details id="metuxa-security-and-compatibility"><summary>Network and display compatibility</summary>
+    <p>Check the host requirements and the network assumptions for a session. The guide separates control traffic from the stream of video frames.</p>
+    <p><strong>Wayland</strong> On Linux, capture depends on PipeWire and a compatible desktop portal. A working network connection alone cannot make a missing screen source appear.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#security-and-compatibility">Read section</a></nav></details>
+    <details id="metuxa-project-map"><summary>Inside the two clients</summary>
+    <p>Locate the desktop control panel and the headset launcher. Follow a panel from the project directory to its input policy.</p>
+    <p><strong>GTK</strong> The desktop panel supervises the local process. The streamer handles capture and encoding, while the Android client owns the display panels and input rules.</p>
+    <nav><a href="https://github.com/romantrnt/metuxa#project-map">Read section</a></nav></details>
+    <h2 id="zipsearch">ZipSearch</h2>
+    <nav><a href="https://github.com/romantrnt/zipsearch">Repository</a></nav>
+    <details id="zipsearch-install"><summary>Running from a clean environment</summary>
+    <p>Set up the command line program and check which Python versions it supports before opening an archive.</p>
+    <p><strong>3.10+</strong> ZipSearch uses the Python standard library. The project is distributed from its repository. The identically named package on PyPI serves an unrelated purpose.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#install">Read section</a></nav></details>
+    <details id="zipsearch-quick-start"><summary>The first search</summary>
+    <p>Start in one archive or a directory of archives. Compare the terminal browser with a single command for a literal search.</p>
+    <p><strong>./archives</strong> Give the terminal browser a directory and it will look for ZIP files under it. Give it one archive instead to narrow the session to a single collection.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#quick-start">Read section</a></nav></details>
+    <details id="zipsearch-tui"><summary>Results and detail panes</summary>
+    <p>Enter a query, move through the results and inspect the source of a hit. Export the current results directly from the keyboard.</p>
+    <p><strong>Space</strong> Collapse a member in the results tree and the records stay loaded. This changes how much of the tree is visible while keeping the result set intact.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#tui">Read section</a></nav></details>
+    <details id="zipsearch-data-and-archive-support"><summary>Reading nested files</summary>
+    <p>Different members need different readers. Check the rules for plain text, spreadsheets, databases and archives inside another archive.</p>
+    <p><strong>ZIP</strong> A hit can come from an archive inside another archive. Its path preserves the nesting, so two files with the same name can be traced back to different containers.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#data-and-archive-support">Read section</a></nav></details>
+    <details id="zipsearch-search-semantics"><summary>What counts as a match?</summary>
+    <p>Compare the same search term under literal, regular expression and smart matching. Inspect the ordering of results before interpreting a score.</p>
+    <p><strong>Literal</strong> In a literal query the words have to occur together in the order you typed them. Smart matching can account for punctuation and a change of order.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#search-semantics">Read section</a></nav></details>
+    <details id="zipsearch-cli-options-and-limits"><summary>Controlling a scan</summary>
+    <p>Specify which members to visit, then bound the work done on each archive. The command reference groups switches by the part of the scan they affect.</p>
+    <p><strong>1,000</strong> The default result cap applies to the whole search. Reaching it in an early archive can leave later members out of the results.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#cli-options-and-limits">Read section</a></nav></details>
+    <details id="zipsearch-output-export-and-failure-handling"><summary>Keeping the evidence</summary>
+    <p>Compare a terminal result with its exported record. Follow the member path back to the row or line where the search term was found.</p>
+    <p><strong>JSONL</strong> Each matching record gets its own line. The final line contains the summary. A reader counting hits has to distinguish those two kinds of record.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#output-export-and-failure-handling">Read section</a></nav></details>
+    <details id="zipsearch-architecture-and-indexing"><summary>From an index candidate to a hit</summary>
+    <p>An index can narrow the candidates. Follow the verification step as the matcher reopens an original member and checks that the evidence is still there.</p>
+    <p><strong>Index</strong> An indexed candidate still has to be checked against its source. The final record carries the archive path, its member and the location of the matching text.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#architecture-and-indexing">Read section</a></nav></details>
+    <details id="zipsearch-storage-behavior"><summary>When a stream needs a file</summary>
+    <p>Ordinary text can be read one piece at a time. A database reader needs random access, which changes where that archive member is read.</p>
+    <p><strong>SQLite</strong> The database member gets a temporary file of its own for read-only access. Other text in the archive can still be searched directly as a stream.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#storage-behavior">Read section</a></nav></details>
+    <details id="zipsearch-direct-scan-path"><summary>A scan without an index</summary>
+    <p>Trace discovery, archive workers and member decoding through to the final result. Identify the point where a match gains its location.</p>
+    <p><strong>Scan</strong> Discovery orders the archives before a bounded set of workers opens them. Each decoder supplies a location, such as a row or a text line, for the matching record.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#direct-scan-path">Read section</a></nav></details>
+    <details id="zipsearch-benchmarks"><summary>Interpreting the benchmark</summary>
+    <p>Vary the number of archives, the compression ratio or the storage medium. Each changes the cost of a search even if the query stays the same.</p>
+    <p><strong>I/O</strong> A few large archives and many tiny ones can contain the same amount of text. The cost of discovering and opening them is quite different.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#benchmarks">Read section</a></nav></details>
+    <details id="zipsearch-limitations"><summary>Where a scan can stop</summary>
+    <p>Check which member formats and limits apply before treating an empty result as evidence that a term is absent.</p>
+    <p><strong>XLSX</strong> The spreadsheet reader works with stored cell values. Formatting and formula evaluation belong to the spreadsheet application. A blank hit list says nothing about a style or colour.</p>
+    <nav><a href="https://github.com/romantrnt/zipsearch#limitations">Read section</a></nav></details>
+    </main></noscript>
+  </body>
+</html>

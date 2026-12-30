@@ -1,3 +1,76 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#343434"/><meta name="description" content="Roman / romantrnt. A folder, a few stories, and some objects that move."/><link rel="icon" href="/romantrnt/assets/mascot.png"/><title>Roman — Objects out of place</title><script>try{const t=localStorage.getItem('roman-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch{}</script>  <script type="module" crossorigin src="/romantrnt/assets/main-CpRGI_l-.js"></script>
-  <link rel="stylesheet" crossorigin href="/romantrnt/assets/main-CenV7QGt.css">
-</head><body><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Posts — Roman</title>
+    <meta name="description" content="Field notes on motion tracking, Linux displays, archive search, speech, sampling, the geometry of the conveyor and browser timing.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/">
+    <meta property="og:title" content="Posts — Roman">
+    <meta property="og:description" content="Field notes on motion tracking, Linux displays, archive search, speech, sampling, the geometry of the conveyor and browser timing.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      @view-transition {navigation:auto}
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-lTNX8lar.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    </nav>
+    <h1>Posts — Roman</h1><p>Field notes on motion tracking, Linux displays, archive search, speech, sampling, the geometry of the conveyor and browser timing.</p>
+    <p><a href="/romantrnt/posts/behind-the-screen/">When the camera loses a tool</a></p>
+    <p><a href="/romantrnt/posts/windows-in-a-headset/">A Linux desktop in a headset</a></p>
+    <p><a href="/romantrnt/posts/inside-a-zip/">Where did this match come from?</a></p>
+    <p><a href="/romantrnt/posts/before-it-speaks/">Before the first word plays</a></p>
+    <p><a href="/romantrnt/posts/the-reversing-wheel/">Is the wheel turning backwards?</a></p>
+    <p><a href="/romantrnt/posts/the-conveyor-bend/">How the conveyor turns</a></p>
+    <p><a href="/romantrnt/posts/the-pause-in-the-scroll/">What 16.7 ms hides</a></p>
+    </main></noscript>
+  </body>
+</html>

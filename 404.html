@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <title>Lost object — Roman</title>
+    <script>
+      const base = '/romantrnt/'
+      const path = location.pathname
+      if (path.startsWith(base) && /^(?:playground\/)?(?:balance|dispatch)(?:-title)?(?:\/index\.html|\/)?$/.test(path.slice(base.length))) {
+        location.replace(base + 'playground/' + location.search + '#workshop')
+      }
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+    </script>
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <style>
+      body {font:500 1.15rem/1.45 system-ui,sans-serif;background:#f4f6f8;color:#161c23;margin:0}
+      main {margin:14vh auto;padding:0 6vw;max-width:36em}
+      h1 {font-size:clamp(2rem,7vw,5rem);letter-spacing:-.06em;line-height:1;margin:.3em 0}
+      a {color:inherit;text-underline-offset:.2em}
+      img {transform:rotate(-12deg)}
+      [data-theme=dark] body {background:#171b20;color:#f5f8fc}
+    </style>
+  </head>
+  <body>
+    <main>
+      <img width="80" height="80" src="/romantrnt/assets/mascot.png" alt="">
+      <h1>Lost object.</h1>
+      <p>The clerk couldn’t find this page.</p>
+      <a href="/romantrnt/">Back to Roman’s conveyor</a>
+    </main>
+  </body>
+</html>

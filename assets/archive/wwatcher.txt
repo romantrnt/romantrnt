@@ -1,7 +1,0 @@
-No wwatcher account is needed. Anyone with the room invitation can join; the host can restrict shared playback controls.
-
-For voice, enable the microphone and grant browser or app permission. Your own volume and participant mute do not change another person’s mix.
-
-If the browser blocks remote autoplay, tap the local play prompt. You will catch up to the room instead of restarting the video for everyone.
-
-Source: https://github.com/romantrnt/wwatcher

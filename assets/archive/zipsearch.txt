@@ -1,0 +1,20 @@
+ZipSearch
+From archive to record
+
+With ZipSearch installed, open a directory of ZIPs
+in the terminal and look for a part number.
+
+    zipsearch tui ./archives
+
+    /        Edit the query
+    Enter    Search or inspect a result
+    Space    Expand a file or archive
+    m        Change the matching mode
+    e        Export the results
+    q        Quit
+
+For a literal search with JSON Lines output, use
+
+    zipsearch search ./archives 'AC-42' --jsonl
+
+https://github.com/romantrnt/zipsearch#tui
