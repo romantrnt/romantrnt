@@ -8,7 +8,7 @@ Engineering, software development, applied research.
 
 ## Public projects
 
-<h3><a href="https://github.com/romantrnt/object-tracking"><img src="docs/readme/tracking.svg" width="36" height="36" alt=""> Object Tracking</a></h3>
+<h3><a href="https://github.com/romantrnt/object-tracking"><img src="docs/readme/tracking.png" width="36" height="36" alt=""> Object Tracking</a></h3>
 
 <p><a href="https://github.com/romantrnt/object-tracking"><img src="https://img.shields.io/badge/Rust%20%C2%B7%20WebAssembly-58636f?style=flat-square" alt="Rust · WebAssembly"></a></p>
 
