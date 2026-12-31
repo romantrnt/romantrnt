@@ -45,3 +45,11 @@
 <p><a href="https://github.com/romantrnt/s2s/blob/main/README.ru.md#your-first-speech-turn">Запустить первый проход</a> · <a href="https://romantrnt.github.io/s2s/#configure">Собрать конфигурацию</a></p>
 
 <p><a href="https://romantrnt.github.io/s2s/">Документация</a></p>
+
+<h3><a href="https://github.com/romantrnt/wtfu"><img src="docs/readme/wtfu.png" width="64" alt=""> WTFU</a></h3>
+
+<p><a href="https://github.com/romantrnt/wtfu"><img src="https://img.shields.io/badge/Rust%20%C2%B7%20Linux%20TUI-58636f?style=flat-square" alt="Rust · Linux TUI"></a></p>
+
+Поставьте четыре будильника в одном терминале Linux. Запустите `wtfu demo grid`, чтобы без звука посмотреть, как в последний час цифры краснеют. Голоса и эффекты работают офлайн.
+
+<p><a href="https://github.com/romantrnt/wtfu/blob/main/README.ru.md#try-it">Посмотреть демо без звука</a> · <a href="https://github.com/romantrnt/wtfu/releases/latest">Скачать для Linux</a></p>

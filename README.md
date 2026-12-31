@@ -45,3 +45,11 @@ Build a speech turn from replaceable parts. The first example says “two three�
 <p><a href="https://github.com/romantrnt/s2s#your-first-speech-turn">Run the first turn</a> · <a href="https://romantrnt.github.io/s2s/#configure">Configure a pipeline</a></p>
 
 <p><a href="https://romantrnt.github.io/s2s/">Documentation</a></p>
+
+<h3><a href="https://github.com/romantrnt/wtfu"><img src="docs/readme/wtfu.png" width="64" alt=""> WTFU</a></h3>
+
+<p><a href="https://github.com/romantrnt/wtfu"><img src="https://img.shields.io/badge/Rust%20%C2%B7%20Linux%20TUI-58636f?style=flat-square" alt="Rust · Linux TUI"></a></p>
+
+Set four alarms in one Linux terminal. Run `wtfu demo grid` to watch the last hour turn red without making a sound. The voices and effects work offline.
+
+<p><a href="https://github.com/romantrnt/wtfu#try-it">Try the silent demo</a> · <a href="https://github.com/romantrnt/wtfu/releases/latest">Download for Linux</a></p>

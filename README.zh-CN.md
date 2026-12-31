@@ -45,3 +45,11 @@
 <p><a href="https://github.com/romantrnt/s2s/blob/main/README.zh-CN.md#your-first-speech-turn">运行第一次语音处理</a> · <a href="https://romantrnt.github.io/s2s/#configure">配置流水线</a></p>
 
 <p><a href="https://romantrnt.github.io/s2s/">文档</a></p>
+
+<h3><a href="https://github.com/romantrnt/wtfu"><img src="docs/readme/wtfu.png" width="64" alt=""> WTFU</a></h3>
+
+<p><a href="https://github.com/romantrnt/wtfu"><img src="https://img.shields.io/badge/Rust%20%C2%B7%20Linux%20TUI-58636f?style=flat-square" alt="Rust · Linux TUI"></a></p>
+
+在一个 Linux 终端里设置四个闹钟。运行 `wtfu demo grid` 静音预览，看看最后一小时数字如何变红。语音和音效均可离线使用。
+
+<p><a href="https://github.com/romantrnt/wtfu/blob/main/README.zh-CN.md#try-it">试用静音演示</a> · <a href="https://github.com/romantrnt/wtfu/releases/latest">下载 Linux 版</a></p>
