@@ -31,7 +31,8 @@
       html[data-theme=dark] {background:#171b20;color:#f4f6f8}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
-      @view-transition {navigation:auto}
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
       ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
         animation:none;mix-blend-mode:normal
       }
@@ -40,6 +41,7 @@
       }
       @keyframes wait-for-room {from {opacity:0}}
       @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
         html:has(> body > #root > *)::view-transition-new(root) {
           animation:open-room .11s ease-out
         }
@@ -50,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-BwDiYX5N.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
   </head>
   <body>
     <div id="root"></div>
@@ -62,10 +64,10 @@
     <a href="/romantrnt/posts/">Posts</a>
     <a href="/romantrnt/bookshelf/">Bookshelf</a>
     <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
     </nav>
     <h1>Playground — Roman</h1><p>Set, ink and print the letters from the conveyor in Letter Workshop.</p>
-    <p>Enable JavaScript to use Letter Workshop.</p>
-    <p><a href="/romantrnt/tools/stitch-chart/">Make a cross-stitch chart</a></p>
+    <p>Enable JavaScript to use <a href="/romantrnt/playground/#workshop">Letter Workshop</a>.</p>
     <h2><a href="https://github.com/romantrnt/object-tracking">Object Tracking</a></h2><p>An interactive 6DoF tracking study: IMU, optical and UWB sensor fusion under occlusion, with Rust/WebAssembly simulations and research in three languages.</p>
     <nav>
     <a href="https://romantrnt.github.io/object-tracking/">Interactive lab</a>

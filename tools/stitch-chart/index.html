@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4f6f8">
-    <title>Cross-stitch — Roman</title>
-    <meta name="description" content="Turn your letterpress print into a counted cross-stitch pattern. Inspect each thread, choose a fabric count and save a chart.">
-    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/tools/stitch-chart/">
-    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/tools/stitch-chart/">
-    <meta property="og:title" content="Cross-stitch — Roman">
-    <meta property="og:description" content="Turn your letterpress print into a counted cross-stitch pattern. Inspect each thread, choose a fabric count and save a chart.">
+    <title>Playground — Roman</title>
+    <meta name="description" content="Set, ink and print the letters from the conveyor in Letter Workshop.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/playground/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/playground/">
+    <meta property="og:title" content="Playground — Roman">
+    <meta property="og:description" content="Set, ink and print the letters from the conveyor in Letter Workshop.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
     <link rel="icon" href="/romantrnt/assets/mascot.png">
     <link rel="stylesheet" href="/romantrnt/assets/point.css">
-    <link rel="preload" href="/romantrnt/assets/fonts/font-6.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
     <script>
       let dark = matchMedia('(prefers-color-scheme: dark)').matches
@@ -31,7 +31,8 @@
       html[data-theme=dark] {background:#171b20;color:#f4f6f8}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
-      @view-transition {navigation:auto}
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
       ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
         animation:none;mix-blend-mode:normal
       }
@@ -40,6 +41,7 @@
       }
       @keyframes wait-for-room {from {opacity:0}}
       @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
         html:has(> body > #root > *)::view-transition-new(root) {
           animation:open-room .11s ease-out
         }
@@ -50,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-BwDiYX5N.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
   </head>
   <body>
     <div id="root"></div>
@@ -62,11 +64,30 @@
     <a href="/romantrnt/posts/">Posts</a>
     <a href="/romantrnt/bookshelf/">Bookshelf</a>
     <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>Cross-stitch — Roman</h1><p>Turn your letterpress print into a counted cross-stitch pattern. Inspect each thread, choose a fabric count and save a chart.</p>
-    <p>Each marked square holds one cross. Divide the number of squares by the fabric count to get the stitched length in inches. A row of 70 crosses on 14-count fabric is 5 inches wide. Allow extra cloth on each side.</p>
-    <p>Enable JavaScript to see the pattern and save a printable chart.</p>
-    <p><a href="/romantrnt/playground/#workshop">Letter Workshop</a></p>
+    <h1>Playground — Roman</h1><p>Set, ink and print the letters from the conveyor in Letter Workshop.</p>
+    <p>Enable JavaScript to use <a href="/romantrnt/playground/#workshop">Letter Workshop</a>.</p>
+    <h2><a href="https://github.com/romantrnt/object-tracking">Object Tracking</a></h2><p>An interactive 6DoF tracking study: IMU, optical and UWB sensor fusion under occlusion, with Rust/WebAssembly simulations and research in three languages.</p>
+    <nav>
+    <a href="https://romantrnt.github.io/object-tracking/">Interactive lab</a>
+    <a href="/romantrnt/posts/behind-the-screen/">Read post</a>
+    </nav>
+    <h2><a href="https://github.com/romantrnt/metuxa">Metuxa</a></h2><p>Share a Linux desktop into resizable Quest windows. Native GTK and Horizon clients, with local-network, USB and private-VPN connection options.</p>
+    <nav>
+    <a href="https://github.com/romantrnt/metuxa/releases/latest">AppImage + APK</a>
+    <a href="/romantrnt/posts/windows-in-a-headset/">Read post</a>
+    </nav>
+    <h2><a href="https://github.com/romantrnt/zipsearch">ZipSearch</a></h2><p>Search text, spreadsheets and SQLite inside ZIP archives without bulk extraction. A terminal UI for browsing results and a CLI for exports.</p>
+    <nav>
+    <a href="https://github.com/romantrnt/zipsearch#install">Install</a>
+    <a href="/romantrnt/posts/inside-a-zip/">Read post</a>
+    </nav>
+    <h2><a href="https://github.com/romantrnt/s2s">S2S</a></h2><p>Configurable speech-to-speech pipelines in Python: ASR, optional chat and validation, TTS and voice-conversion adapters. Whisper and Piper tested on CPU.</p>
+    <nav>
+    <a href="https://romantrnt.github.io/s2s/">Documentation</a>
+    <a href="/romantrnt/posts/before-it-speaks/">Read post</a>
+    </nav>
     </main></noscript>
   </body>
 </html>

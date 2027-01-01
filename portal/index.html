@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f8">
+    <title>Portal — Roman</title>
+    <meta name="description" content="Search the site by subject, from a project file to a research notebook, experiment or forum post.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/portal/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/portal/">
+    <meta property="og:title" content="Portal — Roman">
+    <meta property="og:description" content="Search the site by subject, from a project file to a research notebook, experiment or forum post.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+    </script>
+    <style>
+      html {background:#f4f6f8;color:#202523}
+      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
+    </nav>
+    <h1>Portal — Roman</h1><p>Search the site by subject, from a project file to a research notebook, experiment or forum post.</p>
+    <h2>Posts</h2>
+    <p><a href="/romantrnt/posts/behind-the-screen/">When the camera loses a tool</a></p>
+    <p><a href="/romantrnt/posts/windows-in-a-headset/">A Linux desktop in a headset</a></p>
+    <p><a href="/romantrnt/posts/inside-a-zip/">Where did this match come from?</a></p>
+    <p><a href="/romantrnt/posts/before-it-speaks/">Before the first word plays</a></p>
+    <h2>Object Tracking</h2><ul>
+    <li><a href="/romantrnt/bookshelf/?book=report-en">Position, orientation and the intersection of a pointing ray with a surface</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=report-ru">Object Tracking, Russian edition</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=report-zh">Object Tracking, Chinese edition</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=01-blackout">The first 100 milliseconds</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=02-geometry">Where is the missing coordinate?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=03-square-root">A correction without a covariance inverse</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=04-late-packets">Rewind to capture time</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=05-bias">When a large fault is easier</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=06-mechanics">A stationary tip and a moving ray</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=07-centroids">Pixels, labels and a rigid body</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=08-calibration">A deceptively small residual</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=09-transfer">From the moving carriage to a decision</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=10-mcap">Replay without the trajectory</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=11-field-check">What counts as a failed run?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=12-surface">A plane, a panel and a foreground obstruction</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=13-grip">When the hand covers the optical array</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=14-sweeps">A receiver crosses a moving plane</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=15-display">The frame that actually reaches the wall</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=16-diversity">When two streams add information</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=17-ambiguity">One history, two wall hits</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=18-returns">Ten positions of a stationary object</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=19-dependence">How much evidence is in a pose stream?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=20-radio">What a radio quality score leaves out</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=21-reentry">Where the room returns</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=22-selection">The prior chooses the outlier</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=23-flight">How a range difference changes sign</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=24-depth">When the camera is satisfied</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=25-block">One more reference</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=26-axis">Does a ray need axial roll?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=27-order">Can the right path be late?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=28-phase">What survives a missing phase sample?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=29-channel">Can one quiet interval transfer?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=30-transfer">Hold out the room and the person</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=31-cue">An exact loss signal and a late mistake</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=32-presence">Can a clock classify the room?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=33-prism">Scoring a passive point twice</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=34-empty">A coordinate without a target</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=35-landmarks">Turning a tool without moving the joints</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=36-confirmed">Five good poses, then another miss</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=37-winding">One feasible phase can still be wrong</a></li>
+    </ul>
+    <h2>Speech-to-Speech Core</h2><ul>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-start">From a WAV file to a reply</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-install">The first local speech turn</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-configure">Building a pipeline</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-neural">A neural round trip on the CPU</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-engines">Selecting a voice and a recogniser</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-stress-guide">Russian pronunciation</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-workers">Keeping the second turn warm</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-conversion">Voice conversion by chunk</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-live">From microphone to output device</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-api">Building a turn in Python</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-policy">When is a reply ready to speak?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-timing">Time to the first audio block</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-problems">Diagnosing a silent turn</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-choose-a-boundary">Choosing a speech boundary</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-measurements">Stress marks and abstentions</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-phrase-boundaries-and-onset">Where two phrases meet</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-profiles-and-extensions">Pronunciation profiles</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-lifetime-and-failure-behavior">Recovery after a worker stops</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-cpu-evidence">Cold and warm synthesis</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-callback-playback">Playback under an uneven load</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-russian-counted-nouns">Russian numbers in context</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-tuning-the-next-phrase">How long should the next phrase be?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-reproducible-synthetic-results">A controlled pause in the input</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=s2s-capture-language-and-diagnostics">Interrupting a reply</a></li>
+    </ul>
+    <h2>Metuxa</h2><ul>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-connect-in-053">The first connection</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-install-053">Installing both clients</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-features">How a desktop becomes a panel</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-settings-and-updates">Versions and updates</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-input-without-surprises">Where did the click go?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-build-from-source">Building the desktop client</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-security-and-compatibility">Network and display compatibility</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=metuxa-project-map">Inside the two clients</a></li>
+    </ul>
+    <h2>ZipSearch</h2><ul>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-install">Running from a clean environment</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-quick-start">The first search</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-tui">Results and detail panes</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-data-and-archive-support">Reading nested files</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-search-semantics">What counts as a match?</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-cli-options-and-limits">Controlling a scan</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-output-export-and-failure-handling">Keeping the evidence</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-architecture-and-indexing">From an index candidate to a hit</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-storage-behavior">When a stream needs a file</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-direct-scan-path">A scan without an index</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-benchmarks">Interpreting the benchmark</a></li>
+    <li><a href="/romantrnt/bookshelf/?book=zipsearch-limitations">Where a scan can stop</a></li>
+    </ul>
+    </main></noscript>
+  </body>
+</html>

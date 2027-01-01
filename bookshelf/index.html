@@ -31,7 +31,8 @@
       html[data-theme=dark] {background:#171b20;color:#f4f6f8}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
-      @view-transition {navigation:auto}
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
       ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
         animation:none;mix-blend-mode:normal
       }
@@ -40,6 +41,7 @@
       }
       @keyframes wait-for-room {from {opacity:0}}
       @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
         html:has(> body > #root > *)::view-transition-new(root) {
           animation:open-room .11s ease-out
         }
@@ -50,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-BwDiYX5N.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
   </head>
   <body>
     <div id="root"></div>
@@ -62,34 +64,35 @@
     <a href="/romantrnt/posts/">Posts</a>
     <a href="/romantrnt/bookshelf/">Bookshelf</a>
     <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
     </nav>
     <h1>Bookshelf — Roman</h1><p>Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.</p>
     <h2 id="object-tracking">Object Tracking</h2>
     <nav><a href="https://romantrnt.github.io/object-tracking/?lang=en">Live lab</a> <a href="https://romantrnt.github.io/object-tracking/research/?lang=en#map">Research map</a> <a href="https://romantrnt.github.io/object-tracking/research/?lang=en#books">Notebook index</a></nav>
     <details id="report-en"><summary>Position, orientation and the intersection of a pointing ray with a surface</summary>
     <p>Follow a pointing ray from the sensor to the wall. In the two-instrument simulation, OT-42 returns after a gap. At 3.99 s the receiver gets no coordinates. At 4.00 s a new stroke begins.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf">Read PDF · 92 pages</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en">Open the lab</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#visits">Crossing and recovery</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=77">Report · pp. 77–81</a> <a href="https://github.com/romantrnt/object-tracking/blob/main/docs/replay.csv">replay.csv</a></nav></details>
-    <details id="report-ru"><summary>Положение объекта, ориентация и координаты точки пересечения луча с поверхностью</summary>
+    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf">Read PDF (92 pages)</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en">Open the lab</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#visits">Crossing and recovery</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=77">Report pp. 77–81</a> <a href="https://github.com/romantrnt/object-tracking/blob/main/docs/replay.csv">replay.csv</a></nav></details>
+    <details id="report-ru"><summary>Object Tracking, Russian edition</summary>
     <p>Follow an instrument from acceleration at the sensor to the mark it leaves on a wall. The report brings together the measurement model, synthetic trials and a protocol for checking the design in a physical room.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-RU.pdf">Read PDF · 92 pages</a> <a href="https://romantrnt.github.io/object-tracking/?lang=ru">Open the lab</a></nav></details>
-    <details id="report-zh"><summary>物体的位置、姿态以及指向射线与表面的交点</summary>
+    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-RU.pdf">Read PDF (92 pages)</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en">Open the lab</a></nav></details>
+    <details id="report-zh"><summary>Object Tracking, Chinese edition</summary>
     <p>Follow an instrument from acceleration at the sensor to the mark it leaves on a wall. The report brings together the measurement model, synthetic trials and a protocol for checking the design in a physical room.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-ZH.pdf">Read PDF · 92 pages</a> <a href="https://romantrnt.github.io/object-tracking/?lang=zh">Open the lab</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-ZH.pdf">Read PDF (92 pages)</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en">Open the lab</a></nav></details>
     <details id="01-blackout"><summary>The first 100 milliseconds</summary>
     <p>A tool reappears after an optical blackout. Watch the first six fixes. The tip can already be within 20 mm while the spot on the wall is still far from its target.</p>
     <p>Time after optical return</p><dl>
     <dt>+20 ms · 13.18 mm</dt><dd>At the third update the simulated tip is inside its 20 mm limit. A release rule based on this one sample would let the stroke resume.</dd>
     <dt>+48 ms · 27.80 mm</dt><dd>Only 28 ms after that apparent recovery the tip is well outside its limit. This is the peak of the next 100 ms.</dd>
     </dl>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/01-Blackout">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#restart">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=39">Report · p. 39</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/01-Blackout">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#restart">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=39">Report p. 39</a></nav></details>
     <details id="02-geometry"><summary>Where is the missing coordinate?</summary>
     <p>Four sight lines locate the tip. Move the survey frame by 30 mm and solve again. All four bearings still agree, but their shared origin moved.</p>
     <p><strong>30 mm</strong> Shift all four camera origins together. The reconstructed point moves the same distance. The bearings cannot reveal a survey error shared by every camera.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/02-Geometry">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#rays">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=40">Report · p. 40</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/02-Geometry">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#rays">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=40">Report p. 40</a></nav></details>
     <details id="03-square-root"><summary>A correction without a covariance inverse</summary>
     <p>An antenna sits away from the centre of rotation. Check how a small turn changes the range reading, then compare two ways to update the uncertainty of the pose.</p>
     <p><strong>42.31</strong> In the mismatch run the mean normalised estimation error squared is well above the reference band of 13.16 to 16.96. A filter can be precise about the wrong answer.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/03-Square-root">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#eskf">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=31">Report · p. 31</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/03-Square-root">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#eskf">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=31">Report p. 31</a></nav></details>
     <details id="04-late-packets"><summary>Rewind to capture time</summary>
     <p>Replay the same sensor packets twice. One estimate uses the time each packet arrived. The other rewinds to the instant the sensor took its reading. Follow both estimates to the wall.</p>
     <p>Publication time</p><dl>
@@ -101,7 +104,7 @@
     <dt>1.55 s · 2.737 mm</dt><dd>Published tip error. The packet from 1.50 s arrives. Five steps are replayed. The five positions already sent to the display stay where they were.</dd>
     <dt>1.56 s · 2.840 mm</dt><dd>Published tip error at the next tick. The corrected history now contributes to a new estimate. No new packet arrived in this slot.</dd>
     </dl>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/04-Late-packets">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#replay">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=53">Report · p. 53</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/04-Late-packets">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#replay">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=53">Report p. 53</a></nav></details>
     <details id="05-bias"><summary>When a large fault is easier</summary>
     <p>A large range error can be easier to catch than a small one. Compare the same 64 draws as the fault shrinks and see which readings pass the rejection gate.</p>
     <p>Injected offset</p><dl>
@@ -109,7 +112,7 @@
     <dt>180 mm · 60 / 64</dt><dd>Trials with a lower peak after rejection. This offset still produces the largest median peak among the gated runs, at 117.47 mm.</dd>
     <dt>450 mm · 64 / 64</dt><dd>Every paired trial improves. At this scale the fault is conspicuous enough for the gate to catch it.</dd>
     </dl>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/05-Bias">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#nlos">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=44">Report · p. 44</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/05-Bias">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#nlos">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=44">Report p. 44</a></nav></details>
     <details id="06-mechanics"><summary>A stationary tip and a moving ray</summary>
     <p>The tip rests on a pivot while the body turns. Compare acceleration at the sensor with the motion of the tip. One hinge leaves part of the offset unknown.</p>
     <p><strong>2.37 m</strong> The tip stays on its pivot. The ray sweeps this far across the wall as the body turns. Moving the sensor away from the hinge also changes the acceleration it measures.</p>
@@ -149,7 +152,7 @@
     <details id="15-display"><summary>The frame that actually reaches the wall</summary>
     <p>Read a stroke as a series of packets. Test a short prediction, inspect the frame sent to the wall and see how smoothing across a gap changes the result.</p>
     <p><strong>17 hits</strong> A quadratic fit to the last 17 hits predicts a point 30 ms ahead. In the biased radio test, smoothing the path made its 95th percentile error worse in every pair.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/15-Display">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#display">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=55">Report · p. 55</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/15-Display">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#display">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=55">Report p. 55</a></nav></details>
     <details id="16-diversity"><summary>When two streams add information</summary>
     <p>Give two trackers the same number of observations. Vary where the readings come from and check what a new viewing angle adds.</p>
     <p><strong>0.95</strong> Average two unit-variance readings with a correlation of 0.9 and the variance barely drops. Assuming independence would give a much more optimistic 0.5.</p>
@@ -157,11 +160,11 @@
     <details id="17-ambiguity"><summary>One history, two wall hits</summary>
     <p>Two possible motions share a sensor history. An unknown gyroscope bias lets their beams land in different places. The notebook builds both motions from the same record.</p>
     <p><strong>11 / 15</strong> At rest the local test resolves eleven independent directions. A turning motion raises the rank to fifteen. Some of those directions are still hard to see above the noise.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/17-Ambiguity">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#twins">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=57">Report · p. 57</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/17-Ambiguity">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#twins">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=57">Report p. 57</a></nav></details>
     <details id="18-returns"><summary>Ten positions of a stationary object</summary>
     <p>Fit a single fixed point to ten published readings of a stationary object. Compare the smallest enclosing radius with the changes between consecutive readings.</p>
     <p><strong>97.611 mm</strong> The two furthest returns set a lower bound on the radius of a sphere containing all ten. Their midpoint works for this set. The position before tracking was covered remains unknown.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/18-Returns">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#returns">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=60">Report · p. 60</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/18-Returns">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#returns">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=60">Report p. 60</a></nav></details>
     <details id="19-dependence"><summary>How much evidence is in a pose stream?</summary>
     <p>Each of sixty reports has 8 mm of noise per axis. Change how much of that noise they share and watch the effect of averaging.</p>
     <p><strong>1.98%</strong> With shared noise, the apparent 95% region from naive averaging contains the truth in only 1.98% of the simulated draws. The centre alone tells you very little.</p>
@@ -173,11 +176,11 @@
     <details id="21-reentry"><summary>Where the room returns</summary>
     <p>Look at two reports made just after tracking returns. They measure repeatability. They cannot establish the true location of a different tool’s tip.</p>
     <p><strong>2 returns</strong> If two reports of the same stationary point disagree, at least one must be off by half their separation or more. This bound needs no choice of room origin.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/21-Reentry">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#returns">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=60">Report · p. 60</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/21-Reentry">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#returns">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=60">Report p. 60</a></nav></details>
     <details id="22-selection"><summary>The prior chooses the outlier</summary>
     <p>Change the starting estimate before the range update. The gate can accept a biased group and discard the good measurements. Both sets remain visible in the results.</p>
     <p><strong>256 gaps</strong> A rejection gate changes the sample you see. Keep the discarded ranges alongside the accepted ones to expose a test that looks accurate only after the difficult observations disappear.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/22-Selection">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#masking">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=63">Report · p. 63</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/22-Selection">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#masking">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=63">Report p. 63</a></nav></details>
     <details id="23-flight"><summary>How a range difference changes sign</summary>
     <p>Follow the antenna through a recorded flight. Reverse the sign convention for one range difference and check the cycle, including times when the reference is unavailable.</p>
     <p><strong>49,554</strong> Of the requested intervals, 126 are withheld and 359 have an estimate but no reference. That leaves 49,069 where the tag position can be checked.</p>
@@ -189,7 +192,7 @@
     <details id="25-block"><summary>One more reference</summary>
     <p>During two seconds without optical updates, add a reference that moves with the operator. Compare the paired trials to find when the extra measurement helps.</p>
     <p><strong>49 / 64</strong> In the paired test the extra reference improves 49 draws. The 200 instants in a blackout share one evolving estimate, so counting them as independent trials would overstate the evidence.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/25-Block">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#relative">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=67">Report · p. 67</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/25-Block">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#relative">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=67">Report p. 67</a></nav></details>
     <details id="26-axis"><summary>Does a ray need axial roll?</summary>
     <p>Rotate a centred beam around its own axis. Repeat with a displaced tip and then with a tilted emitter. The output you need determines which rotations matter.</p>
     <p><strong>0.2972°</strong> With no transverse offset, this is the tilt limit for a 50 mm sweep in the simulated setup. A centred, perfectly aligned ray stays put as the tool spins.</p>
@@ -200,7 +203,7 @@
     <dt>Forward · 16.35 mm</dt><dd>At matching times, 90% of the errors are at or below this distance. The corresponding distance to the nearest point anywhere on the path is 14.63 mm.</dd>
     <dt>Reverse · 340.15 mm</dt><dd>Reverse the recording. The error at matching times jumps, but comparing against the nearest point on the path still gives 14.63 mm at the 90th percentile.</dd>
     </dl>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/27-Order">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#order">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=70">Report · p. 70</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/27-Order">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#order">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=70">Report p. 70</a></nav></details>
     <details id="28-phase"><summary>What survives a missing phase sample?</summary>
     <p>Erase samples from a recorded radio signal. Follow the first phase measurement after the gap and compare the candidate cycles with the original history.</p>
     <p><strong>80 returns</strong> The first check reconstructs the projected increment at 80 observed returns. Artificial gaps then expose cases where several different motions fit the same phase reading.</p>
@@ -208,15 +211,15 @@
     <details id="29-channel"><summary>Can one quiet interval transfer?</summary>
     <p>Keep the recorded scores fixed and move a decision threshold to another radio link. Try both directions before concluding that a quiet interval transfers.</p>
     <p><strong>120 slots</strong> The local threshold uses just the first 120 empty slots. With the tree model, the false positive rate falls from 28.96% to 1.76% in this transfer test.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/29-Channel">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#channel">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=73">Report · p. 73</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/29-Channel">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#channel">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=73">Report p. 73</a></nav></details>
     <details id="30-transfer"><summary>Hold out the room and the person</summary>
     <p>Separate repeated trials from tests in a new room or with a new person. Compare those splits before interpreting how well a motion threshold travels.</p>
     <p><strong>32 cells</strong> Each site appears with several people, and each person appears at several sites. Resampling whole rows and columns preserves that relationship when comparing the models.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/30-Transfer">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#channel">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=73">Report · p. 73</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/30-Transfer">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#channel">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=73">Report p. 73</a></nav></details>
     <details id="31-cue"><summary>An exact loss signal and a late mistake</summary>
     <p>Give a synthetic tracker an exact signal for the loss of optical coverage. Inspect the wrong outputs that arrive after the signal has already cleared.</p>
     <p><strong>88 misses</strong> In this replay an exact loss signal blocks 224 good outputs. All 88 failures get through. The mistakes come too late for a rule that acts only while the signal is missing.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/31-Cue">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#reentry">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=72">Report · p. 72</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/31-Cue">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#reentry">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=72">Report p. 72</a></nav></details>
     <details id="32-presence"><summary>Can a clock classify the room?</summary>
     <p>Use the recording schedule alone to predict presence. This control exposes how a recogniser can score well without learning much about motion.</p>
     <p><strong>414 / 414</strong> The clock gets every scored second right in the second session. It has learnt the recording schedule. In an unscheduled room the same shortcut would tell us nothing about occupancy.</p>
@@ -224,11 +227,11 @@
     <details id="33-prism"><summary>Scoring a passive point twice</summary>
     <p>Four synchronised arrays follow a moving reflector. Score the same locations against the mean and the final position in each group of observations.</p>
     <p><strong>33,011</strong> A group of packets spans time. Keep the same estimate but score it against the last reference point in each group and the mean distance increases compared with using the group centre.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/33-Prism">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#prism">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=75">Report · p. 75</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/33-Prism">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#prism">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=75">Report p. 75</a></nav></details>
     <details id="34-empty"><summary>A coordinate without a target</summary>
     <p>A receiver can still return a location when the room is empty. Compare a quiet interval with a slow moving reflector and look at the age of each reading.</p>
     <p><strong>60 seconds</strong> In the comparison each model uses the same 500 end times. Changing which quiet minute supplies the reference changes the apparent position before the tracker has seen a target.</p>
-    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/34-Empty">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#quiet">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=75">Report · p. 75</a></nav></details>
+    <nav><a href="https://romantrnt.github.io/object-tracking/research/?lang=en#book/34-Empty">Open notebook</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#quiet">Related experiment</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=75">Report p. 75</a></nav></details>
     <details id="35-landmarks"><summary>Turning a tool without moving the joints</summary>
     <p>Keep all 17 body landmarks fixed and turn the instrument by two degrees. In this synthetic example the endpoint shifts about 6 mm and the wall hit moves about 175 mm.</p>
     <p>Yaw</p><dl>
@@ -278,7 +281,7 @@
     <nav><a href="https://romantrnt.github.io/s2s/#engines">Read section</a></nav></details>
     <details id="s2s-stress-guide"><summary>Russian pronunciation</summary>
     <p>Choose a method for placing stress before synthesis. A word can have more than one reading, so the surrounding phrase matters.</p>
-    <p><strong>за́мок</strong> The word for a castle shares its spelling with the word for a lock, замо́к. An explicit accent takes precedence. Without one, two models can disagree and leave the word unmarked.</p>
+    <p><strong>Castle or lock</strong> In Russian, the words for castle and lock differ only in which syllable carries the stress. An explicit accent takes precedence. Without one, two models can disagree and leave the word unmarked.</p>
     <nav><a href="https://romantrnt.github.io/s2s/#stress-guide">Read section</a></nav></details>
     <details id="s2s-workers"><summary>Keeping the second turn warm</summary>
     <p>Follow two requests through the same synthesis worker. Check which resources are reused and what is paid for again when the model changes.</p>
@@ -346,7 +349,7 @@
     <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/workers.md#callback-playback">Read guide</a></nav></details>
     <details id="s2s-russian-counted-nouns"><summary>Russian numbers in context</summary>
     <p>Inspect how a number and a neighbouring noun change form after a preposition. The guide includes an optional normalisation rule and an example profile.</p>
-    <p><strong>к двум столам</strong> The Russian preposition к changes the case of both the number and the noun. The optional rule handles a limited set of contexts and leaves ambiguous readings alone.</p>
+    <p><strong>To two tables</strong> The Russian preposition for “to” changes the case of both the number and the noun. The optional rule handles a limited set of contexts and leaves ambiguous readings alone.</p>
     <nav><a href="https://github.com/romantrnt/s2s/blob/main/docs/workers.md#russian-counted-nouns">Read guide</a></nav></details>
     <details id="s2s-tuning-the-next-phrase"><summary>How long should the next phrase be?</summary>
     <p>Give the first spoken phrase its own word limit, then set a different limit for later phrases. A pause can release words before either limit is reached.</p>

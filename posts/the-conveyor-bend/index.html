@@ -31,7 +31,8 @@
       html[data-theme=dark] {background:#171b20;color:#f4f6f8}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
-      @view-transition {navigation:auto}
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
       ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
         animation:none;mix-blend-mode:normal
       }
@@ -40,6 +41,7 @@
       }
       @keyframes wait-for-room {from {opacity:0}}
       @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
         html:has(> body > #root > *)::view-transition-new(root) {
           animation:open-room .11s ease-out
         }
@@ -50,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-BwDiYX5N.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
   </head>
   <body>
     <div id="root"></div>
@@ -62,6 +64,7 @@
     <a href="/romantrnt/posts/">Posts</a>
     <a href="/romantrnt/bookshelf/">Bookshelf</a>
     <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
     </nav>
     <h1>How the conveyor turns</h1><p>Follow one slat around the two bends in the home page conveyor.</p>
     <p id="tape-edge">Watch the edge next to the yellow tape. At the first bend it almost disappears. By the second, it’s the long edge.</p>
@@ -69,7 +72,7 @@
     <p id="corners">At each end of a step, a line across the track sets two corners at equal distances from the centre. Joining those four corners makes a slat. A small allowance at each end leaves a dark joint.</p>
     <p id="measuring-the-spans">The drawing measures the straight spans between each pair of corners, in model units before the scene is scaled to the screen. On the straight, both spans are 0.458. Read the far edge first, then the tape edge. At the first bend they’re 0.813 and 0.100. At the second they’re 0.119 and 0.789.</p>
     <p id="limitations">This is a way to animate a surface. A real steel plate wouldn’t stretch each time it went around the corner.</p>
-    <p><a href="/romantrnt/">See the conveyor</a></p>
+    <p><a href="/romantrnt/#depot">See the conveyor</a></p>
     <p><a href="/romantrnt/folder/materials/">Inspect the warehouse materials</a></p>
     </main></noscript>
   </body>

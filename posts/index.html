@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4f6f8">
     <title>Posts — Roman</title>
-    <meta name="description" content="Field notes on motion tracking, Linux displays, archive search, speech, sampling, the geometry of the conveyor and browser timing.">
+    <meta name="description" content="Field notes on motion tracking, Linux displays, archive search and speech.">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/">
     <meta property="og:title" content="Posts — Roman">
-    <meta property="og:description" content="Field notes on motion tracking, Linux displays, archive search, speech, sampling, the geometry of the conveyor and browser timing.">
+    <meta property="og:description" content="Field notes on motion tracking, Linux displays, archive search and speech.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -31,7 +31,8 @@
       html[data-theme=dark] {background:#171b20;color:#f4f6f8}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
-      @view-transition {navigation:auto}
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
       ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
         animation:none;mix-blend-mode:normal
       }
@@ -40,6 +41,7 @@
       }
       @keyframes wait-for-room {from {opacity:0}}
       @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
         html:has(> body > #root > *)::view-transition-new(root) {
           animation:open-room .11s ease-out
         }
@@ -50,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-BwDiYX5N.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-YXnBLSjr.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
   </head>
   <body>
     <div id="root"></div>
@@ -62,15 +64,13 @@
     <a href="/romantrnt/posts/">Posts</a>
     <a href="/romantrnt/bookshelf/">Bookshelf</a>
     <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>Posts — Roman</h1><p>Field notes on motion tracking, Linux displays, archive search, speech, sampling, the geometry of the conveyor and browser timing.</p>
+    <h1>Posts — Roman</h1><p>Field notes on motion tracking, Linux displays, archive search and speech.</p>
     <p><a href="/romantrnt/posts/behind-the-screen/">When the camera loses a tool</a></p>
     <p><a href="/romantrnt/posts/windows-in-a-headset/">A Linux desktop in a headset</a></p>
     <p><a href="/romantrnt/posts/inside-a-zip/">Where did this match come from?</a></p>
     <p><a href="/romantrnt/posts/before-it-speaks/">Before the first word plays</a></p>
-    <p><a href="/romantrnt/posts/the-reversing-wheel/">Is the wheel turning backwards?</a></p>
-    <p><a href="/romantrnt/posts/the-conveyor-bend/">How the conveyor turns</a></p>
-    <p><a href="/romantrnt/posts/the-pause-in-the-scroll/">What 16.7 ms hides</a></p>
     </main></noscript>
   </body>
 </html>
