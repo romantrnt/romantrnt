@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fafafa">
+    <title>Should a late alarm still ring? — Roman</title>
+    <meta name="description" content="An alarm is set for 07:00. The laptop wakes up at 07:07. WTFU has three minutes left to ring.">
+    <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/seven-minutes-late/">
+    <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/seven-minutes-late/">
+    <meta property="og:title" content="Should a late alarm still ring? — Roman">
+    <meta property="og:description" content="An alarm is set for 07:00. The laptop wakes up at 07:07. WTFU has three minutes left to ring.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
+    <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
+    <link rel="icon" href="/romantrnt/assets/mascot.png">
+    <link rel="stylesheet" href="/romantrnt/assets/point.css">
+    <link rel="preload" href="/romantrnt/assets/fonts/font-2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/romantrnt/assets/fonts/font-7.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try {
+        const saved = localStorage.getItem('roman-theme')
+        if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
+      } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
+    </script>
+    <style>
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
+      /* Keep the last frame during a same-site navigation until the room
+         renders. Release it even if the new entry script fails to load. */
+      /* Do not start a cross-document animation if motion has been
+         disabled. The incoming page can already be visible by then. */
+      ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+        animation:none;mix-blend-mode:normal
+      }
+      html:not(:has(> body > #root > *))::view-transition-new(root) {
+        animation:wait-for-room 900ms step-end
+      }
+      @keyframes wait-for-room {from {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        @view-transition {navigation:auto}
+        html:has(> body > #root > *)::view-transition-new(root) {
+          animation:open-room .11s ease-out
+        }
+        @keyframes open-room {from {opacity:0}}
+      }
+      .static-page {font:1.13rem/1.5 system-ui,sans-serif;max-width:38em;margin:8vh auto;padding:0 6vw;overflow-wrap:anywhere}
+      .static-page dd {margin:0 0 1.25em}
+      .static-page a {color:inherit;text-underline-offset:.2em}
+      .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
+    </style>
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main class="static-page"><nav>
+    <a href="/romantrnt/">romantrnt</a>
+    <a href="/romantrnt/about/">About</a>
+    <a href="/romantrnt/folder/">Folder</a>
+    <a href="/romantrnt/posts/">Posts</a>
+    <a href="/romantrnt/bookshelf/">Bookshelf</a>
+    <a href="/romantrnt/contacts/">Contacts</a>
+    <a href="/romantrnt/portal/">Portal</a>
+    </nav>
+    <h1>Should a late alarm still ring?</h1><p>An alarm is set for 07:00. The laptop wakes up at 07:07. WTFU has three minutes left to ring.</p>
+    <p id="scheduled-time">Wake The Fuck Up runs in a Linux terminal. It can’t wake a sleeping computer. If the machine goes to sleep with the program running, the interesting part is what happens when it comes back.</p>
+    <p id="ring-window">I gave each alarm a window that starts at its scheduled time. The default is ten minutes. For a 07:00 alarm that window closes at 07:10, even if the laptop spent most of it asleep.</p>
+    <p id="duration">I can shorten that window for a particular alarm. With wtfu 07:00 --duration 90, it ends at 07:01:30. Open the laptop at 07:07 and that alarm has already expired.</p>
+    <p id="batch">The other timers keep their own deadlines. I can set up to 20 in one terminal and give each its own mix of voices and effects. If two alarms ring at once, they share one audio stream.</p>
+    <nav id="project-files"><a href="https://github.com/romantrnt/wtfu#what-happens-if-the-computer-sleeps">What happens during sleep</a> <a href="https://github.com/romantrnt/wtfu#mix-each-alarm">Alarm mixer</a></nav>
+    </main></noscript>
+  </body>
+</html>

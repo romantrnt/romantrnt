@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f6f8">
-    <title>Before the first word plays — Roman</title>
-    <meta name="description" content="A voice pipeline has to decide how much of a reply to wait for.">
+    <meta name="theme-color" content="#fafafa">
+    <title>How soon can I start speaking? — Roman</title>
+    <meta name="description" content="I can get the first words out sooner if I let the voice start halfway through a sentence. What happens if the last word changes everything?">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/before-it-speaks/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/before-it-speaks/">
-    <meta property="og:title" content="Before the first word plays — Roman">
-    <meta property="og:description" content="A voice pipeline has to decide how much of a reply to wait for.">
+    <meta property="og:title" content="How soon can I start speaking? — Roman">
+    <meta property="og:description" content="I can get the first words out sooner if I let the voice start halfway through a sentence. What happens if the last word changes everything?">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -24,11 +24,11 @@
         if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
       } catch {}
       document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
     </script>
     <style>
-      html {background:#f4f6f8;color:#202523}
-      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
       /* Do not start a cross-document animation if motion has been
@@ -52,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
   </head>
   <body>
     <div id="root"></div>
@@ -66,11 +66,11 @@
     <a href="/romantrnt/contacts/">Contacts</a>
     <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>Before the first word plays</h1><p>A voice pipeline has to decide how much of a reply to wait for.</p>
-    <p id="streamed-replies">A chat model can send a reply a few words at a time. On screen, you can revise a sentence after the next few words arrive. Through a speaker, the listener has already heard the first version.</p>
-    <p id="validation">S2S puts a choice between text and playback. A validator can wait for the full reply to see how it ends. It can also check one chunk at a time so speech starts sooner. That second choice leaves less context for each decision.</p>
-    <p id="offline-demo">Try a smaller loop first. After installation, the offline demo makes a short sample of synthetic speech. PocketSphinx transcribes it and a synthesizer reads the recognized words back into a WAV file. You can listen for mistakes before adding a microphone or chat model.</p>
-    <p id="recognition-errors">The neural example runs Piper and Faster Whisper on a CPU. Even with clean synthetic Russian speech, the small recognizer made word errors. Keeping the transcript alongside the audio helps tell a recognition error from a pronunciation problem.</p>
+    <h1>How soon can I start speaking?</h1><p>I can get the first words out sooner if I let the voice start halfway through a sentence. What happens if the last word changes everything?</p>
+    <p id="streamed-replies">Try reading a message out loud as someone types it. You have to decide where to pause before you’ve seen the punctuation. Wait for the full stop and the person on the other end gets a stretch of silence.</p>
+    <p id="validation">I have to make the same call in S2S. I can wait until the entire reply is ready before the validator checks it, or send a few words at a time. That gets the voice going sooner, with less of the sentence to go on.</p>
+    <p id="offline-demo">For a first sound check, I skip the recognizer and the chat model altogether. Here’s the word “Welcome” from an eSpeak test. If it already sounds wrong at this point, I know which end of the pipeline to look at.</p>
+    <p id="recognition-errors">Then I can feed synthetic speech back through a recognizer. I tried this in Russian with Piper and Faster Whisper on a CPU. Even with a clean recording, the small model misheard some words. Listening to the final voice alone, I couldn’t tell whether it had mispronounced the right word or read out the wrong one perfectly.</p>
     <nav id="project-files"><a href="https://romantrnt.github.io/s2s/#configure">Build a config</a> <a href="https://romantrnt.github.io/s2s/#neural">CPU example</a></nav>
     </main></noscript>
   </body>

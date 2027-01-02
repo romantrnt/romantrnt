@@ -1,0 +1,20 @@
+WTFU
+Wake The Fuck Up
+
+Offline terminal alarm for Linux, written in Rust.
+The display adapts Brett Robinson’s peaclock grid.
+
+Silent preview
+    wtfu demo grid
+
+To set alarms for two local times
+    wtfu 07:00 08:15
+
+Use Tab to select a timer and Enter to cancel it.
+Keep WTFU running and the computer awake.
+
+Press m during setup to adjust the mixer.
+You can supply two of your own MP3 or PCM WAV tracks.
+
+https://github.com/romantrnt/wtfu
+https://github.com/romantrnt/wtfu/releases/tag/v0.1.1

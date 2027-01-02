@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f6f8">
-    <title>A Linux desktop in a headset — Roman</title>
-    <meta name="description" content="What stays on the computer when the window moves to Quest?">
+    <meta name="theme-color" content="#fafafa">
+    <title>My Linux desktop, from inside a Quest — Roman</title>
+    <meta name="description" content="I can move a window across the room without moving a single pixel on the monitor.">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/windows-in-a-headset/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/windows-in-a-headset/">
-    <meta property="og:title" content="A Linux desktop in a headset — Roman">
-    <meta property="og:description" content="What stays on the computer when the window moves to Quest?">
+    <meta property="og:title" content="My Linux desktop, from inside a Quest — Roman">
+    <meta property="og:description" content="I can move a window across the room without moving a single pixel on the monitor.">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -24,11 +24,11 @@
         if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
       } catch {}
       document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
     </script>
     <style>
-      html {background:#f4f6f8;color:#202523}
-      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
       /* Do not start a cross-document animation if motion has been
@@ -52,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
   </head>
   <body>
     <div id="root"></div>
@@ -66,11 +66,11 @@
     <a href="/romantrnt/contacts/">Contacts</a>
     <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>A Linux desktop in a headset</h1><p>What stays on the computer when the window moves to Quest?</p>
-    <p id="shared-desktop">In Metuxa, two people can look at the same Linux desktop from different places. One sees a physical monitor. The other sees a flat window they can move and resize in Horizon Home.</p>
-    <p id="capturing-a-window">The computer decides what goes out. Pick a screen in the GTK app and start sharing. With support from the Linux desktop, virtual displays can bring the total to three panels. A compatible capture portal can also share a single application window for viewing.</p>
-    <p id="input-permissions">The headset decides where those panels go. Resizing one leaves the physical monitor alone. System sound can follow the primary panel. The mouse and keyboard start out under the computer user’s control, with separate permissions for moving, clicking, scrolling and typing.</p>
-    <p id="connections">A local network is one way to connect. For USB, the headset has to offer networking over the cable. A charging indicator alone tells you very little. For a private VPN, the two devices need to be on the same existing tunnel.</p>
+    <h1>My Linux desktop, from inside a Quest</h1><p>I can move a window across the room without moving a single pixel on the monitor.</p>
+    <p id="shared-desktop">Imagine you’re at my desk and I’ve got the headset on. We’re looking at the same Linux desktop. I reach up, grab the whole screen and put it on the wall behind you. From your chair, nothing has happened.</p>
+    <p id="capturing-a-window">That’s how Metuxa works. On Linux I pick a display in the GTK app. It shows up as a window in Horizon Home. On systems with virtual display support I can have up to three of them. A compatible capture portal can also share just one application window for viewing.</p>
+    <p id="input-permissions">Now suppose I want to click inside that window. That would move your mouse. I left those permissions off by default. From the computer you can let the headset move the pointer, click, scroll or type, each separately. You can also send system sound with the primary display.</p>
+    <p id="connections">I’d check one thing first if you try it over USB. The headset can be charging and still have no way to reach the computer. You need networking over the cable. A local network works too, as does a private VPN if both devices are already on it.</p>
     <nav id="project-files"><a href="https://github.com/romantrnt/metuxa#whats-new">Connection guide</a></nav>
     </main></noscript>
   </body>

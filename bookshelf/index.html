@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f6f8">
+    <meta name="theme-color" content="#fafafa">
     <title>Bookshelf — Roman</title>
-    <meta name="description" content="Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.">
+    <meta name="description" content="Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa, ZipSearch and WTFU.">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/bookshelf/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/bookshelf/">
     <meta property="og:title" content="Bookshelf — Roman">
-    <meta property="og:description" content="Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.">
+    <meta property="og:description" content="Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa, ZipSearch and WTFU.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -24,11 +24,11 @@
         if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
       } catch {}
       document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
     </script>
     <style>
-      html {background:#f4f6f8;color:#202523}
-      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
       /* Do not start a cross-document animation if motion has been
@@ -52,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
   </head>
   <body>
     <div id="root"></div>
@@ -66,11 +66,11 @@
     <a href="/romantrnt/contacts/">Contacts</a>
     <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>Bookshelf — Roman</h1><p>Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa and ZipSearch.</p>
+    <h1>Bookshelf — Roman</h1><p>Research notebooks, reports and documentation for Object Tracking, Speech-to-Speech Core, Metuxa, ZipSearch and WTFU.</p>
     <h2 id="object-tracking">Object Tracking</h2>
     <nav><a href="https://romantrnt.github.io/object-tracking/?lang=en">Live lab</a> <a href="https://romantrnt.github.io/object-tracking/research/?lang=en#map">Research map</a> <a href="https://romantrnt.github.io/object-tracking/research/?lang=en#books">Notebook index</a></nav>
     <details id="report-en"><summary>Position, orientation and the intersection of a pointing ray with a surface</summary>
-    <p>Follow a pointing ray from the sensor to the wall. In the two-instrument simulation, OT-42 returns after a gap. At 3.99 s the receiver gets no coordinates. At 4.00 s a new stroke begins.</p>
+    <p>At 3.99 seconds the receiver has no coordinates for OT-42. At 4.00 it starts a new stroke. The other tool has been drawing all along. Pages 77–81 show what happened in the simulation.</p>
     <nav><a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf">Read PDF (92 pages)</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en">Open the lab</a> <a href="https://romantrnt.github.io/object-tracking/?lang=en#visits">Crossing and recovery</a> <a href="https://romantrnt.github.io/object-tracking/Object-Tracking-EN.pdf#page=77">Report pp. 77–81</a> <a href="https://github.com/romantrnt/object-tracking/blob/main/docs/replay.csv">replay.csv</a></nav></details>
     <details id="report-ru"><summary>Object Tracking, Russian edition</summary>
     <p>Follow an instrument from acceleration at the sensor to the mark it leaves on a wall. The report brings together the measurement model, synthetic trials and a protocol for checking the design in a physical room.</p>
@@ -366,7 +366,7 @@
     <h2 id="metuxa">Metuxa</h2>
     <nav><a href="https://github.com/romantrnt/metuxa">Repository</a></nav>
     <details id="metuxa-connect-in-053"><summary>The first connection</summary>
-    <p>Pair a Quest with the Linux host and choose a transport. The guide shows what to expect on each side of the connection.</p>
+    <p>Start the Linux app and put on the headset. Before you approve the pairing, check that the same ten digits appear on both screens.</p>
     <p><strong>USB</strong> A headset can charge and still be invisible to the desktop app. The wired route needs a network interface at each end. Start discovery on the headset before connecting from the PC.</p>
     <nav><a href="https://github.com/romantrnt/metuxa#connect-in-053">Read section</a></nav></details>
     <details id="metuxa-install-053"><summary>Installing both clients</summary>
@@ -447,6 +447,32 @@
     <p>Check which member formats and limits apply before treating an empty result as evidence that a term is absent.</p>
     <p><strong>XLSX</strong> The spreadsheet reader works with stored cell values. Formatting and formula evaluation belong to the spreadsheet application. A blank hit list says nothing about a style or colour.</p>
     <nav><a href="https://github.com/romantrnt/zipsearch#limitations">Read section</a></nav></details>
+    <h2 id="wtfu">WTFU</h2>
+    <nav><a href="https://github.com/romantrnt/wtfu">Repository</a></nav>
+    <details id="wtfu-tui"><summary>Reading the grid</summary>
+    <p>Four clocks, four deadlines. Each tile shows the time remaining, in hours and minutes.</p>
+    <p><strong>01:00</strong> The digits turn red for the final hour. Brett Robinson’s peaclock supplied the digital glyphs and grid. Resize the terminal and the timers rearrange themselves.</p>
+    <nav><a href="https://github.com/romantrnt/wtfu#tui">Read section</a></nav></details>
+    <details id="wtfu-try-it"><summary>A silent test run</summary>
+    <p>Preview the grid on Linux without setting a real alarm or playing audio.</p>
+    <p><strong>wtfu demo grid</strong> The silent twelve-second preview shows the layout without arming a timer. The terminal switches to plain text when a tile gets too small for block digits.</p>
+    <nav><a href="https://github.com/romantrnt/wtfu#try-it">Read section</a></nav></details>
+    <details id="wtfu-set-four-local-times"><summary>Setting several alarms</summary>
+    <p>Queue local times and cancel one timer without disturbing the rest of the batch.</p>
+    <p><strong>07:30</strong> Enter four digits and press + to queue a time. Delete undoes the last addition. Press Enter to arm up to 20 alarms together.</p>
+    <nav><a href="https://github.com/romantrnt/wtfu#set-four-local-times">Read section</a></nav></details>
+    <details id="wtfu-mix-each-alarm"><summary>A different mix for each alarm</summary>
+    <p>Adjust the voices and effects, or add two local MP3 or PCM WAV tracks.</p>
+    <p><strong>m</strong> Press m during setup. The arrow keys adjust each layer. You can choose voices in English, Mandarin or Russian and add your own tracks.</p>
+    <nav><a href="https://github.com/romantrnt/wtfu#mix-each-alarm">Read section</a></nav></details>
+    <details id="wtfu-what-happens-if-the-computer-sleeps"><summary>If the laptop goes to sleep</summary>
+    <p>WTFU can’t wake the computer. Find out which alarms will still ring when it resumes.</p>
+    <p><strong>07:07</strong> A 07:00 alarm with the default ten-minute window can ring for three more minutes. Keep the process running. At 07:10 the window closes.</p>
+    <nav><a href="https://github.com/romantrnt/wtfu#what-happens-if-the-computer-sleeps">Read section</a></nav></details>
+    <details id="wtfu-mcp"><summary>Dismissing a ringing alarm</summary>
+    <p>Opt in to the local MCP tool to dismiss alarms that are already ringing.</p>
+    <p><strong>stop_alarm</strong> Press a during setup to opt in. The local MCP tool can dismiss ringing alarms in that batch. The timers for later in the day stay armed.</p>
+    <nav><a href="https://github.com/romantrnt/wtfu#mcp">Read section</a></nav></details>
     </main></noscript>
   </body>
 </html>

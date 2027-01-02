@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f6f8">
-    <title>Where did this match come from? — Roman</title>
-    <meta name="description" content="Follow one result through a ZIP file, a spreadsheet and an optional index.">
+    <meta name="theme-color" content="#fafafa">
+    <title>A ZIP inside a ZIP — Roman</title>
+    <meta name="description" content="I wanted to know which file a match came from, right down to the line inside the inner archive.">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/inside-a-zip/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/inside-a-zip/">
-    <meta property="og:title" content="Where did this match come from? — Roman">
-    <meta property="og:description" content="Follow one result through a ZIP file, a spreadsheet and an optional index.">
+    <meta property="og:title" content="A ZIP inside a ZIP — Roman">
+    <meta property="og:description" content="I wanted to know which file a match came from, right down to the line inside the inner archive.">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -24,11 +24,11 @@
         if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
       } catch {}
       document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
     </script>
     <style>
-      html {background:#f4f6f8;color:#202523}
-      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
       /* Do not start a cross-document animation if motion has been
@@ -52,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
   </head>
   <body>
     <div id="root"></div>
@@ -66,11 +66,11 @@
     <a href="/romantrnt/contacts/">Contacts</a>
     <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>Where did this match come from?</h1><p>Follow one result through a ZIP file, a spreadsheet and an optional index.</p>
-    <p id="duplicate-results">Suppose the same part number appears in a packing list, a spreadsheet and an old copy of that spreadsheet. A list of three identical matches gives you very little to work with. Which copy should you open?</p>
-    <p id="nested-archives">ZipSearch keeps the route to each record. In the terminal, expand the archive, choose a file and step down to the matching row. If a ZIP contains another ZIP, an exclamation mark separates the inner archive from its contents in the printed path.</p>
-    <p id="file-access">The file format determines how much work it takes to reach that row. Plain text can pass through line by line. A spreadsheet needs temporary storage for its own compressed contents. SQLite needs random access, so ZipSearch copies that database to a temporary directory, opens it read-only and removes the copy afterwards.</p>
-    <p id="checking-the-index">The optional index stores terms and locations. A hit there sends the search back to the original archive to check the record. When an archive changes, ZipSearch can scan it directly while still using the index for unchanged files.</p>
+    <h1>A ZIP inside a ZIP</h1><p>I wanted to know which file a match came from, right down to the line inside the inner archive.</p>
+    <p id="duplicate-results">The sample archive on this page is 688 bytes. Search it for AC-42 and ZipSearch finds two lines. One is easy to spot in inventory.csv. The other is inside a second ZIP called observations.zip.</p>
+    <p id="nested-archives">Open the second match in the terminal and you’ll see records.txt, line 42. A file name on its own would be useless if a dozen backups all contained a records.txt. That’s why I keep the whole path with each result.</p>
+    <p id="file-access">A text file is easy to read a line at a time. A spreadsheet needs room to unpack its own contents. SQLite has to jump around the file, so I make a temporary copy of just that database, open it read-only and remove it when I’m done.</p>
+    <p id="checking-the-index">An index gives me a list of places to look. If I edit the archive and move AC-42 to a different line, that list is out of date. I check the record against the file itself. A changed archive can be scanned directly while the rest keep using the index.</p>
     <nav id="project-files"><a href="https://github.com/romantrnt/zipsearch#tui">Terminal controls</a> <a href="https://github.com/romantrnt/zipsearch#storage-behavior">Storage details</a></nav>
     </main></noscript>
   </body>

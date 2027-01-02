@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f6f8">
+    <meta name="theme-color" content="#fafafa">
     <title>About Roman</title>
-    <meta name="description" content="Meet Roman, a software developer and applied researcher, and tune the warehouse television to four of his projects.">
+    <meta name="description" content="I’m Roman, a machine learning engineer at ARCHIDIGITAL in St Petersburg. I design and build the full software systems behind interactive installations.">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/about/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/about/">
     <meta property="og:title" content="About Roman">
-    <meta property="og:description" content="Meet Roman, a software developer and applied researcher, and tune the warehouse television to four of his projects.">
+    <meta property="og:description" content="I’m Roman, a machine learning engineer at ARCHIDIGITAL in St Petersburg. I design and build the full software systems behind interactive installations.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -24,11 +24,11 @@
         if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
       } catch {}
       document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
     </script>
     <style>
-      html {background:#f4f6f8;color:#202523}
-      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
       /* Do not start a cross-document animation if motion has been
@@ -52,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
   </head>
   <body>
     <div id="root"></div>
@@ -66,35 +66,44 @@
     <a href="/romantrnt/contacts/">Contacts</a>
     <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>About Roman</h1><p>Meet Roman, a software developer and applied researcher, and tune the warehouse television to four of his projects.</p>
-    <h2 id="bio">Roman, AI Systems Architect &amp; Engineer</h2>
-    <p>One of my jobs was to make a bear answer the phone.</p>
-    <p>We built MISHKA for a children’s clinic. Pick up the handset and you can play a game or talk to him in Russian. I wrote the software and connected the voice system to the phone.</p>
-    <p>One tricky bit was knowing when to answer. Has the kid finished talking, or are they just looking for a word?</p>
-    <p>I keep my research notes here, too.</p>
-    <p>In one tracking experiment I ran 32 trials. One passed.</p>
-    <p>13–15 October 2026</p>
-    <p>I went to Crocus Expo. I’d been working on MISHKA’s software in the run-up to the show.</p>
-    <nav><a href="/romantrnt/posts/behind-the-screen/">Read the notes</a> <a href="/romantrnt/contacts/">Get in touch</a></nav>
-    <h2><a href="https://github.com/romantrnt/object-tracking">Object Tracking</a></h2><p>An interactive 6DoF tracking study: IMU, optical and UWB sensor fusion under occlusion, with Rust/WebAssembly simulations and research in three languages.</p>
+    <h1>Hi, I’m Roman.</h1><p>I’m a machine learning engineer at ARCHIDIGITAL.</p>
+    <p>At university I studied applied mathematics and engineering. Today I work in St Petersburg, where my team builds interactive installations. I design and write the software that runs them, from the server to the machine learning models.</p>
+    <p>My desktop runs Arch Linux these days, but I still think shipping a pinball table with Windows was one of Microsoft’s better decisions.</p>
+    <h2 id="bio">I grew up online.</h2>
+    <p>I miss the sides of the internet. Screens keep getting wider and somehow the web keeps getting narrower. On the old search portals there was always something worth clicking in the far corner of the page.</p>
+    <p>As far as I’m concerned, two pages on the same site can look like they came from different decades. I’m much fussier about the type on a single button and the way it moves when you press it.</p>
+    <p>ARCHIDIGITAL</p>
+    <p>September 2026 – present</p>
+    <p>I turned a set of scattered requirements into a specification and designed the architecture. Then I wrote the entire software system, including the backend, frontend, scenario engine and ML pipeline.</p>
+    <p>Crocus Expo</p>
+    <p>7–10 December 2026</p>
+    <p>I deployed the software and integrated it with the hardware my colleagues built. For Russian Healthcare Week, I tested the installation, prepared the live demo and presented it with the team at our stand.</p>
+    <h2><a href="/romantrnt/contacts/">Contacts</a></h2>
+    <h2 id="television">Projects</h2>
+    <h2><a href="https://github.com/romantrnt/object-tracking">Object Tracking</a></h2><p>Both cameras lose sight of a moving tool. I wanted to know how long a tracker could follow its tip using just radio and motion sensors.</p>
     <nav>
     <a href="https://romantrnt.github.io/object-tracking/">Interactive lab</a>
     <a href="/romantrnt/posts/behind-the-screen/">Read post</a>
     </nav>
-    <h2><a href="https://github.com/romantrnt/metuxa">Metuxa</a></h2><p>Share a Linux desktop into resizable Quest windows. Native GTK and Horizon clients, with local-network, USB and private-VPN connection options.</p>
+    <h2><a href="https://github.com/romantrnt/metuxa">Metuxa</a></h2><p>I wanted my Linux desktop inside my Quest headset. Metuxa lets me put a window where I want it and choose what the headset can control.</p>
     <nav>
     <a href="https://github.com/romantrnt/metuxa/releases/latest">AppImage + APK</a>
     <a href="/romantrnt/posts/windows-in-a-headset/">Read post</a>
     </nav>
-    <h2><a href="https://github.com/romantrnt/zipsearch">ZipSearch</a></h2><p>Search text, spreadsheets and SQLite inside ZIP archives without bulk extraction. A terminal UI for browsing results and a CLI for exports.</p>
+    <h2><a href="https://github.com/romantrnt/zipsearch">ZipSearch</a></h2><p>I wrote ZipSearch so I could find a row in a spreadsheet buried inside a ZIP, even when the ZIP is inside another ZIP.</p>
     <nav>
     <a href="https://github.com/romantrnt/zipsearch#install">Install</a>
     <a href="/romantrnt/posts/inside-a-zip/">Read post</a>
     </nav>
-    <h2><a href="https://github.com/romantrnt/s2s">S2S</a></h2><p>Configurable speech-to-speech pipelines in Python: ASR, optional chat and validation, TTS and voice-conversion adapters. Whisper and Piper tested on CPU.</p>
+    <h2><a href="https://github.com/romantrnt/s2s">S2S</a></h2><p>I use S2S to try out different ways of turning speech into text and back again. You can listen to the result and check what the recognizer heard.</p>
     <nav>
     <a href="https://romantrnt.github.io/s2s/">Documentation</a>
     <a href="/romantrnt/posts/before-it-speaks/">Read post</a>
+    </nav>
+    <h2><a href="https://github.com/romantrnt/wtfu">WTFU</a></h2><p>Wake The Fuck Up is an offline alarm clock for the Linux terminal. Set up to 20 alarms in one window. Each countdown turns red for the last hour.</p>
+    <nav>
+    <a href="https://github.com/romantrnt/wtfu/releases/tag/v0.1.1">Linux v0.1.1</a>
+    <a href="/romantrnt/posts/seven-minutes-late/">Read post</a>
     </nav>
     </main></noscript>
   </body>

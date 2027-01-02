@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f6f8">
-    <title>When the camera loses a tool — Roman</title>
-    <meta name="description" content="A late radio measurement can still change where a tip appears now.">
+    <meta name="theme-color" content="#fafafa">
+    <title>Where was the tip 50 milliseconds ago? — Roman</title>
+    <meta name="description" content="I got two very different answers from the same nine radio measurements. The difference was when I used them.">
     <link rel="canonical" href="https://romantrnt.github.io/romantrnt/posts/behind-the-screen/">
     <meta property="og:url" content="https://romantrnt.github.io/romantrnt/posts/behind-the-screen/">
-    <meta property="og:title" content="When the camera loses a tool — Roman">
-    <meta property="og:description" content="A late radio measurement can still change where a tip appears now.">
+    <meta property="og:title" content="Where was the tip 50 milliseconds ago? — Roman">
+    <meta property="og:description" content="I got two very different answers from the same nine radio measurements. The difference was when I used them.">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://romantrnt.github.io/romantrnt/assets/social.webp">
     <meta property="og:image:alt" content="Five sculpted letters spell Roman on a warehouse conveyor.">
@@ -24,11 +24,11 @@
         if (saved === 'dark' || saved === 'light') dark = saved === 'dark'
       } catch {}
       document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      if (dark) document.querySelector('meta[name=theme-color]').content = '#171b20'
+      if (dark) document.querySelector('meta[name=theme-color]').content = '#111214'
     </script>
     <style>
-      html {background:#f4f6f8;color:#202523}
-      html[data-theme=dark] {background:#171b20;color:#f4f6f8}
+      html {background:#fafafa;color:#202523}
+      html[data-theme=dark] {background:#111214;color:#fafafa}
       /* Keep the last frame during a same-site navigation until the room
          renders. Release it even if the new entry script fails to load. */
       /* Do not start a cross-document animation if motion has been
@@ -52,8 +52,8 @@
       .static-page a {color:inherit;text-underline-offset:.2em}
       .static-page nav {display:flex;flex-wrap:wrap;gap:1em}
     </style>
-    <script type="module" crossorigin src="/romantrnt/assets/index-B_le_Jcz.js"></script>
-    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-zYL8D7yt.css">
+    <script type="module" crossorigin src="/romantrnt/assets/index-DzQoO5mU.js"></script>
+    <link rel="stylesheet" crossorigin href="/romantrnt/assets/index-Dz2AS-UZ.css">
   </head>
   <body>
     <div id="root"></div>
@@ -66,11 +66,11 @@
     <a href="/romantrnt/contacts/">Contacts</a>
     <a href="/romantrnt/portal/">Portal</a>
     </nav>
-    <h1>When the camera loses a tool</h1><p>A late radio measurement can still change where a tip appears now.</p>
-    <p id="loss-of-sight">Watch the packet timeline in the Object Tracking lab. At 1.50 seconds a screen cuts off both optical views. The tool keeps moving. Five ticks later, nine distances arrive by radio.</p>
-    <p id="replaying-motion">The distances describe where the tool was when the screen came down. Between then and now, its inertial sensor has reported five more steps of motion. The filter goes back to the instant of measurement, corrects the position there and runs those five steps again.</p>
-    <p id="trial-results">Timing matters even with clean ranges. In 32 simulated trials of the same motion, the median peak tip error during the gap was 31 mm with that replay. Applying those same measurements at arrival pushed it to nearly 175 mm.</p>
-    <p id="accuracy-limit">The study asks whether each tip can stay within 20 mm. Only one of those 32 replay trials met the limit for the full two seconds. The paired tools in the browser follow synthetic paths. A physical test still needs independent measurements of where each tip actually went.</p>
+    <h1>Where was the tip 50 milliseconds ago?</h1><p>I got two very different answers from the same nine radio measurements. The difference was when I used them.</p>
+    <p id="loss-of-sight">At 1.50 seconds in my simulation, a screen gets between the cameras and a moving tool. Neither camera can see it. At 1.55 seconds I finally get the radio measurements from the moment the screen went up. The tool has been moving the whole time.</p>
+    <p id="replaying-motion">I could use the nine distances in the packet to place the tip at 1.55. That puts it where it was 50 milliseconds ago. In the meantime the inertial sensor has sent me five updates.</p>
+    <p id="trial-results">I can rewind the tracker to 1.50, correct the position there and replay those five steps. Across 32 simulated trials, that brought the median peak error at the tip down from nearly 175 mm to 31 mm.</p>
+    <p id="accuracy-limit">I wanted both tips to stay within 20 mm of their paths for the full two seconds behind the screen. Only one run passed. I can check this in a simulation because I know the exact paths. In a room I’d need a second way to measure where the tips actually went.</p>
     <nav id="project-files"><a href="https://romantrnt.github.io/object-tracking/?lang=en#chain">Packet timeline</a> <a href="https://romantrnt.github.io/object-tracking/research/">Research notes</a></nav>
     <h2 id="tip-error">Tip error during one run</h2>
     <p>At arrival reached 182.94 mm at 2.84 s. 4 of 200 samples were within 20 mm.</p>
